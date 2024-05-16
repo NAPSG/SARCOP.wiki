@@ -8,11 +8,18 @@ Here is the ArcGIS Online Group we use to aggregate location sharing.
 https://www.arcgis.com/home/group.html?id=8e95e3c576304ab49f5fc8396f41484b#overview
 
 # Symbol
-Our current best practices for Location Sharing symbology. We use this basic symbol. Choose the Public Safety category, then change to list view, search for law enforcement. Size = 20. Dark blue is reserved for NSARGC / FEMA. Teal is used for all other agencies. We will revisit this approach in the Winter 2024.
+Our current best practices for Location Sharing symbology. 
+We use this basic symbol "head" symbol. 
+Choose the Public Safety category, then change to list view, search for law enforcement. 
+Size = 20. 
+Dark blue is reserved for NSARGC / FEMA. 
+Teal is used for all other agencies. 
+We will revisit this approach in the Winter 2024.
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/7694e109-41b9-4e11-bc37-27eaabe2c0b4)
 
 # Symbol Transparency
 To show the "age" of the last update at a glance, we have implemented this approach
+
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/a96dd7e0-12c0-467f-b2ad-87e0e9c2f3ba)
 
 with the expression 
@@ -24,14 +31,14 @@ return threshold
 # Labels
 We use two scale dependent labels to provide details based on your zoom level.
 ## Zoomed Out
-**Label field **
+_Label Field_
 = $feature["full_name"]
 
-**Label filter **
+_Label Filter_
 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/ca4a383b-2d46-4bcb-b9ac-a27ce015a43a)
 
-**Label style **
+_Label style_
 Arial Regular Size 13
 Color 696969
 Halo d3d3d3
