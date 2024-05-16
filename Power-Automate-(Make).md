@@ -8,10 +8,15 @@ Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/2dfe8985-67c7-42f8-907c-b58388488838)
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/fe3a5a6f-e5db-4d40-a1cc-29575352a535)
 
-## Formatting Date from Survey123 to Excel
+## Output 
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/c98d3f01-9d24-4b88-83df-b8b10d3cb1d3)
+
+
+## Note: Formatting Date from Survey123 to Excel
 Be sure to format this entry as shown. 
 addSeconds('1970-1-1', div(triggerBody()?['feature']?['attributes']?['team_status_report_time'],1000))
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/c4f47d63-40fe-46b7-9900-509180b9f456)
+
 
 # Team Fact Sheet (Add/Edit) to E-Mail
 
