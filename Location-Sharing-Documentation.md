@@ -1,5 +1,6 @@
 # Troubleshooting
-Here is a checklist we use to onboard new agencies to Location Sharing. 
+Here is a checklist we use to onboard new agencies to Location Sharing. For more information see Esri Documentation https://doc.arcgis.com/en/arcgis-online/administer/configure-location-tracking.htm
+
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/a42ab407-d60a-4337-8f0f-98546a727e1f)
 
 # Group
