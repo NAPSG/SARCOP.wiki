@@ -28,6 +28,7 @@ Label field
 = $feature["full_name"]
 
 Label filter 
+
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/ca4a383b-2d46-4bcb-b9ac-a27ce015a43a)
 
 Label style 
@@ -35,8 +36,8 @@ Arial Regular Size 13
 Color 696969
 Halo d3d3d3
 
-Visible range
-Counties to Cities
+Visible range - Counties to Cities
+
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/44bb5410-9be4-4e1c-89ed-08292d6622e3)
 
 ## Zoomed In
@@ -52,6 +53,7 @@ var TimeSince = IIF(minutes == 0, "Last seen just now",IIF(hours<=1, "Last seen 
 return Name + TextFormatting.NewLine + FullName + TextFormatting.NewLine + TimeSince
 
 Label filter
+
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/8c324425-fadb-4708-982a-8a84a4c9308f)
 
 Label style
@@ -60,8 +62,7 @@ Color 696969
 Halo d3d3d3
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/f9b1e215-46ea-47d0-b6f6-fe0d6e558a65)
 
-Visble range
-Cities to Room
+Visible range = Cities to Room
 
 # Velocity (Future)
 We will use this space to document aggregating location sharing layers into SARCOP. 
