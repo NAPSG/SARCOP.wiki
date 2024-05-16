@@ -1,0 +1,1 @@
+Documentation for QuickCapture for Wide Area Search.
