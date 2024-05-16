@@ -1,6 +1,17 @@
 This is the documentation Wiki for SARCOP Related Power Automate / Make workflows.
 
 # Team Fact Sheet (Add/Edit) to Excel
+Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. 
+
+## Basic Setup 
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/833ec59f-ab5a-4790-b1bb-58eeb0a2f4b1)
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/2dfe8985-67c7-42f8-907c-b58388488838)
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/fe3a5a6f-e5db-4d40-a1cc-29575352a535)
+
+## Formatting Date from Survey123 to Excel
+Be sure to format this entry as shown. 
+addSeconds('1970-1-1', div(triggerBody()?['feature']?['attributes']?['team_status_report_time'],1000))
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/c4f47d63-40fe-46b7-9900-509180b9f456)
 
 # Team Fact Sheet (Add/Edit) to E-Mail
 
