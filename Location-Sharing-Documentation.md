@@ -60,6 +60,7 @@ Label style
 Arial Regular Size 13
 Color 696969
 Halo d3d3d3
+
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/f9b1e215-46ea-47d0-b6f6-fe0d6e558a65)
 
 Visible range = Cities to Room
