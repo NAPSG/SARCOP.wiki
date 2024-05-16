@@ -31,24 +31,26 @@ return threshold
 # Labels
 We use two scale dependent labels to provide details based on your zoom level.
 ## Zoomed Out
-_Label Field_
+Label Field
 = $feature["full_name"]
 
-_Label Filter_
+Label Filter
 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/ca4a383b-2d46-4bcb-b9ac-a27ce015a43a)
 
-_Label style_
+Label style
+
 Arial Regular Size 13
 Color 696969
 Halo d3d3d3
 
-**Visible range** - Counties to Cities
+Visible range - Counties to Cities
 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/44bb5410-9be4-4e1c-89ed-08292d6622e3)
 
 ## Zoomed In
-**Label field**
+Label field
+
 var Name = Left($feature.category, 16)
 var FullName = $feature["full_name"]
 var Username = $feature["created_user"];
@@ -63,7 +65,8 @@ Label filter
 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/8c324425-fadb-4708-982a-8a84a4c9308f)
 
-**Label style**
+Label style
+
 Arial Regular Size 13
 Color 696969
 Halo d3d3d3
@@ -73,8 +76,13 @@ Halo d3d3d3
 Visible range = Cities to Room
 
 # Pop-ups
-In general, we accept the default pop-up symbology!
+In general, we accept the default pop-up symbology.
+
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/6f0136f5-86b7-44da-a391-3ea5ef494e78)
+
+
 Title - {full_name}<br />{last_edited_date} 
+
 Location Sharing Graphics Expression
 
     var N = 'N';
@@ -152,6 +160,7 @@ Location Sharing Graphics Expression
     }
 
 **Coordinates Expression**
+
   function metersToLatLon(mx, my) {
 
    var originShift = 2.0 * PI * 6378137.0 / 2.0;
@@ -181,8 +190,6 @@ if (!IsEmpty(poly)) {
 
 return result;
 
-
-[image](https://github.com/pjdohertygis/SARCOP/assets/4256979/aaeb5b99-6742-4909-b1eb-1905e42e48d3)
 
 # Velocity (Future)
 We will use this space to document aggregating location sharing layers into SARCOP. 
