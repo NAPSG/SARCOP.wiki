@@ -28,6 +28,12 @@ var time = Round(DateDiff(Now(),$feature["location_timestamp"], 'hours'),0)
 var threshold = When(time <=12,100, time>=12,0,0)
 return threshold
 
+# Filter
+To enforce "drop off" after users have not been active, use the filter below so they disappear after 12 hours.
+
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/70466b86-a8a0-4f2c-bbb4-c57260204100)
+
+
 # Labels
 We use two scale dependent labels to provide details based on your zoom level.
 ## Zoomed Out
