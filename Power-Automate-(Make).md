@@ -17,6 +17,16 @@ Be sure to format this entry as shown.
 addSeconds('1970-1-1', div(triggerBody()?['feature']?['attributes']?['team_status_report_time'],1000))
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/c4f47d63-40fe-46b7-9900-509180b9f456)
 
+## Note: Formatting Date from Survey123 to Email
+Be sure to format this as shown to convert to Eastern Time (Zulu -4)
+
+formatDateTime(
+    addHours(
+        addSeconds('1970-01-01', div(int(triggerBody()?['feature']?['attributes']?['team_status_report_time']), 1000)),
+        -4
+    ),
+    'MM/dd/yyyy HH:mm'
+)
 
 # Team Fact Sheet (Add/Edit) to E-Mail
 
