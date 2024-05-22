@@ -6,7 +6,7 @@ https://survey123.arcgis.com/surveys/f0c2ab27da8f49e6bf98d28926b416a0/design
 ## Team Fact Sheet Design
 The Survey is setup in sections with additional questions for FEMA Task Forces. See note below about making changes to the Design!
 
-## Feature Layers settings
+## Feature Layers Settings
 Whenever you make a change in Survey123 Web Designer. 
 You have to go to these feature layers and make this specific change to editing so that more than just the person who entered the Survey can make updates.
 [9794a7 SARCOP v9 Team Fact Sheet Editable View (arcgis.com)](https://napsg.maps.arcgis.com/home/item.html?id=7f0fba474fc24e9dae655ba49a9794a7) - this one seems to repeatedly set itself back to only allowing editors to edit their own features. 
@@ -143,3 +143,4 @@ formatDateTime(
     'MM/dd/yyyy HH:mm'
 )
 # Flow: Team Fact Sheet Reminder E-mail
+More details coming soon.
