@@ -16,7 +16,7 @@ You have to go to these feature layers and make this specific change to editing 
 Be sure to check the settings for the Webhooks to make sure that they are set to both add and edit. 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/51bef02b-8c2e-439b-a0a0-fbf35f28fb20)
 
-# Make: Team Fact Sheet (Add/Edit) to Excel
+# Flow: Team Fact Sheet (Add/Edit) to Excel
 Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. 
 
 ## Basic Setup 
