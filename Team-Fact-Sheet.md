@@ -9,6 +9,8 @@ This is the documentation Wiki for SARCOP related to Team Fact Sheet and associa
 The Team Fact Sheet Survey was created in the Survey123 Web Designer - item: f0c2ab27da8f49e6bf98d28926b416a0
 https://survey123.arcgis.com/surveys/f0c2ab27da8f49e6bf98d28926b416a0/design
 
+IMPORTANT: When sharing a direct link to TFS, use the suffix ?isOrgSignIn=false so the end user is not prompted with the NAPSG log-in page. https://survey123.arcgis.com/share/f0c2ab27da8f49e6bf98d28926b416a0?isOrgSignIn=false
+
 ## Team Fact Sheet Design
 The Survey is setup in sections with additional questions for FEMA Task Forces. See note below about making changes to the Design!
 
