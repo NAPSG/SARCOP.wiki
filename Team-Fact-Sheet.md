@@ -58,97 +58,79 @@ Survey123 Configuration
 Send an E-mail Configuration
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/b8e05e04-b315-42a6-b104-44da1461f780)
 
-HTML 
+HTML Format 
 
 <!DOCTYPE html>
 <html>
 <head>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            font-size: 14px;
-        }
-        .section {
-            margin-bottom: 15px;
-        }
-        .bold {
-            font-weight: bold;
-        }
-        .underline {
-            text-decoration: underline;
-        }
-        /* Adjust the width of the content */
-        .content {
-            max-width: 500px; /* Adjust the value as needed */
-        }
-        /* Ensure resource type text doesn't get cut off */
-        .resource-type {
-            word-wrap: break-word;
-        }
-    </style>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+    .section {
+      margin-bottom: 15px;
+    }
+    .bold {
+      font-weight: bold;
+    }
+    .underline {
+      text-decoration: underline;
+    }
+    /* Adjust the width of the content */
+    .content {
+      max-width: 100%; /* Adjust the value as needed */
+    }
+    /* Ensure resource type text doesn't get cut off */
+    .resource-type {
+      word-wrap: break-word;
+    }
+  </style>
 </head>
 <body>
-    <div class="section">
-        <p>
-            Hello @{triggerOutputs()?['body/feature/attributes/point_of_contact_for_incident_m']},
-        </p>
-        <p>
-            Thank you for submitting your @{triggerOutputs()?['body/feature/attributes/deployment_or_training']} Team Fact Sheet (@{triggerOutputs()?['body/eventType']}) for @{triggerOutputs()?['body/feature/attributes/team_name']}. 
-        </p>
-    </div>
-    <div class="section">
-        <p>
-            <b>Resource:</b> @{triggerOutputs()?['body/feature/attributes/resource_type_names']}
-            <br>
-           <b>People:</b> @{triggerOutputs()?['body/feature/attributes/approximate_number_of_people_de']} people
-            <br>
-            <b>Type:</b> @{triggerOutputs()?['body/feature/attributes/tf_type']}
-            <br>
-            <b>Status:</b> @{triggerOutputs()?['body/feature/attributes/team_status']}
-            <br>
-            <b>Location:</b> @{triggerOutputs()?['body/feature/attributes/location_description']}
-            <br>
-            <b>City &amp; Zip:</b> @{triggerOutputs()?['body/feature/attributes/city']}, @{triggerOutputs()?['body/feature/attributes/zip']}
-            <br>
-            <b>Notable Activities:</b> @{triggerOutputs()?['body/feature/attributes/notable_activites']}
-            <br>
-            <b>Report Time:</b> @{formatDateTime(
-    addHours(
-        addSeconds('1970-01-01', div(int(triggerBody()?['feature']?['attributes']?['team_status_report_time']), 1000)),
-        -4
-    ),
-    'MM/dd/yyyy HH:mm'
-)} Eastern (Zulu -4)
-            <br>
-        </p>
-    </div>
-    <div class="section">
-        <p>
-           <b>Updating Your Team Fact Sheet:</b>
-            <br>
-            To update your status, access the existing Team Fact Sheet survey through this unique link: <a href="https://survey123.arcgis.com/share/f0c2ab27da8f49e6bf98d28926b416a0?mode=edit&amp;globalId=@{triggerOutputs()?['body/feature/result/globalId']}&amp;isOrgSignIn=false">Edit Survey</a>.
-        </p>
-    </div>
-    <div class="section">
-        <p>
-           <b>Important Note:</b>
-            <br>
-            If the link doesn't work, copy and paste it into your browser's address bar. If prompted to sign in to an organization-specific page, choose "not a member of this organization" and use your username (@{triggerOutputs()?['body/userInfo/username']}) and password. <a href="https://napsg.maps.arcgis.com/sharing/rest/content/items/cddf3583774e48fc94b4c2009b830a5a/data">See job-aid</a>
-        </p>
-    </div>
+  <div class="content">
+    <p>
+      Hello @{triggerOutputs()?['body/feature/attributes/point_of_contact_for_incident_m']},
+    </p>
+    <p>
+      Thank you for submitting your @{triggerOutputs()?['body/feature/attributes/deployment_or_training']} Team Fact Sheet (@{triggerOutputs()?['body/eventType']}) for @{triggerOutputs()?['body/feature/attributes/team_name']}.
+    </p>
+  </div>
+  <div class="content">
+    <p class="bold">
+      Report Details:
+    </p>
+    <p>
+      <b>Report Time:</b> @{formatDateTime(addHours(addSeconds('1970-01-01',div(int(triggerOutputs()?['body/feature/attributes/team_status_report_time']), 1000)),-4), 'MM/dd/yyyy HH:mm')} Eastern (Zulu -4)<br>
+      <b>Resource:</b>  @{triggerOutputs()?['body/feature/attributes/resource_type_names']}<br>
+      <b>People:</b> @{triggerOutputs()?['body/feature/attributes/approximate_number_of_people_de']} people<br>
+      <b>Type:</b>  @{triggerOutputs()?['body/feature/attributes/tf_type']}<br>
+      <b>Status:</b>  @{triggerOutputs()?['body/feature/attributes/team_status']}<br>
+      <b>Location:</b>  @{triggerOutputs()?['body/feature/attributes/location_description']}<br>
+      <b>City &amp; Zip:</b>  @{triggerOutputs()?['body/feature/attributes/city']}, @{triggerOutputs()?['body/feature/attributes/zip']}<br>
+      <b>Notable Activities:</b>  @{triggerOutputs()?['body/feature/attributes/notable_activites']}<br>
+      <b>Transit Status:</b>  @{triggerOutputs()?['body/feature/attributes/transit_status']}<br>
+      <b>Current Destination:</b>  @{triggerOutputs()?['body/feature/attributes/current_destination']}<br>
+      <b>ETA Delay:</b>  @{triggerOutputs()?['body/feature/attributes/eta_delay']}<br>
+      <b>Current ETA:</b>  @{formatDateTime(addHours(addSeconds('1970-01-01',div(int(triggerOutputs()?['body/feature/attributes/team_status_report_time']), 1000)),-4), 'MM/dd/yyyy HH:mm')} Eastern (Zulu -4)<br>
+    </p>
+  </div>
+  <div class="content">
+    <p class="bold">
+      Updating Your Team Fact Sheet:
+    </p>
+    <p>
+      To update your status, access the existing Team Fact Sheet survey through this unique link: <a href="https://survey123.arcgis.com/share/f0c2ab27da8f49e6bf98d28926b416a0?mode=edit&amp;globalId=@{triggerOutputs()?['body/feature/result/globalId']}&amp;isOrgSignIn=false">Edit Survey</a>.
+    </p>
+  </div>
 </body>
 </html>
 
 ## Note: Formatting Date from Survey123 to Email
-Be sure to format this as shown to convert to Eastern Time (Zulu -4)
+Be sure to format this as shown to convert to Eastern Time (Zulu -4). Also be careful as copying from GitHub appears to add spaces which breaks the expression.
 
-formatDateTime(
-    addHours(
-        addSeconds('1970-01-01', div(int(triggerBody()?['feature']?['attributes']?['team_status_report_time']), 1000)),
-        -4
-    ),
-    'MM/dd/yyyy HH:mm'
-)
+formatDateTime(addHours(addSeconds('1970-01-01', div(int(triggerBody()?['feature']?['attributes']?['team_status_report_time']), 1000)),-4),'MM/dd/yyyy HH:mm')
+
 # Flow: Team Fact Sheet Reminder E-mail
 More details coming soon.
 
