@@ -144,3 +144,13 @@ formatDateTime(
 )
 # Flow: Team Fact Sheet Reminder E-mail
 More details coming soon.
+
+# Team Fact Sheet Dashboard
+For awareness - I have created a Team Fact Sheet Dashboard - owned by nsargc_napsg
+App https://www.arcgis.com/apps/dashboards/f1bdf94be2c94c8c96e0b8654c7fcd9a
+Web Map [Team Fact Sheet Overview Web Map - Overview (arcgis.com)](https://napsg.maps.arcgis.com/home/item.html?id=489f5e3ab9044b24bc4325e4ad27257c)
+ 
+This is an ArcGIS Dashboard for quickly filtering and accessing Team Fact Sheet information and downloading attachments. The primary audience is the US&R IST Resource Unit Leader but may be used by NRCC SAR Unit Leader and similar roles.
+ 
+It defaults to only showing Deployed Teams and Delete This = No. 
+You can turn those off from the sidebar.
