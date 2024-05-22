@@ -1,4 +1,7 @@
 This is the documentation Wiki for SARCOP related to Team Fact Sheet and associated Power Automate / Make workflows.
+
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/b5f65343-d788-4584-927f-0fbc83181b6e)
+
 # Team Fact Sheet Survey123
 The Team Fact Sheet Survey was created in the Survey123 Web Designer - item: f0c2ab27da8f49e6bf98d28926b416a0
 https://survey123.arcgis.com/surveys/f0c2ab27da8f49e6bf98d28926b416a0/design
