@@ -1,6 +1,22 @@
 This is the documentation Wiki for SARCOP related to Team Fact Sheet and associated Power Automate / Make workflows.
+# Team Fact Sheet Survey123
+The Team Fact Sheet Survey was created in the Survey123 Web Designer - item: f0c2ab27da8f49e6bf98d28926b416a0
+https://survey123.arcgis.com/surveys/f0c2ab27da8f49e6bf98d28926b416a0/design
 
-# Team Fact Sheet (Add/Edit) to Excel
+## Team Fact Sheet Design
+The Survey is setup in sections with additional questions for FEMA Task Forces. See note below about making changes to the Design!
+
+## Feature Layers settings
+Whenever you make a change in Survey123 Web Designer. 
+You have to go to these feature layers and make this specific change to editing so that more than just the person who entered the Survey can make updates.
+[9794a7 SARCOP v9 Team Fact Sheet Editable View (arcgis.com)](https://napsg.maps.arcgis.com/home/item.html?id=7f0fba474fc24e9dae655ba49a9794a7) - this one seems to repeatedly set itself back to only allowing editors to edit their own features. 
+[5aa796 SARCOP v9 Team Fact Sheet Fieldworker View (arcgis.com)](https://napsg.maps.arcgis.com/home/item.html?id=0c62b522aa834d54bf23f1eb365aa796)
+
+## Team Fact Sheet Webhooks
+Be sure to check the settings for the Webhooks to make sure that they are set to both add and edit. 
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/51bef02b-8c2e-439b-a0a0-fbf35f28fb20)
+
+# Make: Team Fact Sheet (Add/Edit) to Excel
 Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. 
 
 ## Basic Setup 
@@ -12,7 +28,7 @@ Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/c98d3f01-9d24-4b88-83df-b8b10d3cb1d3)
 
 
-## Note: Formatting Date from Survey123 to Excel
+## Flow: Formatting Date from Survey123 to Excel
 Be sure to format this as shown to convert to Eastern Time (Zulu -4)
 
 formatDateTime(
@@ -24,7 +40,7 @@ formatDateTime(
 )
 
 
-# Team Fact Sheet (Add/Edit) to Teams / E-Mail
+# Flow: Team Fact Sheet (Add/Edit) to Teams / E-Mail
 This flow will send a Teams notification and email every time a new entry is added or when an entry is edited. 
 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/a53cd2c0-234d-4ff6-99f6-2f2b5ed752c8)
@@ -126,4 +142,4 @@ formatDateTime(
     ),
     'MM/dd/yyyy HH:mm'
 )
-# Team Fact Sheet Reminder E-mail
+# Flow: Team Fact Sheet Reminder E-mail
