@@ -1,4 +1,4 @@
-This is the documentation Wiki for SARCOP Related Power Automate / Make workflows.
+This is the documentation Wiki for SARCOP related to Team Fact Sheet and associated Power Automate / Make workflows.
 
 # Team Fact Sheet (Add/Edit) to Excel
 Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. 
