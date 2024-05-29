@@ -17,7 +17,6 @@ The Survey is setup in sections with additional questions for FEMA Task Forces. 
 ## Feature Layers Settings
 Whenever you make a change in Survey123 Web Designer - you *must* go to these feature layers and make this specific change to editing so that more than just the person who entered the Survey can make updates.
 [9794a7 SARCOP v9 Team Fact Sheet Editable View (arcgis.com)](https://napsg.maps.arcgis.com/home/item.html?id=7f0fba474fc24e9dae655ba49a9794a7) - this one seems to repeatedly set itself back to only allowing editors to edit their own features. 
-[5aa796 SARCOP v9 Team Fact Sheet Fieldworker View (arcgis.com)](https://napsg.maps.arcgis.com/home/item.html?id=0c62b522aa834d54bf23f1eb365aa796)
 
 ## Team Fact Sheet Webhooks
 Be sure to check the settings for the Webhooks to make sure that they are set to both add and edit. 
