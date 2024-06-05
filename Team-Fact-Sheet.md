@@ -35,16 +35,10 @@ Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet 
 
 
 ## Flow: Formatting Date from Survey123 to Excel
-Be sure to format this as shown to convert to Eastern Time (Zulu -4)
+Be sure to format this as shown to convert to Eastern Time (Zulu -4, and don't forget to update for -5 when Daylights Savings changes...)
 
-formatDateTime(
-    addHours(
-        addSeconds('1970-01-01', div(int(triggerBody()?['feature']?['attributes']?['team_status_report_time']), 1000)),
-        -4
-    ),
-    'MM/dd/yyyy HH:mm'
-)
-
+This .txt file is saved in the Projects / Team Fact Sheet folder
+![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/2a7bffec-7c51-4d19-893d-3f049fa77e7a)
 
 # Flow: Team Fact Sheet (Add/Edit) to Teams / E-Mail
 This flow will send a Teams notification and email every time a new entry is added or when an entry is edited. 
