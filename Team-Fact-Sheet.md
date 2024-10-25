@@ -1,5 +1,7 @@
 This is the documentation Wiki for SARCOP related to Team Fact Sheet and associated Power Automate / Make workflows.
 
+WATCH these videos to get oriented with the workflows. https://go.screenpal.com/u/FcTw/TeamFactSheet
+
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/b5f65343-d788-4584-927f-0fbc83181b6e)
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/98734594-0b07-4909-abc8-dfa610a5c068)
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/a289e4d7-3507-40d5-bd70-1a47a5f99fc3)
