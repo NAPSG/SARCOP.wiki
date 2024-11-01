@@ -56,8 +56,9 @@ Send an E-mail Configuration
 HTML Format for e-mail can be copied and pasted from here https://github.com/pjdohertygis/SARCOP/blob/62be7e7eb1ef5020d08b6a237a2e91932f318ef0/Team%20Fact%20Sheet%20to%20Email%20HTML.html
 
 # Flow: Team Fact Sheet Reminder E-mail
-More details coming soon. https://make.powerautomate.com/environments/Default-704f5648-5ff3-466f-8561-36dbea0440e6/flows/f2c3be91-4e2d-424b-aa06-ab3bfe158afe?backUrl=null
+We are using Power Automate ArcGIS Premium Connector to create an Email List variable as json, grab the primary plans contact email where "Delete This = No", and send an email at set time each day.
 ![image](https://github.com/user-attachments/assets/7fcba79d-63b4-4ce5-88ac-3418769ca598)
+https://make.powerautomate.com/environments/Default-704f5648-5ff3-466f-8561-36dbea0440e6/flows/f2c3be91-4e2d-424b-aa06-ab3bfe158afe?backUrl=null
 
 
 # Team Fact Sheet Dashboard
