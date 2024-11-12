@@ -21,11 +21,15 @@ Whenever you make a change in Survey123 Web Designer - you *must* go to these fe
 [9794a7 SARCOP v9 Team Fact Sheet Editable View (arcgis.com)](https://napsg.maps.arcgis.com/home/item.html?id=7f0fba474fc24e9dae655ba49a9794a7) - this one seems to repeatedly set itself back to only allowing editors to edit their own features. 
 
 ## Team Fact Sheet Webhooks
+Microsoft Power Automate is a webhook service provided in the Microsoft Office 365 platform.
+Doc: https://doc.arcgis.com/en/survey123/browser/create-surveys/webhooks.htm#ESRI_SECTION1_C52B77E37FAD462AB58F09982E381240
+
 Be sure to check the settings for the Webhooks to make sure that they are set to both add and edit. 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/51bef02b-8c2e-439b-a0a0-fbf35f28fb20)
 
 # Flow: Team Fact Sheet (Add/Edit) to Excel
-Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. Doc: https://www.esri.com/arcgis-blog/products/survey123/constituent-engagement/instantly-load-survey123-data-in-excel-with-microsoft-power-automate
+Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. 
+Doc: https://www.esri.com/arcgis-blog/products/survey123/constituent-engagement/instantly-load-survey123-data-in-excel-with-microsoft-power-automate
 
 ## Basic Setup 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/833ec59f-ab5a-4790-b1bb-58eeb0a2f4b1)
@@ -44,6 +48,7 @@ This .txt file is saved in the Projects / Team Fact Sheet folder
 
 # Flow: Team Fact Sheet (Add/Edit) to Teams / E-Mail
 This flow will send a Teams notification and email every time a new entry is added or when an entry is edited. 
+
 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/a53cd2c0-234d-4ff6-99f6-2f2b5ed752c8)
 
