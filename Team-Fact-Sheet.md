@@ -13,7 +13,7 @@ https://survey123.arcgis.com/surveys/f0c2ab27da8f49e6bf98d28926b416a0/design
 
 IMPORTANT: When sharing a direct link to TFS, use the suffix ?isOrgSignIn=false so the end user is not prompted with the NAPSG log-in page. https://survey123.arcgis.com/share/f0c2ab27da8f49e6bf98d28926b416a0?isOrgSignIn=false
 
-## Team Fact Sheet Design
+## Team Fact Sheet Design Notes
 The Survey is setup in sections with additional questions for FEMA Task Forces. See note below about making changes to the Design!
 
 ## Feature Layers Settings
@@ -25,7 +25,7 @@ Be sure to check the settings for the Webhooks to make sure that they are set to
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/51bef02b-8c2e-439b-a0a0-fbf35f28fb20)
 
 # Flow: Team Fact Sheet (Add/Edit) to Excel
-Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. 
+Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. Doc: https://www.esri.com/arcgis-blog/products/survey123/constituent-engagement/instantly-load-survey123-data-in-excel-with-microsoft-power-automate
 
 ## Basic Setup 
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/833ec59f-ab5a-4790-b1bb-58eeb0a2f4b1)
