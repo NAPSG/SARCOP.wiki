@@ -62,6 +62,26 @@ Every pop-up has a text box titled **Summary** with the 4-7 most critical items 
 
 ![image](https://github.com/user-attachments/assets/eafc856f-14d0-420c-baf4-a1988514bf2c)
 
+All pop-ups generally follow the same rich text styling.  Refer to each layer's text box screenshot for proper configuration.
+
+The Waypoints layer pop-up contains 4 different Fields lists and are categorized; reference each respective Field list's title.
+
+![image](https://github.com/user-attachments/assets/981c11c1-cf62-4c32-b760-43d6f41d7bdf)
+
+![image](https://github.com/user-attachments/assets/034b24e7-1108-4c6d-bc5c-3f43c68469a8)
+
+![image](https://github.com/user-attachments/assets/be677541-294f-4362-97c2-1019c5b71467)
+
+![image](https://github.com/user-attachments/assets/5db9b005-07f2-47ec-bf86-a68aff5be3fd)
+
+(!) NOTE: some field display names have been modified for a better user experience.  As of 03/04/2025, reference the pop-up screenshots here and the field display name configuration in SARCOP v9 Sandbox Internal Map and the v10 Master for the latest reference.  
+
+Examples include changing OBJECTID to ObjectID, DeleteThis to Send to Recycle Bin?, CreationDate to Time Uploaded to SARCOP, and many others.  
+
+### Labels
+Disabled
+
+![image](https://github.com/user-attachments/assets/e3b738f8-0f5b-476f-af29-8c0baf74bda0)
 
 
 
