@@ -120,3 +120,11 @@ Logistics Points are symbolize by Feature Category. The existing Logistics Point
 ### Fields List
 
 ![image](https://github.com/user-attachments/assets/a6a4f6ab-9bf4-4df4-a97d-4fab9b3d5299)
+
+### Pop-Up Sample
+
+![image](https://github.com/user-attachments/assets/b2cf38d0-89ef-41d5-8770-cc4a86d99b43)
+
+### Labels
+
+Labels are enabled and are a critical part of Logistics Points
