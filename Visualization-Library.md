@@ -4,7 +4,7 @@ This visualization library serves to capture layer configurations related to vis
 This resource begins with SARCOP v10 and is a living document.  Configurations captured here exist at the v10 Master IFS level, and allows for mid-incident / incident-specific changes to a view layer to be reverted back to the Master IFS post-incident.  POC for this library is Orlando Viera, NAPSG, oviera@publicsafetygis.org.
 
 ### [SARCOP Incident Feature Service v10 Master - a7625a](https://sargeo.maps.arcgis.com/home/item.html?id=b716d036201b458c8d61f25bbba7625a)
-Pages nested in this Visualizations Library Wiki refer to this layer as the "Master".  This layer, along with all other v10 assets, lives in the [SARGeo ArcGIS Online Organization](https://sargeo.maps.arcgis.com/home/index.html)
+Pages nested in this Visualizations Library Wiki refer to this layer as the "Master" or as "v10".  This layer, along with all other v10 assets, lives in the [SARGeo ArcGIS Online Organization](https://sargeo.maps.arcgis.com/home/index.html)
 
 # Waypoints - Clusters View
 In v10, the **Waypoints - Clusters View** is deprecated in favor of using aggregation directly in the **Waypoints** layer.  See the **Waypoints** section for aggregation configuration.
@@ -127,4 +127,9 @@ Logistics Points are symbolize by Feature Category. The existing Logistics Point
 
 ### Labels
 
-Labels are enabled and are a critical part of Logistics Points
+![image](https://github.com/user-attachments/assets/65a9552d-9ed4-4672-911c-2b8d16bdd0e4)
+
+![image](https://github.com/user-attachments/assets/60439ec6-ac87-4fa9-b994-c747cc15323e)
+
+
+
