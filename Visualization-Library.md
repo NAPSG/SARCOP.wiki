@@ -78,6 +78,11 @@ The Waypoints layer pop-up contains 4 different Fields lists and are categorized
 
 Examples include changing OBJECTID to ObjectID, DeleteThis to Send to Recycle Bin?, CreationDate to Time Uploaded to SARCOP, and many others.  
 
+### Pop-Up Sample
+
+![image](https://github.com/user-attachments/assets/52a04933-e636-4e2b-a5bd-648ed3c07fdd)
+
+
 ### Labels
 Disabled
 
