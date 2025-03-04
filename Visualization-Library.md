@@ -103,6 +103,10 @@ Logistics Points are symbolize by Feature Category. The existing Logistics Point
 
 ![image](https://github.com/user-attachments/assets/8fc3bc62-a890-446d-8905-fe66b6a57333)
 
+## Pertinent Properties
+
+![image](https://github.com/user-attachments/assets/cb45533c-9920-4a34-ade0-b99afec20bef)
+
 ## Pop-Ups
 
 ![image](https://github.com/user-attachments/assets/f425f677-8fa8-44ec-b9be-ad8b7dd0031d)
