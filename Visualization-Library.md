@@ -12,11 +12,11 @@ In v10, the **Waypoints - Clusters View** is deprecated in favor of using aggreg
 # Waypoints
 Symbology not captured here (yet).
 
-### Pertinent Properties
+## Pertinent Properties
 ![image](https://github.com/user-attachments/assets/6825b536-58e8-4fac-bb8b-3fd4ca1fd6bc)
 ![image](https://github.com/user-attachments/assets/b7437a70-3fe4-4bcf-bf2d-21f45dbc40e4)
 
-### Aggregation
+## Aggregation
 ![image](https://github.com/user-attachments/assets/2f725fa0-eccc-4c1c-8c5a-8dc3dc89812f)
 
 ![image](https://github.com/user-attachments/assets/acaf8af5-47c2-4fb4-834e-bcecd260bce3)
@@ -31,7 +31,7 @@ Symbology not captured here (yet).
 
 ![image](https://github.com/user-attachments/assets/66dcf11b-d7e8-4491-a1e4-66f359cc8ce7)
 
-### Pop-Ups
+## Pop-Ups
 ![image](https://github.com/user-attachments/assets/19ee2430-addd-4594-ae0d-57158ed74941)
 
 
@@ -43,6 +43,7 @@ Symbology not captured here (yet).
 
 ![image](https://github.com/user-attachments/assets/c9845ca6-905c-4094-b96b-81e8db375188)
 
+### Summary Text Box
 
 Every pop-up has a text box titled **Summary** with the 4-7 most critical items listed as field call-backs.  (!) NOTE: to match the title string field for the Fields Lists that follow, "Summary" is font size 21px and set by editing the source code.
 
@@ -64,6 +65,8 @@ Every pop-up has a text box titled **Summary** with the 4-7 most critical items 
 
 All pop-ups generally follow the same rich text styling.  Refer to each layer's text box screenshot for proper configuration.
 
+### Field Lists
+
 The Waypoints layer pop-up contains 4 different Fields lists and are categorized; reference each respective Field list's title.
 
 ![image](https://github.com/user-attachments/assets/981c11c1-cf62-4c32-b760-43d6f41d7bdf)
@@ -78,7 +81,7 @@ The Waypoints layer pop-up contains 4 different Fields lists and are categorized
 
 Examples include changing OBJECTID to ObjectID, DeleteThis to Send to Recycle Bin?, CreationDate to Time Uploaded to SARCOP, and many others.  
 
-### Pop-Up Sample
+## Pop-Up Sample
 
 ![image](https://github.com/user-attachments/assets/52a04933-e636-4e2b-a5bd-648ed3c07fdd)
 
@@ -97,6 +100,6 @@ Logistics Points are symbolize by Feature Category.  (!) The existing Logistics 
 
 ![image](https://github.com/user-attachments/assets/8fc3bc62-a890-446d-8905-fe66b6a57333)
 
-### Pop-Ups
+## Pop-Ups
 
 
