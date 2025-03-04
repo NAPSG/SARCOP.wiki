@@ -34,12 +34,13 @@ Symbology not captured here (yet).
 ## Pop-Ups
 ![image](https://github.com/user-attachments/assets/19ee2430-addd-4594-ae0d-57158ed74941)
 
+### Titles
 
 **Titles** for ALL pop-ups will contain the layer name and relevant field, i.e., Incident Area: {event_name}, Logistics: {feature_category}, etc.
 
 ![image](https://github.com/user-attachments/assets/98b65b7c-31ab-4031-9951-199ccd251a2e)
 
-**Attachments**
+### Attachments
 
 ![image](https://github.com/user-attachments/assets/c9845ca6-905c-4094-b96b-81e8db375188)
 
@@ -86,7 +87,7 @@ Examples include changing OBJECTID to ObjectID, DeleteThis to Send to Recycle Bi
 ![image](https://github.com/user-attachments/assets/52a04933-e636-4e2b-a5bd-648ed3c07fdd)
 
 
-### Labels
+## Labels
 Disabled
 
 ![image](https://github.com/user-attachments/assets/e3b738f8-0f5b-476f-af29-8c0baf74bda0)
