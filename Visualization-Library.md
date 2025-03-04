@@ -29,5 +29,11 @@ Symbology not captured here (yet).
 
 ![image](https://github.com/user-attachments/assets/67e45419-e2a3-4130-bb66-b9e4f87756b1)
 
+![image](https://github.com/user-attachments/assets/66dcf11b-d7e8-4491-a1e4-66f359cc8ce7)
 
+### Pop-Ups
+![image](https://github.com/user-attachments/assets/19ee2430-addd-4594-ae0d-57158ed74941)
+
+Titles for ALL pop-ups will contain the layer name and relevant field, i.e., Incident Area: {event_name}, Logistics: {feature_category}, etc.
+![image](https://github.com/user-attachments/assets/98b65b7c-31ab-4031-9951-199ccd251a2e)
 
