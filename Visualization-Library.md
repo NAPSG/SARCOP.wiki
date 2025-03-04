@@ -127,7 +127,7 @@ Logistics Points are symbolize by Feature Category. The existing Logistics Point
 
 ### Labels
 
-![image](https://github.com/user-attachments/assets/65a9552d-9ed4-4672-911c-2b8d16bdd0e4)
+![image](https://github.com/user-attachments/assets/8039e89d-b64c-4867-8819-4cb819c88e7f)
 
 ![image](https://github.com/user-attachments/assets/60439ec6-ac87-4fa9-b994-c747cc15323e)
 
