@@ -34,7 +34,14 @@ Symbology not captured here (yet).
 ### Pop-Ups
 ![image](https://github.com/user-attachments/assets/19ee2430-addd-4594-ae0d-57158ed74941)
 
-Titles for ALL pop-ups will contain the layer name and relevant field, i.e., Incident Area: {event_name}, Logistics: {feature_category}, etc.
+
+**Titles **for ALL pop-ups will contain the layer name and relevant field, i.e., Incident Area: {event_name}, Logistics: {feature_category}, etc.
 
 ![image](https://github.com/user-attachments/assets/98b65b7c-31ab-4031-9951-199ccd251a2e)
 
+**Attachments**
+
+![image](https://github.com/user-attachments/assets/c9845ca6-905c-4094-b96b-81e8db375188)
+
+
+Every pop-up has a text box titled **Summary** with the 4-7 most critical items listed as field call-backs.  (!) NOTE: to match the title string field for the Fields Lists that follow, "Summary" is font size 21px and set by editing the source code.  1) Open the text content box
