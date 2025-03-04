@@ -95,7 +95,7 @@ Disabled
 
 # Logistics Points
 
-Logistics Points are symbolize by Feature Category.  (!) The existing Logistics Points vectors are small, and you may need to bump the px up to 24px to achieve proper visualization.
+Logistics Points are symbolize by Feature Category. The existing Logistics Points vectors are small, and you may need to bump the px up to 24px to achieve proper visualization.
 
 ![image](https://github.com/user-attachments/assets/adc8f5dd-c0bd-4ca2-a74f-b25ccf7413d7)
 
@@ -103,4 +103,20 @@ Logistics Points are symbolize by Feature Category.  (!) The existing Logistics 
 
 ## Pop-Ups
 
+![image](https://github.com/user-attachments/assets/f425f677-8fa8-44ec-b9be-ad8b7dd0031d)
 
+### Title
+
+![image](https://github.com/user-attachments/assets/06107595-450f-4ac9-9022-65592ec603f8)
+
+### Attachments
+
+![image](https://github.com/user-attachments/assets/c7287635-5b4d-4c9b-9e3e-faaf8e371709)
+
+### Summary Text Box
+
+![image](https://github.com/user-attachments/assets/aef2910d-4f0b-421d-a8e4-bc6038f4268a)
+
+### Fields List
+
+![image](https://github.com/user-attachments/assets/a6a4f6ab-9bf4-4df4-a97d-4fab9b3d5299)
