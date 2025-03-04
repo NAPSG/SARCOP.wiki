@@ -1,8 +1,16 @@
 # Overview
-This visualization library serves to capture layer configurations related to visibility range, transparency, effects, aggregation, pop-ups, field display names, and labeling.  This resource begins with SARCOP v10 and is a living document.  Configurations captured here exist at the v10 Master IFS level, and allows for mid-incident / incident-specific changes to a view layer to be reverted back to the Master IFS post-incident.  POC for this library is Orlando Viera, NAPSG, oviera@publicsafetygis.org.
+This visualization library serves to capture layer configurations related to visibility range, transparency, effects, aggregation, pop-ups, field display names, and labeling.  It is not exhaustive, but instead serves to capture the finer differences in visual language between layers.  This is NOT a symbology hosting library with files (yet). If a particular visualization feature is missing, such as aggregation, it is assumed to be off / disabled and not relevant to the respective layer.
+
+This resource begins with SARCOP v10 and is a living document.  Configurations captured here exist at the v10 Master IFS level, and allows for mid-incident / incident-specific changes to a view layer to be reverted back to the Master IFS post-incident.  POC for this library is Orlando Viera, NAPSG, oviera@publicsafetygis.org.
 
 ### [SARCOP Incident Feature Service v10 Master - a7625a](https://sargeo.maps.arcgis.com/home/item.html?id=b716d036201b458c8d61f25bbba7625a)
 Pages nested in this Visualizations Library Wiki refer to this layer as the "Master".  This layer, along with all other v10 assets live in the [SARGeo ArcGIS Online Organization](https://sargeo.maps.arcgis.com/home/index.html)
 
 # Waypoints - Clusters View
 In v10, the **Waypoints - Clusters View** is deprecated in favor of using aggregation directly in the **Waypoints** layer.  See the **Waypoints** section for aggregation configuration.
+
+# Waypoints
+Symbology not captured here (yet).
+
+![image](https://github.com/user-attachments/assets/6825b536-58e8-4fac-bb8b-3fd4ca1fd6bc)
+![image](https://github.com/user-attachments/assets/b7437a70-3fe4-4bcf-bf2d-21f45dbc40e4)
