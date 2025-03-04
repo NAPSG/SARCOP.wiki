@@ -3,3 +3,6 @@ This visualization library serves to capture layer configurations related to vis
 
 ### [SARCOP Incident Feature Service v10 Master - a7625a](https://sargeo.maps.arcgis.com/home/item.html?id=b716d036201b458c8d61f25bbba7625a)
 Pages nested in this Visualizations Library Wiki refer to this layer as the "Master".  This layer, along with all other v10 assets live in the [SARGeo ArcGIS Online Organization](https://sargeo.maps.arcgis.com/home/index.html)
+
+# Waypoints - Clusters View
+In v10, the **Waypoints - Clusters View** is deprecated in favor of using aggregation directly in the **Waypoints** layer.  See the **Waypoints** section for aggregation configuration.
