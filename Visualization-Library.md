@@ -1,0 +1,2 @@
+# Overview
+This visualization library serves to capture layer configurations related to visibility range, transparency, effects, aggregation, pop-ups, field display names, and labeling.  This resource begins with SARCOP v10 and is a living document.  Configurations captured here exist at the v10 Master IFS level, and allows for mid-incident / incident-specific changes to a view layer to be reverted back to the Master IFS post-incident.  POC for this library is Orlando Viera, NAPSG, oviera@publicsafetygis.org.
