@@ -15,3 +15,14 @@ Symbology not captured here (yet).
 ### Pertinent Properties
 ![image](https://github.com/user-attachments/assets/6825b536-58e8-4fac-bb8b-3fd4ca1fd6bc)
 ![image](https://github.com/user-attachments/assets/b7437a70-3fe4-4bcf-bf2d-21f45dbc40e4)
+
+### Aggregation
+![image](https://github.com/user-attachments/assets/2f725fa0-eccc-4c1c-8c5a-8dc3dc89812f)
+![image](https://github.com/user-attachments/assets/acaf8af5-47c2-4fb4-834e-bcecd260bce3)
+![image](https://github.com/user-attachments/assets/04bc3ee1-5370-4189-92e8-abf20e63bb14)
+![image](https://github.com/user-attachments/assets/60e24fa8-4608-4c0c-8534-ecffbc7824ae)
+![image](https://github.com/user-attachments/assets/7046a89b-e10f-49c3-88d0-bb3ce3c6cf40)
+![image](https://github.com/user-attachments/assets/67e45419-e2a3-4130-bb66-b9e4f87756b1)
+
+
+
