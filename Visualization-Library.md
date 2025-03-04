@@ -44,4 +44,24 @@ Symbology not captured here (yet).
 ![image](https://github.com/user-attachments/assets/c9845ca6-905c-4094-b96b-81e8db375188)
 
 
-Every pop-up has a text box titled **Summary** with the 4-7 most critical items listed as field call-backs.  (!) NOTE: to match the title string field for the Fields Lists that follow, "Summary" is font size 21px and set by editing the source code.  1) Open the text content box
+Every pop-up has a text box titled **Summary** with the 4-7 most critical items listed as field call-backs.  (!) NOTE: to match the title string field for the Fields Lists that follow, "Summary" is font size 21px and set by editing the source code.
+
+1) Open the Text content box
+
+![image](https://github.com/user-attachments/assets/78502e39-b52f-4e3a-bdab-19f4d93a193a)
+
+2) Highlight "Summary" and set a font size; pick any
+
+![image](https://github.com/user-attachments/assets/de8dd32c-fe1d-4dbd-a876-1d0d2ed92982)
+
+3) Open the source code and change the font size you selected to 21px
+
+![image](https://github.com/user-attachments/assets/9ceedace-d64b-4adb-861d-8a6fc21eb54e)
+
+4) Click "Source" again to return to the text box
+
+![image](https://github.com/user-attachments/assets/eafc856f-14d0-420c-baf4-a1988514bf2c)
+
+
+
+
