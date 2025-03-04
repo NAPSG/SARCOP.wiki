@@ -12,5 +12,6 @@ In v10, the **Waypoints - Clusters View** is deprecated in favor of using aggreg
 # Waypoints
 Symbology not captured here (yet).
 
+### Pertinent Properties
 ![image](https://github.com/user-attachments/assets/6825b536-58e8-4fac-bb8b-3fd4ca1fd6bc)
 ![image](https://github.com/user-attachments/assets/b7437a70-3fe4-4bcf-bf2d-21f45dbc40e4)
