@@ -151,5 +151,14 @@ Logistics Points are symbolize by Feature Category. The existing Logistics Point
 
 ![image](https://github.com/user-attachments/assets/60439ec6-ac87-4fa9-b994-c747cc15323e)
 
+# Tracklogs
+
+Symbology not listed here (yet).
+
+## Pertinent Properties
+
+Transparency for Tracklogs is set to 25%.  The purpose of this is to not block basemap street labels and other centerline data, as Tracklogs by nature follow paths of ingress / egress and established roads can get congested with Tracklog line data.  In highly congested incidents, such as the Lahaina Fire, it may be necessary to increase transparency so as not to occlude areas with congested point data.  
+
+![image](https://github.com/user-attachments/assets/bfd32122-a511-47bb-98ae-48651dc9a5cd)
 
 
