@@ -38,7 +38,7 @@ Symbology not captured here (yet).
 
 ### Titles
 
-**Titles** for ALL pop-ups will contain the layer name and relevant field, i.e., Incident Area: {event_name}, Logistics: {feature_category}, etc.
+**Titles** for ALL pop-ups will contain the layer name and relevant field in the singular, i.e., Incident Area: {event_name}, Logistics Point: {feature_category}, etc.
 
 ![image](https://github.com/user-attachments/assets/98b65b7c-31ab-4031-9951-199ccd251a2e)
 
@@ -66,9 +66,9 @@ Every pop-up has a text box titled **Summary** with the 4-7 most critical items 
 
 ![image](https://github.com/user-attachments/assets/a331b6d9-90ed-404b-9bc5-dd2c28339417)
 
-All pop-ups generally follow the same rich text styling.  Refer to each layer's text box screenshot for proper configuration.
+All pop-ups generally follow the same rich text styling.  Refer to each layer's text box screenshot and source code for proper configuration.
 
-For **Waypoints**, here's the source code for pop-ups in v9:
+For **Waypoints**, here's the source code for pop-ups from v9 (field names may differ):
 
 <p>
     <span style="font-size:21px;">Summary</span><br>
