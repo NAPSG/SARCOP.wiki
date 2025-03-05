@@ -52,7 +52,7 @@ Every pop-up has a text box titled **Summary** with the 4-7 most critical items 
 
 1) Open the Text content box
 
-![image](https://github.com/user-attachments/assets/78502e39-b52f-4e3a-bdab-19f4d93a193a)
+![image](https://github.com/user-attachments/assets/7c925616-b093-4506-a5c7-0857f63f600e)
 
 2) Highlight "Summary" and set a font size; pick any
 
@@ -64,9 +64,23 @@ Every pop-up has a text box titled **Summary** with the 4-7 most critical items 
 
 4) Click "Source" again to return to the text box
 
-![image](https://github.com/user-attachments/assets/eafc856f-14d0-420c-baf4-a1988514bf2c)
+![image](https://github.com/user-attachments/assets/a331b6d9-90ed-404b-9bc5-dd2c28339417)
 
 All pop-ups generally follow the same rich text styling.  Refer to each layer's text box screenshot for proper configuration.
+
+For **Waypoints**, here's the source code for pop-ups in v9:
+
+<p>
+    <span style="font-size:21px;">Summary</span><br>
+    <br>
+    <span><strong>{start_time}</strong></span><strong> </strong><span>at <strong>{MGRS}&nbsp;</strong></span><br>
+    <br>
+    By <span><strong>{team_user}</strong> from <strong>Squad</strong> <strong>{squad_id} ({team_name})</strong></span><br>
+    <br>
+    Comments: <span><strong>{general_comments}&nbsp;</strong></span><br>
+    <br>
+    Follow-Up Status: <span><strong>{followup_status}</strong></span>
+</p>
 
 ### Field Lists
 
@@ -74,7 +88,7 @@ The Waypoints layer pop-up contains 4 different Fields lists and are categorized
 
 ![image](https://github.com/user-attachments/assets/981c11c1-cf62-4c32-b760-43d6f41d7bdf)
 
-![image](https://github.com/user-attachments/assets/034b24e7-1108-4c6d-bc5c-3f43c68469a8)
+![image](https://github.com/user-attachments/assets/4d9423ff-b586-4428-a97c-a7a70e405834)
 
 ![image](https://github.com/user-attachments/assets/be677541-294f-4362-97c2-1019c5b71467)
 
