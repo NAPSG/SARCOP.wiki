@@ -194,7 +194,7 @@ An expression is used in the Summary text box to convert the distance covered fi
 
 ![image](https://github.com/user-attachments/assets/a2e06d12-e5f9-4bb2-b300-861f882f3172)
 
-Var distance = Length($feature, 'miles')
-return round(distance,2) + " miles"
+`Var distance = Length($feature, 'miles')`
+`return round(distance,2) + " miles"`
 
 
