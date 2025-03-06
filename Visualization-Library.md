@@ -161,4 +161,6 @@ Transparency for Tracklogs is set to 25%.  The purpose of this is to not block b
 
 ![image](https://github.com/user-attachments/assets/bfd32122-a511-47bb-98ae-48651dc9a5cd)
 
+## Pop-Ups
+
 
