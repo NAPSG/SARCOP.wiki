@@ -311,9 +311,11 @@ Divisions are symbolized by the status attribute.
 ![image](https://github.com/user-attachments/assets/b4c92103-7897-4542-a89a-df2e7c96cb9d)
 
 Fill
+
 ![image](https://github.com/user-attachments/assets/e55c9ef4-dd17-4b88-8ee2-108799391da5)
 
 Outline
+
 ![image](https://github.com/user-attachments/assets/81367118-88a8-4f61-b5cc-68301692b8a9)
 
 ### Active
