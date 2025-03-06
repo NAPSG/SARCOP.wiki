@@ -414,7 +414,7 @@ Not captured here (yet).
 
 ### Attribute Expressions
 
-Search Segments uses several Arcade scripts to intersect a variety of information
+Search Segments use several Arcade scripts to intersect a variety of information
 
 ![image](https://github.com/user-attachments/assets/f9c6959a-1c27-473b-a8f8-d4bbf2647080)
 
