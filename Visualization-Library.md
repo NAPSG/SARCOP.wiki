@@ -157,10 +157,44 @@ Symbology not listed here (yet).
 
 ## Pertinent Properties
 
-Transparency for Tracklogs is set to 25%.  The purpose of this is to not block basemap street labels and other centerline data, as Tracklogs by nature follow paths of ingress / egress and established roads can get congested with Tracklog line data.  In highly congested incidents, such as the Lahaina Fire, it may be necessary to increase transparency so as not to occlude areas with congested point data.  
+Transparency for **Tracklogs** is set to 25%.  The purpose of this is to not block basemap street labels and other centerline data, as Tracklogs by nature follow paths of ingress / egress and established roads can get congested with Tracklog line data.  In highly congested incidents, such as the Lahaina Fire, it may be necessary to increase transparency so as not to occlude areas with congested point data.  
 
 ![image](https://github.com/user-attachments/assets/bfd32122-a511-47bb-98ae-48651dc9a5cd)
 
 ## Pop-Ups
+
+![image](https://github.com/user-attachments/assets/859e6a92-f739-447c-9ef5-1be63de1a01b)
+
+### Title
+
+![image](https://github.com/user-attachments/assets/2ffe8b7d-2a06-426a-a857-2167c48be31e)
+
+### Attachments
+
+![image](https://github.com/user-attachments/assets/3d64a688-3368-4cf0-8eaa-f0eca1e69add)
+
+![image](https://github.com/user-attachments/assets/9f96faae-030b-442c-8a40-a9350c20d4de)
+
+<p>
+    <span style="font-size:21px;">Summary</span><br>
+    <br>
+    <span><strong>{mission_type}</strong></span> by <span><strong>{team_user}</strong></span> from <strong>Squad </strong><span><strong>{team_squad}</strong></span><strong> (</strong><span><strong>{team_name}</strong></span><strong>)</strong><br>
+    <br>
+    Started on <span><strong>{start_time}</strong></span><br>
+    Ended on <span><strong>{end_time}</strong></span><br>
+    <br>
+    Distance covered: <span><strong>{expression/expression0}</strong></span><strong>&nbsp;</strong><br>
+    <br>
+    Comments: <span><strong>{team_comments}</strong></span><strong>&nbsp;</strong>
+</p>
+
+An expression is used in the Summary text box to convert the distance covered field into miles:
+
+![image](https://github.com/user-attachments/assets/4c79e59a-2fe7-4107-a24a-16e1b1ea3e00)
+
+![image](https://github.com/user-attachments/assets/a2e06d12-e5f9-4bb2-b300-861f882f3172)
+
+Var distance = Length($feature, 'miles')
+return round(distance,2) + " miles"
 
 
