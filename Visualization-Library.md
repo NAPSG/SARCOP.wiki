@@ -199,4 +199,22 @@ An expression is used in the Summary text box to convert the shape length field 
 `Var distance = Length($feature, 'miles')`
 `return round(distance,2) + " miles"`
 
+### Fields Lists
+
+![image](https://github.com/user-attachments/assets/68d38ded-c9dc-4e94-9f32-7285dd73ccbf)
+
+![image](https://github.com/user-attachments/assets/5f2d8182-e0af-4f51-bfaf-7fa884e3bb2f)
+
+# Incident Area
+
+## Symbology
+
+![image](https://github.com/user-attachments/assets/f25b7d88-3969-460e-996c-0760fff97d74)
+
+![image](https://github.com/user-attachments/assets/ed08819a-daab-42fd-91c2-8ece0982d942)
+
+Select the second line style option:
+
+![image](https://github.com/user-attachments/assets/d30c441a-d6cd-4a74-91e8-cef34e06586a)
+
 
