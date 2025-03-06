@@ -173,6 +173,8 @@ Transparency for **Tracklogs** is set to 25%.  The purpose of this is to not blo
 
 ![image](https://github.com/user-attachments/assets/3d64a688-3368-4cf0-8eaa-f0eca1e69add)
 
+### Summary Text Box
+
 ![image](https://github.com/user-attachments/assets/9f96faae-030b-442c-8a40-a9350c20d4de)
 
 `<p>`
