@@ -418,6 +418,7 @@ Search Segments uses several Arcade scripts to intersect a variety of informatio
 
 ![image](https://github.com/user-attachments/assets/f9c6959a-1c27-473b-a8f8-d4bbf2647080)
 
+
 Estimated Buildings
 
 ![image](https://github.com/user-attachments/assets/e6130e80-a652-432d-b53f-914339f69469)
@@ -429,6 +430,7 @@ Estimated Buildings
 `var countBuildings = Count(Intersects(buildings,$feature))`
 
 `return countBuildings`
+
 
 Total Waypoints in Segment
 
@@ -444,6 +446,7 @@ Total Waypoints in Segment
 
 `return countWaypoints`
 
+
 Area (Acres)
 
 ![image](https://github.com/user-attachments/assets/8a8c96c5-e963-41d5-88dc-7453e6ca552d)
@@ -451,6 +454,7 @@ Area (Acres)
 `var SegArea = AreaGeodetic($feature, 'acres')`
 `var roundedSegArea = Round(SegArea,2)`
 `return roundedSegArea`
+
 
 Building Density per Acre
 
@@ -471,6 +475,7 @@ Building Density per Acre
 `var BuildingDensity = Round(CountBuildings/SegmentArea)`
 
 `return BuildingDensity`
+
 
 Estimated Population
 
@@ -505,3 +510,34 @@ Estimated Population
 
 `return Concatenate(sum(unique_blocks))`
 
+### Title
+
+![image](https://github.com/user-attachments/assets/784822f4-2d2f-4212-9384-c20efa7817c3)
+
+### Attachments
+
+![image](https://github.com/user-attachments/assets/3680ef31-8311-4d79-b23b-e83739ac6489)
+
+### Summary Text Box
+
+![image](https://github.com/user-attachments/assets/a6a0c9f2-60bd-433f-8602-5f7361d6d073)
+
+`<p>`
+    `<span style="font-size:21px;">Summary</span><br>`
+    `<br>`
+    `Status: <span><strong>{completion_status}</strong></span><br>`
+    `<br>`
+    `Mission Type: <span><strong>{mission_type}</strong></span><br>`
+    `<br>`
+    `Team: <span><strong>{team_name}</strong></span><br>`
+    `<br>`
+    `Comments: <span><strong>{team_comments}</strong></span><br>`
+    `<br>`
+    `Work Area Description: <span><strong>{work_area}</strong></span><strong>&nbsp;</strong>`
+`</p>`
+
+### Fields Lists
+
+![image](https://github.com/user-attachments/assets/f2c2ec37-089d-4149-a96c-d2a0bcf43baa)
+
+![image](https://github.com/user-attachments/assets/b8a6f37d-bc9e-41ad-a24d-df3894a931de)
