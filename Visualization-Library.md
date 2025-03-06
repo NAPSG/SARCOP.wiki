@@ -351,3 +351,157 @@ It is critical to adjust the sliders to the following values:
 ![image](https://github.com/user-attachments/assets/d68bbc0b-e29c-45f2-9fea-abfbd6efe020)
 
 The transparency-by-attribute script and sliders are subject to change after v10 launch.
+
+## Pop-Ups
+
+![image](https://github.com/user-attachments/assets/4f7872e8-ee03-4d73-bc45-27cc645d2080)
+
+### Title
+
+![image](https://github.com/user-attachments/assets/6b72b059-3401-4f22-8686-b1c6cd3bd678)
+
+### Summary Text Box
+
+![image](https://github.com/user-attachments/assets/16d85698-5eaa-449c-9d3c-ccae61ee5755)
+
+`<p>`
+    `<span style="font-size:21px;">Summary</span><br>`
+    `<br>`
+    `Division: <span><strong>{division}</strong></span><strong>&nbsp;</strong><br>`
+    `<br>`
+    `Status: <span><strong>{Status}</strong></span><strong>&nbsp;</strong><br>`
+    `<br>`
+    `Resources Assigned: <span><strong>{resources_assigned}</strong></span><strong>&nbsp;</strong><br>`
+    `<br>`
+    `Branch / Incident: <span><strong>{branch}</strong></span><strong>&nbsp;/ </strong><span><strong>{event_name}</strong></span><strong>&nbsp;</strong>`
+`</p>`
+
+### Fields List
+
+![image](https://github.com/user-attachments/assets/db481a73-f3fe-49ce-8b21-a1885edde4d2)
+
+### Labels
+
+![image](https://github.com/user-attachments/assets/fd35b368-85a2-4129-9f00-f9e73f1b9f04)
+
+![image](https://github.com/user-attachments/assets/c980dcc0-ed07-44f0-affb-2092cb2c0c1b)
+
+![image](https://github.com/user-attachments/assets/c2b7d3a6-7187-4c09-84a2-40bf4fc8870d)
+
+![image](https://github.com/user-attachments/assets/83236cae-8502-4543-81df-75928557be0c)
+
+![image](https://github.com/user-attachments/assets/308324fc-9fe2-4d18-94b8-1bb3e417f141)
+
+![image](https://github.com/user-attachments/assets/d11b1ae2-907c-4fb5-b00a-d435ddee0a81)
+
+### Pop-Up Sample
+
+![image](https://github.com/user-attachments/assets/97fa512e-d421-4805-8d38-4b56974a3dba)
+
+# Search Segments
+
+## Symbology
+
+Not captured here (yet).
+
+## Pertinent Properties
+
+![image](https://github.com/user-attachments/assets/44e9029a-5f9b-467d-aa24-3609bf39f45d)
+
+## Pop-Ups
+
+![image](https://github.com/user-attachments/assets/6b4aca6e-94fb-4708-bf31-3ebe18d39d7b)
+
+### Attribute Expressions
+
+Search Segments uses several Arcade scripts to intersect a variety of information
+
+![image](https://github.com/user-attachments/assets/f9c6959a-1c27-473b-a8f8-d4bbf2647080)
+
+Estimated Buildings
+
+![image](https://github.com/user-attachments/assets/e6130e80-a652-432d-b53f-914339f69469)
+
+`var itemID = 'bb69f10baf334d4c935a0fb23d758f38'`
+`var prtl = Portal("https://www.arcgis.com")`
+`var buildings = FeatureSetByPortalItem(prtl,itemID, 0)`
+
+`var countBuildings = Count(Intersects(buildings,$feature))`
+
+`return countBuildings`
+
+Total Waypoints in Segment
+
+![image](https://github.com/user-attachments/assets/ef665888-b789-4dc2-a9b7-544002d9ecfd)
+
+`// Write a script that returns a value that will be used to draw features.`
+`// get the count for all buildings in an assignment area`
+`var ItemID = '5f67f852d0f043799d7509efdaa16ad2'`
+`var prtl = Portal("https://www.arcgis.com")`
+`var waypoints = FeatureSetByPortalItem(prtl,itemID, 1)`
+
+`var countWaypoints = Count(Intersects(waypoints,$feature))`
+
+`return countWaypoints`
+
+Area (Acres)
+
+![image](https://github.com/user-attachments/assets/8a8c96c5-e963-41d5-88dc-7453e6ca552d)
+
+`var SegArea = AreaGeodetic($feature, 'acres')`
+`var roundedSegArea = Round(SegArea,2)`
+`return roundedSegArea`
+
+Building Density per Acre
+
+![image](https://github.com/user-attachments/assets/9c9fd704-96fa-4017-a202-d2dc3a3d6f0e)
+
+`// Write a script to return a value to show in the pop-up.`
+`// For example, get the average of 4 fields:`
+`// Average($feature.SalesQ1, $feature.SalesQ2, $feature.SalesQ3, $feature.SalesQ4)`
+
+`var itemID = '8e5577dfa01142d0a9aa455bb7ed9bf8'`
+`var prtl = Portal("https://www.arcgis.com")`
+`var buildings = FeatureSetByPortalItem(prtl,itemID, 0)`
+
+`var CountBuildings = Count(Intersects(buildings,$feature))`
+
+`var SegmentArea = AreaGeodetic($feature, 'acres')`
+
+`var BuildingDensity = Round(CountBuildings/SegmentArea)`
+
+`return BuildingDensity`
+
+Estimated Population
+
+![image](https://github.com/user-attachments/assets/2e7bfbee-c0b6-41f1-8c9c-ece506d3190a)
+
+`// get the layer with population values (Census blocks)`
+`var portal = Portal('https://arcgis.com')`
+`var blocks = FeatureSetByPortalItem(`
+    `portal,`
+    `'b3642e91b49548f5af772394b0537681',`
+    `0,`
+    `['P0010001']`
+`)`
+
+`// intersect feature with census blocks`
+`var xs = Intersects(`
+    `$feature,`
+    `blocks`
+`)`
+
+`// create array of intersected blocks`
+`var c_array = []`
+
+`for (var c in xs){`
+    `Push(c_array, c['P0010001'])`
+`}`
+
+`// remove duplicates`
+`var unique_blocks = Distinct(c_array)`
+
+`// concatenate array, return string`
+
+`return Concatenate(sum(unique_blocks))`
+
