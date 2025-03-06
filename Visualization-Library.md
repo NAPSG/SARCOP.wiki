@@ -175,18 +175,18 @@ Transparency for **Tracklogs** is set to 25%.  The purpose of this is to not blo
 
 ![image](https://github.com/user-attachments/assets/9f96faae-030b-442c-8a40-a9350c20d4de)
 
-<p>
-    <span style="font-size:21px;">Summary</span><br>
-    <br>
-    <span><strong>{mission_type}</strong></span> by <span><strong>{team_user}</strong></span> from <strong>Squad </strong><span><strong>{team_squad}</strong></span><strong> (</strong><span><strong>{team_name}</strong></span><strong>)</strong><br>
-    <br>
-    Started on <span><strong>{start_time}</strong></span><br>
-    Ended on <span><strong>{end_time}</strong></span><br>
-    <br>
-    Distance covered: <span><strong>{expression/expression0}</strong></span><strong>&nbsp;</strong><br>
-    <br>
-    Comments: <span><strong>{team_comments}</strong></span><strong>&nbsp;</strong>
-</p>
+`<p>`
+    `<span style="font-size:21px;">Summary</span><br>`
+    `<br>`
+    `<span><strong>{mission_type}</strong></span> by <span><strong>{team_user}</strong></span> from <strong>Squad </strong><span><strong>{team_squad}</strong></span><strong> (</strong><span><strong>{team_name}</strong></span><strong>)</strong><br>`
+    `<br>`
+    `Started on <span><strong>{start_time}</strong></span><br>`
+    `Ended on <span><strong>{end_time}</strong></span><br>`
+    `<br>`
+    `Distance covered: <span><strong>{expression/expression0}</strong></span><strong>&nbsp;</strong><br>`
+    `<br>`
+    `Comments: <span><strong>{team_comments}</strong></span><strong>&nbsp;</strong>`
+`</p>`
 
 An expression is used in the Summary text box to convert the shape length field into miles:
 
