@@ -98,16 +98,14 @@ The Waypoints layer pop-up contains 4 different Fields lists and are categorized
 
 Examples include changing OBJECTID to ObjectID, DeleteThis to Send to Recycle Bin?, CreationDate to Time Uploaded to SARCOP, and many others.  
 
-## Pop-Up Sample
-
-![image](https://github.com/user-attachments/assets/52a04933-e636-4e2b-a5bd-648ed3c07fdd)
-
-
-## Labels
+### Labels
 Disabled
 
 ![image](https://github.com/user-attachments/assets/e3b738f8-0f5b-476f-af29-8c0baf74bda0)
 
+### Pop-Up Sample
+
+![image](https://github.com/user-attachments/assets/52a04933-e636-4e2b-a5bd-648ed3c07fdd)
 
 # Logistics Points
 
@@ -141,15 +139,14 @@ Logistics Points are symbolize by Feature Category. The existing Logistics Point
 
 ![image](https://github.com/user-attachments/assets/a6a4f6ab-9bf4-4df4-a97d-4fab9b3d5299)
 
-### Pop-Up Sample
-
-![image](https://github.com/user-attachments/assets/b2cf38d0-89ef-41d5-8770-cc4a86d99b43)
-
 ### Labels
 
 ![image](https://github.com/user-attachments/assets/8039e89d-b64c-4867-8819-4cb819c88e7f)
 
 ![image](https://github.com/user-attachments/assets/60439ec6-ac87-4fa9-b994-c747cc15323e)
+### Pop-Up Sample
+
+![image](https://github.com/user-attachments/assets/b2cf38d0-89ef-41d5-8770-cc4a86d99b43)
 
 # Tracklogs
 
