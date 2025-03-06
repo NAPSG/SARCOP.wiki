@@ -70,17 +70,17 @@ All pop-ups generally follow the same rich text styling.  Refer to each layer's 
 
 For **Waypoints**, here's the source code for pop-ups from v9 (field names may differ):
 
-<p>
-    <span style="font-size:21px;">Summary</span><br>
-    <br>
-    <span><strong>{start_time}</strong></span><strong> </strong><span>at <strong>{MGRS}&nbsp;</strong></span><br>
-    <br>
-    By <span><strong>{team_user}</strong> from <strong>Squad</strong> <strong>{squad_id} ({team_name})</strong></span><br>
-    <br>
-    Comments: <span><strong>{general_comments}&nbsp;</strong></span><br>
-    <br>
-    Follow-Up Status: <span><strong>{followup_status}</strong></span>
-</p>
+`<p>`
+    `<span style="font-size:21px;">Summary</span><br>`
+    `<br>`
+    `<span><strong>{start_time}</strong></span><strong> </strong><span>at <strong>{MGRS}&nbsp;</strong></span><br>`
+    `<br>`
+    `By <span><strong>{team_user}</strong> from <strong>Squad</strong> <strong>{squad_id} ({team_name})</strong></span><br>`
+    `<br>`
+    `Comments: <span><strong>{general_comments}&nbsp;</strong></span><br>`
+    `<br>`
+    `Follow-Up Status: <span><strong>{followup_status}</strong></span>`
+`</p>`
 
 ### Field Lists
 
