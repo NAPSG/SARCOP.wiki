@@ -188,7 +188,7 @@ Transparency for **Tracklogs** is set to 25%.  The purpose of this is to not blo
     Comments: <span><strong>{team_comments}</strong></span><strong>&nbsp;</strong>
 </p>
 
-An expression is used in the Summary text box to convert the distance covered field into miles:
+An expression is used in the Summary text box to convert the shape length field into miles:
 
 ![image](https://github.com/user-attachments/assets/4c79e59a-2fe7-4107-a24a-16e1b1ea3e00)
 
