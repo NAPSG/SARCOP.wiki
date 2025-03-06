@@ -254,3 +254,98 @@ Select the second line style option:
 
 ![image](https://github.com/user-attachments/assets/378307bd-31c2-4e65-81c8-1e453a98bc31)
 
+# Branches
+
+## Pertinent Properties
+
+![image](https://github.com/user-attachments/assets/0ba3b492-88bc-4edd-9efc-39750405088f)
+
+## Symbology
+
+![image](https://github.com/user-attachments/assets/9fd75bea-4bab-449f-b43a-cf1b16f06f72)
+
+## Pop-Ups
+
+![image](https://github.com/user-attachments/assets/885e8471-bcd2-4625-8e75-e1f7c824ae8c)
+
+### Title
+
+![image](https://github.com/user-attachments/assets/89dd8043-e5fe-491b-9938-29b53d8a56ac)
+
+### Summary Text Box
+
+![image](https://github.com/user-attachments/assets/f6f0d95d-c86a-40c4-892f-b016b4ff6788)
+
+`<p>`
+    `<span style="font-size:21px;">Summary</span><br>`
+    `<br>`
+    `Branch: <span><strong>{branch}</strong></span><strong>&nbsp;</strong><br>`
+    `<br>`
+    `Status: <span><strong>{Status}&nbsp;</strong></span><br>`
+    `<br>`
+    `<span>Incident: <strong>{event_name}&nbsp;</strong></span>`
+`</p>`
+
+### Fields List
+
+![image](https://github.com/user-attachments/assets/8d896a97-9768-493d-8e50-c0d2adc0e1a4)
+
+### Pop-Up Sample
+
+![image](https://github.com/user-attachments/assets/9aee3940-0134-458e-8324-f41534a3179e)
+
+# Divisions
+
+## Pertinent Properties
+
+![image](https://github.com/user-attachments/assets/fc6e151e-2277-416c-afa2-b1b380feae02)
+
+## Symbology
+
+Divisions are symbolized by the status attribute.
+
+![image](https://github.com/user-attachments/assets/62c3cb2a-6f4b-4da5-9b25-f35c67ee8829)
+
+### Complete
+
+![image](https://github.com/user-attachments/assets/b4c92103-7897-4542-a89a-df2e7c96cb9d)
+
+Fill
+![image](https://github.com/user-attachments/assets/e55c9ef4-dd17-4b88-8ee2-108799391da5)
+
+Outline
+![image](https://github.com/user-attachments/assets/81367118-88a8-4f61-b5cc-68301692b8a9)
+
+### Active
+
+![image](https://github.com/user-attachments/assets/7a1781f3-ce55-47a6-af35-f45f058ed636)
+
+![image](https://github.com/user-attachments/assets/9b8d04bd-d397-4ea0-b42e-cc4afb62ef15)
+
+### Not Active
+
+![image](https://github.com/user-attachments/assets/f6deb8fc-9798-4bd2-a1ec-45c013635197)
+
+![image](https://github.com/user-attachments/assets/ca63f100-a4ad-4a29-b424-0e590a338dc2)
+
+### Transparency by Attribute
+
+The **Division** layer makes use of a transparency-by-attribute Arcade script.  The purpose of the script is to adjust fill transparency for **Complete** Divisions at 80000:1, 40000:1, and fully transparent at 20000:1, which is also the same scale that Search Segments become visible.
+
+![image](https://github.com/user-attachments/assets/791edcc6-daf4-4a0d-b6d2-2a104d202bf1)
+
+`var scale = $view.scale;`
+
+`var transparency = When(`
+    `scale >= 80000, 70,  // 70% transparency at or more zoomed out than 1:80,000`
+    `scale >= 40000, 85,  // 85% transparency between 1:40,000 and 1:80,000`
+    `100                  // 100% transparency (fully invisible) at more zoomed in than 1:40,000`
+`);`
+
+`return transparency;`
+
+It is critical to adjust the sliders to the following values:
+
+![image](https://github.com/user-attachments/assets/d68bbc0b-e29c-45f2-9fea-abfbd6efe020)
+
+The transparency-by-attribute script and sliders are subject to change after v10 launch.
