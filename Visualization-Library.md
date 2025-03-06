@@ -135,7 +135,7 @@ Logistics Points are symbolize by Feature Category. The existing Logistics Point
 
 ![image](https://github.com/user-attachments/assets/aef2910d-4f0b-421d-a8e4-bc6038f4268a)
 
-### Fields List
+### Field Lists
 
 ![image](https://github.com/user-attachments/assets/a6a4f6ab-9bf4-4df4-a97d-4fab9b3d5299)
 
@@ -196,7 +196,7 @@ An expression is used in the Summary text box to convert the shape length field 
 `Var distance = Length($feature, 'miles')`
 `return round(distance,2) + " miles"`
 
-### Fields Lists
+### Field Lists
 
 ![image](https://github.com/user-attachments/assets/68d38ded-c9dc-4e94-9f32-7285dd73ccbf)
 
@@ -240,7 +240,7 @@ Select the second line style option:
     `Comments: <span><strong>{comments}</strong></span>`
 `</p>`
 
-### Fields List
+### Field Lists
 
 ![image](https://github.com/user-attachments/assets/6fd51129-3d31-4a09-bf58-0dea76aa49ad)
 
@@ -286,7 +286,7 @@ Select the second line style option:
     `<span>Incident: <strong>{event_name}&nbsp;</strong></span>`
 `</p>`
 
-### Fields List
+### Field Lists
 
 ![image](https://github.com/user-attachments/assets/8d896a97-9768-493d-8e50-c0d2adc0e1a4)
 
@@ -376,7 +376,7 @@ The transparency-by-attribute script and sliders are subject to change after v10
     `Branch / Incident: <span><strong>{branch}</strong></span><strong>&nbsp;/ </strong><span><strong>{event_name}</strong></span><strong>&nbsp;</strong>`
 `</p>`
 
-### Fields List
+### Field Lists
 
 ![image](https://github.com/user-attachments/assets/db481a73-f3fe-49ce-8b21-a1885edde4d2)
 
@@ -536,8 +536,24 @@ Estimated Population
     `Work Area Description: <span><strong>{work_area}</strong></span><strong>&nbsp;</strong>`
 `</p>`
 
-### Fields Lists
+### Field Lists
 
 ![image](https://github.com/user-attachments/assets/f2c2ec37-089d-4149-a96c-d2a0bcf43baa)
 
 ![image](https://github.com/user-attachments/assets/b8a6f37d-bc9e-41ad-a24d-df3894a931de)
+
+## Labels
+
+![image](https://github.com/user-attachments/assets/b8563cee-9118-485d-b4c2-0480612e9715)
+
+![image](https://github.com/user-attachments/assets/0c3f77a7-5dea-4ec5-82d4-f5cb6331cd28)
+
+![image](https://github.com/user-attachments/assets/b51351b4-8999-4961-945b-011fd0280c5d)
+
+![image](https://github.com/user-attachments/assets/558f3f43-bf29-4010-bd5c-3e4c6d79a662)
+
+![image](https://github.com/user-attachments/assets/629e097f-e2e2-41d7-a519-c840d0c15fc7)
+
+![image](https://github.com/user-attachments/assets/085875e3-a83d-4ded-8857-8b70aac29e07)
+
+
