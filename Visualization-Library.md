@@ -221,4 +221,39 @@ Select the second line style option:
 
 ![image](https://github.com/user-attachments/assets/d30c441a-d6cd-4a74-91e8-cef34e06586a)
 
+## Pop-Ups
+
+![image](https://github.com/user-attachments/assets/b2b3df4e-a849-49cd-9eb9-c4d82d5cf5b6)
+
+### Title
+
+![image](https://github.com/user-attachments/assets/19ae2af1-d149-4f14-81cf-5a13ae74b083)
+
+### Summary Text Box
+
+![image](https://github.com/user-attachments/assets/598f6b18-0766-45df-b951-517f534dad37)
+
+`<p>`
+    `<span style="font-size:21px;">Summary</span><br>`
+    `<br>`
+    `Incident type: <span><strong>{event_type}</strong></span> started on <span><strong>{start_date}</strong></span><br>`
+    `<br>`
+    `Status: <span><strong>{Status}</strong></span><br>`
+    `<br>`
+    `Comments: <span><strong>{comments}</strong></span>`
+`</p>`
+
+### Fields List
+
+![image](https://github.com/user-attachments/assets/6fd51129-3d31-4a09-bf58-0dea76aa49ad)
+
+### Labels
+
+![image](https://github.com/user-attachments/assets/c2f8615c-e8c8-44ee-bdf1-0568c2436a1f)
+
+![image](https://github.com/user-attachments/assets/a7ba0c47-f0c0-40b9-878e-83e2c79354c6)
+
+### Pop-Up Sample
+
+![image](https://github.com/user-attachments/assets/378307bd-31c2-4e65-81c8-1e453a98bc31)
 
