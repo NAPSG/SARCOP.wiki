@@ -207,6 +207,10 @@ An expression is used in the Summary text box to convert the shape length field 
 
 # Incident Area
 
+## Pertinent Properties
+
+![image](https://github.com/user-attachments/assets/49cbec1b-c594-41b5-a028-e928d85cce82)
+
 ## Symbology
 
 ![image](https://github.com/user-attachments/assets/f25b7d88-3969-460e-996c-0760fff97d74)
