@@ -1,16 +1,18 @@
 Documentation for SARCOP QuickCapture v10
 
 # Interface Design
-See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured the Label, number of columns, default state, and border color. 
-* Deployment border color = 00619B
-* Sandbox border color = 
-
-
 ## Button Icons 
-- use the SVG symbols wherever possible, with the exception of Damage Observations and Tracklogs, see images here NSARGC - General\Graphics\QuickCapture Buttons
+* Use the SVG symbols wherever possible, with the exception of Damage Observations and Tracklogs, see images here NSARGC - General\Graphics\QuickCapture Buttons
 
 ## Button Shape
-- In general, Size Smallest, Shape rounded, fill will vary, border will vary
+* In general, Size Smallest, Shape rounded, fill will vary, border will vary
+
+## Groups
+* Most groups are collapsed by default.
+* Border color: 00619B (for deployment).
+* See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured the label, number of columns, default state, and border color. 
+
+
 
 # General Settings
 ![image](https://github.com/user-attachments/assets/87121383-5533-464e-ae01-f9f27da5f605)
