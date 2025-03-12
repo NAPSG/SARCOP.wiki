@@ -33,6 +33,7 @@ See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured th
 * Show camera: disabled
 ### Capture fields
 * Incident Name: Arcade expression (double-check it works)
+
 var incidentarea = FeatureSetByName($map, "SARCOP Incident Area", ["event_name"]);
 var incidentname = First(Intersects($feature, incidentarea));
 if (!IsEmpty(incidentname)) {
