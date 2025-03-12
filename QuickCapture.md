@@ -24,10 +24,44 @@ Documentation for QuickCapture for Wide Area Search.
 
 # Project details
 ![image](https://github.com/user-attachments/assets/cb9f6971-c2cf-42d9-8a9c-833193795401)
+* Thumbnail should reflect real-world deployment and v10 (ask Jared for thumbnail template)
+* Data recovery email: nsargc@publicsafetygis.org
+* Summary: This is a QuickCapture Project for Wide Area Search - hosted by the National SAR Geospatial Coordination Group. Updated to v10.
+* Description: This is a QuickCapture Project for Wide Area Search - hosted by the National SAR Geospatial Coordination Group. This allows users in the field to quickly add waypoints (with limited details) and tracklogs, view a common operating map, and connect to other apps. Updated for v10.
+* Terms of use: <p style='margin-top:0pt; margin-bottom:0pt; margin-left:0in; text-indent:0in; text-align:left; word-break:normal;'><span style='font-size:14.0pt; font-family:Calibri; color:#363637;'>FEMA
+Urban Search &amp; Rescue and ESF9 Partners Only.<span>  </span></span><span style='font-size:14.0pt; font-family:Calibri; color:#363637;'>No
+</span><span style='font-size:14.0pt; font-family:Calibri; color:#363637;'><a href='https://www.dhs.gov/privacy-training/what-personally-identifiable-information' rel='nofollow ugc'>Sensitive
+Personally Identifiable Information</a></span><span style='font-size:14.0pt; font-family:Calibri; color:#363637;'>
+is allowed. Please contact </span><span style='font-size:14.0pt; font-family:Calibri; color:#363637;'><a href='mailto:fema-usr-gis@fema.dhs.gov' rel='nofollow ugc'>fema-usr-gis@fema.dhs.gov</a></span><span style='font-size:14.0pt; font-family:Calibri; color:#363637;'> if
+you have questions or concerns.</span></p>
 
 # Exclusive groups
+![image](https://github.com/user-attachments/assets/25bb29c0-70ff-41d4-85b7-e56baa27133b)
+* Make sure multiple tracklogs cannot collected simultaneously.
+![image](https://github.com/user-attachments/assets/4444bfb2-54d3-405c-9d00-1a7232c97581)
 
 # Project user inputs
+## Team Name 
+* NOTE: I believe we need to hack the json for this to work across multiple layers, see the json editor section.
+* Label: Team Name (Search for it!)
+* Input type: Choice list
+* Apply hint: What is your team name? Start typing to search. If you do not see your Team in the list, select "Other". 
+* Apply input mask: Disable
+* This is a required user input: Enabled
+
+## Squad ID
+* Label: Squad ID
+* Input type: Single line text
+* Apply hint: What is your squad designation? Number Only (e.g. If Squad 1, enter "1")
+* Apply input mask: Enabled D000
+* This is a required user input: Enabled
+
+## Your Name
+* Label: Your Name
+* Input type: Single line text
+* Apply hint: Provide your name here.
+* Apply input mask: Disabled
+* This is a required user input: Enabled
 
 # Button user inputs
 
