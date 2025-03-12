@@ -1,4 +1,4 @@
-Documentation for QuickCapture for Wide Area Search.
+Documentation for SARCOP QuickCapture v10
 
 # Interface Design
 See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured the Label, number of columns, default state, and border color. 
