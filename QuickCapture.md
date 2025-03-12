@@ -54,6 +54,8 @@ you have questions or concerns.</span></p>
 # Project user inputs
 ## Team Name 
 * NOTE: I believe you need to set this up against waypoints for the domains. Then as long as the domains match, you can configure against all of the other layers. If not we may need to hack the json for this to work across multiple layers, see the JSON editor section.
+OR should we be using Dynamic Choice list as per the v1.19 release https://www.esri.com/arcgis-blog/products/quickcapture/field-mobility/whats-new-in-arcgis-quickcapture-march-2024/
+
 * Label: Team Name (Search for it!)
 * Input type: Choice list
 * Apply hint: What is your team name? Start typing to search. If you do not see your Team in the list, select "Other". 
