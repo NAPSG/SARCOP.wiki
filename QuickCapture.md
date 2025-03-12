@@ -70,8 +70,8 @@ you have questions or concerns.</span></p>
 
 # Project user inputs
 ## Team Name 
-* NOTE: I believe you need to set this up against waypoints for the domains. Then as long as the domains match, you can configure against all of the other layers. If not we may need to hack the json for this to work across multiple layers, see the JSON editor section.
-OR should we be using Dynamic Choice list as per the v1.19 release https://www.esri.com/arcgis-blog/products/quickcapture/field-mobility/whats-new-in-arcgis-quickcapture-march-2024/
+* NOTE: I believe you need to set this up against waypoints for the domains. Then as long as the domains match, you can configure against all of the other layers using the JSON editor - see notes here https://napsg.sharepoint.com/sites/NSARGC/_layouts/OneNote.aspx?id=%2Fsites%2FNSARGC%2FSiteAssets%2FNSARGC%20Notebook&wd=target%28GeoConOps%20and%20Documentation.one%7C0BD07DD0-4852-4DC8-A21A-9718C682913E%2FQuickCapture%3A%20Team%20Name%20Project%20User%20Input%7CDFF7FEF4-B242-4FA2-8587-678735ECD148%2F%29
+onenote:https://napsg.sharepoint.com/sites/NSARGC/SiteAssets/NSARGC%20Notebook/GeoConOps%20and%20Documentation.one#QuickCapture%20Team%20Name%20Project%20User%20Input&section-id={0BD07DD0-4852-4DC8-A21A-9718C682913E}&page-id={DFF7FEF4-B242-4FA2-8587-678735ECD148}&end
 
 * Label: Team Name (Search for it!)
 * Input type: Choice list
