@@ -7,7 +7,8 @@ See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured th
 
 ![image](https://github.com/user-attachments/assets/bc70c882-dd58-4a5a-be93-b0f19305accf)
 
-* Button Icons - use the SVG symbols wherever possible, with the exception of Damage Observations and Tracklogs, see images here NSARGC - General\Graphics\QuickCapture Buttons
+## Button Icons 
+- use the SVG symbols wherever possible, with the exception of Damage Observations and Tracklogs, see images here NSARGC - General\Graphics\QuickCapture Buttons
 
 # General Settings
 ![image](https://github.com/user-attachments/assets/87121383-5533-464e-ae01-f9f27da5f605)
