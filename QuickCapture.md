@@ -24,6 +24,7 @@ See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured th
 ![image](https://github.com/user-attachments/assets/e392ffbd-b66a-498d-92d3-ae4477c05fa0)
 * Update with Version 10, but should be Waypoints, Worksites, Logistics, and Tracklog.
 * Set default properties for all device variables, Arcade expressions for Incident Name, Branch, Division, and setup all of the Project User Inputs - this will save you time in configuration later.
+
 ## Waypoints
 * Capture mode: Single point
 * Show map after capture: enabled
@@ -41,6 +42,57 @@ if (!IsEmpty(incidentname)) {
 }
  
 * Team Name: Project User Input
+* Squad ID: Project User Input
+* Operator Name: Project User Input
+* Mission Type: Skip
+* MGRS: Device variable - Location
+* Degree Decimal Minutes: Device variable - Location
+* Latitude: Device variable - Location
+* Longitude: Device variable - Location
+* Altitude: Device variable - Location
+* Horizontal Accuracy: Device variable - Location
+* Skip Original Waypoint to Follow-up Priority
+* Start Time: Device variable - Capture time
+* Approval Status: Skip
+* Send to Recycle Bin: No - keep on map
+* Data Source: QuickCapture
+* Edit Comments: Skip
+* Install UUID: Device variable - Device information
+* App Version: Device variable - Device information
+* Project Name: Device variable - Device information
+* Device OS: Device variable - Device information
+* Email: Device variable - User information
+* Fix Type: Device variable - External GNSS
+* Skip Wildcard 1 through 5
+* Division: Arcade expression (test this!)
+
+var division = FeatureSetByName($map, "SARCOP Divisions", ["division"]);
+var divisionname = First(Intersects($feature, division));
+if (!IsEmpty(divisionname)) {
+  return divisionname["division"];
+} else {
+  return null;
+}
+
+* Branch: Arcade expression (test this!)
+
+var branch = FeatureSetByName($map, "SARCOP Branches", ["branch"]);
+var branchname = First(Intersects($feature, branch));
+if (!IsEmpty(branchname)) {
+  return branchname["branch"];
+} else {
+  return null;
+}
+
+* Skip Task Type to Notes
+* Device Model: Device variable - Device information
+
+## Worksites
+
+## Logistics
+
+## Tracklog
+
 
 # Configure project map
 ![image](https://github.com/user-attachments/assets/e8336c25-d006-4146-a7c3-dc8095699709)
@@ -148,6 +200,11 @@ See the DEPLOYMENT e85059 v9 NSARGC for more details. We will need to update wit
 
 # JSON editor
 Below are some key JSON edits to be aware of. 
+
+## Project User Input
+Once the Team Name Project User Input is setup via Waypoints, the others will need to be hardcoded. https://napsg.sharepoint.com/sites/NSARGC/_layouts/OneNote.aspx?id=%2Fsites%2FNSARGC%2FSiteAssets%2FNSARGC%20Notebook&wd=target%28GeoConOps%20and%20Documentation.one%7C0BD07DD0-4852-4DC8-A21A-9718C682913E%2FQuickCapture%3A%20Team%20Name%20Project%20User%20Input%7CDFF7FEF4-B242-4FA2-8587-678735ECD148%2F%29
+onenote:https://napsg.sharepoint.com/sites/NSARGC/SiteAssets/NSARGC%20Notebook/GeoConOps%20and%20Documentation.one#QuickCapture%20Team%20Name%20Project%20User%20Input&section-id={0BD07DD0-4852-4DC8-A21A-9718C682913E}&page-id={DFF7FEF4-B242-4FA2-8587-678735ECD148}&end
+
 ## Exclude locations when stationary 
 * this allows us to stop collecting vertices on tracklogs. Still in beta. 
 * See https://github.com/pjdohertygis/SARCOP/issues/327 for more details.
