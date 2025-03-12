@@ -136,6 +136,12 @@ Below are some key JSON edits to be aware of.
 
 ![image](https://github.com/user-attachments/assets/ab166508-78b7-4e73-acad-703ef789e58c)
 
+## Exclude network locations
+* Use this to ignore cell tower / wi-fi based locations, uses GPS only on Android (does not apply to iOS)
+* Set to true.
+* See https://github.com/pjdohertygis/SARCOP/issues/208 for more details.
+
+![image](https://github.com/user-attachments/assets/3b25478b-d30f-44c3-a64f-f4c9f2e11df7)
 
 
 
