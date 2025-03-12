@@ -4,6 +4,7 @@ Documentation for QuickCapture for Wide Area Search.
 See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured the Label, number of columns, default state, and border color. 
 * Deployment border color = 00619B
 * Sandbox border color = 
+
 ![image](https://github.com/user-attachments/assets/bc70c882-dd58-4a5a-be93-b0f19305accf)
 
 
