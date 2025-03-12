@@ -128,7 +128,9 @@ See the DEPLOYMENT e85059 v9 NSARGC for more details. We will need to update wit
 
 # JSON editor
 Below are some key JSON edits to be aware of. 
-## Exclude locations when stationary - this allows us to stop collecting vertices on tracklogs. Still in beta. 
+## Exclude locations when stationary 
+* this allows us to stop collecting vertices on tracklogs. Still in beta. 
+
 ![image](https://github.com/user-attachments/assets/b6b27550-3a96-4572-90d1-1853d4464911)
 
 
