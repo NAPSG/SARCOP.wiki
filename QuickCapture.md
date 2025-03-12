@@ -1,5 +1,12 @@
 Documentation for QuickCapture for Wide Area Search.
 
+# Interface Design
+See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured the Label, number of columns, default state, and border color. 
+* Deployment border color = 00619B
+* Sandbox border color = 
+![image](https://github.com/user-attachments/assets/bc70c882-dd58-4a5a-be93-b0f19305accf)
+
+
 # General Settings
 ![image](https://github.com/user-attachments/assets/87121383-5533-464e-ae01-f9f27da5f605)
 
@@ -13,8 +20,8 @@ Documentation for QuickCapture for Wide Area Search.
 
 # Manage project layers
 ![image](https://github.com/user-attachments/assets/e392ffbd-b66a-498d-92d3-ae4477c05fa0)
-* Update with Version 10, but should be Waypoints, Worksites, Logistics, and Tracklog
-* Set default properties for all device variables and Project User Inputs - this will save you time in configuration later.
+* Update with Version 10, but should be Waypoints, Worksites, Logistics, and Tracklog.
+* Set default properties for all device variables, Arcade expressions for Incident Name, Branch, Division, and setup all of the Project User Inputs - this will save you time in configuration later.
 
 # Configure project map
 ![image](https://github.com/user-attachments/assets/e8336c25-d006-4146-a7c3-dc8095699709)
@@ -37,12 +44,14 @@ you have questions or concerns.</span></p>
 
 # Exclusive groups
 ![image](https://github.com/user-attachments/assets/25bb29c0-70ff-41d4-85b7-e56baa27133b)
+
 * Make sure multiple tracklogs cannot collected simultaneously.
+
 ![image](https://github.com/user-attachments/assets/4444bfb2-54d3-405c-9d00-1a7232c97581)
 
 # Project user inputs
 ## Team Name 
-* NOTE: I believe we need to hack the json for this to work across multiple layers, see the json editor section.
+* NOTE: I believe you need to set this up against waypoints for the domains. Then as long as the domains match, you can configure against all of the other layers. If not we may need to hack the json for this to work across multiple layers, see the JSON editor section.
 * Label: Team Name (Search for it!)
 * Input type: Choice list
 * Apply hint: What is your team name? Start typing to search. If you do not see your Team in the list, select "Other". 
@@ -64,10 +73,63 @@ you have questions or concerns.</span></p>
 * This is a required user input: Enabled
 
 # Button user inputs
+See the DEPLOYMENT e85059 v9 NSARGC for more details. We will need to update with new button user inputs for Worksites for v10.
+* Tracklog Comments
+* Person Count
+* Hazard Comments
+* Follow-up
+* Lifeline Category
+* Water Depth in Feet
+* Feature Searched (duplicate?)
+* Pet Count
+* General Comments
+* All Mission Types
+* Search Type
+* Feature Searched
+* Search Comments
+* Person Count (duplicate?)
+* Pet Count (duplicate?)
+* Pet Comments
+* Partial or Complete Human Remains?
+* Human Remains Removed Comments
+* Follow-up Needed
+* Shelter in Place Comments
+* Live Victim Confirmed Comments
+* Live Victim Detected Comments
+* Human Remains Detected
+* Targeted Search Comment
+* Water Level (Feet)
+* Animal Hazard Comments
+* Structure Type
+* Damage Observations Comments
+* Situation Update
+* Lifeline Type (No longer needed)
+* Community Lifeline Update (No longer needed)
+* CCP Comments
+* Extra Icon
+* Rescue Comments
+* Assisted Comments
+* Evacuation Comments
+* Human Remains Confirmed Comments
+* Logistics Label
+* Follow-up (Duplicate?)
+* Occupancy
+* Team Name
 
 # Webhooks
+* Check with Adam Fackler on how to setup later. This can be configured to notify someone whenever their team marks something as "needs follow-up". Not currently used. 
 
 # Location sharing
+* Options - Required: Disabled (this way if there are users without location sharing licenses, they can still access the project. Check to make sure this is still the case. 
+* Update interval: 1 minute (however, this can be changed to 0.5 minutes / 30s in the JSON)
+* Tracks: Off (we are still relying on Tracklog polylines for this function, but we may look into this in 2026 to replace Tracklogs once we have Velocity squared away). 
+* Category: Your Name
 
 # JSON editor
+Below are some key JSON edits to be aware of. 
+## Exclude locations when stationary - this allows us to stop collecting vertices on tracklogs. Still in beta. 
+![image](https://github.com/user-attachments/assets/b6b27550-3a96-4572-90d1-1853d4464911)
+
+
+
 
