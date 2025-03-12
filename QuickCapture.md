@@ -24,6 +24,23 @@ See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured th
 ![image](https://github.com/user-attachments/assets/e392ffbd-b66a-498d-92d3-ae4477c05fa0)
 * Update with Version 10, but should be Waypoints, Worksites, Logistics, and Tracklog.
 * Set default properties for all device variables, Arcade expressions for Incident Name, Branch, Division, and setup all of the Project User Inputs - this will save you time in configuration later.
+## Waypoints
+* Capture mode: Single point
+* Show map after capture: enabled
+* Apply custom title: disabled
+* Apply custom hint: disabled
+* Show camera: disabled
+### Capture fields
+* Incident Name: Arcade expression (double-check it works)
+var incidentarea = FeatureSetByName($map, "SARCOP Incident Area", ["event_name"]);
+var incidentname = First(Intersects($feature, incidentarea));
+if (!IsEmpty(incidentname)) {
+  return incidentname["event_name"];
+} else {
+  return null;
+}
+ 
+* Team Name: Project User Input
 
 # Configure project map
 ![image](https://github.com/user-attachments/assets/e8336c25-d006-4146-a7c3-dc8095699709)
