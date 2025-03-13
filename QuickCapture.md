@@ -12,8 +12,6 @@ Documentation for SARCOP QuickCapture v10
 * Border color: 00619B (for deployment).
 * See each "Group" in DEPLOYMENT e85059 v9 NSARGC to see how we have configured the label, number of columns, default state, and border color. 
 
-
-
 # General Settings
 ![image](https://github.com/user-attachments/assets/87121383-5533-464e-ae01-f9f27da5f605)
 
@@ -36,6 +34,7 @@ Documentation for SARCOP QuickCapture v10
 * Apply custom title: disabled
 * Apply custom hint: disabled
 * Show camera: disabled
+
 ### Capture fields
 * Incident Name: Arcade expression (double-check it works)
 
@@ -94,6 +93,33 @@ if (!IsEmpty(branchname)) {
 * Device Model: Device variable - Device information
 
 ## Worksites
+* Capture mode: Single point
+* Show map after capture
+* Show camera enabled, photo, 0-2
+* Incident Name: Arcade, see above
+* Division: Arcade, see above
+* Branch: Arcade, see above
+* Team Name: Project User Input (configure via JSON later)
+* Squad ID: Project User Input
+* Operator Name: Project User Input
+* Worksite ID: Device variable: MGRS (this can be changed later)
+* Worksite Label: Button User Input - Hint: If appropriate, add a short label here to identify the worksite (different from Worksite ID), No Input Mask, No Bar Code, Not Required
+* Mission Type: Skip
+* Project Name: Device variable - Device information
+* MGRS: Device variable - Location
+* Degree Decimal Minutes: Device variable - Location
+* Latitude: Device variable - Location
+* Longitude: Device variable - Location
+* Skip Number of Stories to Zip
+* Occupancy: Button User Input
+* Skip Potential Number Trapped to Assigned To
+* General Comments: Button User Input - Hint: Enter general comments regarding this Worksite. Not required.
+* Send to Recycle Bin: No - keep on map
+* Skip Task Type to Notes
+* Data Source: QuickCapture
+* Skip Cast-in-Place to Other Material
+* Worksite Triage Category ???
+
 
 ## Logistics
 
