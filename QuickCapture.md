@@ -177,6 +177,17 @@ onenote:https://napsg.sharepoint.com/sites/NSARGC/SiteAssets/NSARGC%20Notebook/G
 * Apply input mask: Disabled
 * This is a required user input: Enabled
 
+# Button Configuration
+## Read Me Group
+## Tracklog Group
+## Damage Observations Group
+## Search Completed Group
+## Search Needs Follow-up Group
+## Hazards Group
+## Support/Logistics Group
+## Worksites
+## Additional Apps & Forms
+
 # Button user inputs
 See the DEPLOYMENT e85059 v9 NSARGC for more details. We will need to update with new button user inputs for Worksites for v10.
 * Tracklog Comments
