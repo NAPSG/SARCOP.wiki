@@ -118,8 +118,7 @@ if (!IsEmpty(branchname)) {
 * Skip Task Type to Notes
 * Data Source: QuickCapture
 * Skip Cast-in-Place to Other Material
-* Worksite Triage Category ???
-
+* Worksite Triage Category: Button User Input, required.
 
 ## Logistics
 
