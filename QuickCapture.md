@@ -244,8 +244,15 @@ See the DEPLOYMENT e85059 v9 NSARGC for more details. We will need to update wit
 Below are some key JSON edits to be aware of. 
 
 ## Project User Input
-Once the Team Name Project User Input is setup via Waypoints, the others will need to be hardcoded. https://napsg.sharepoint.com/sites/NSARGC/_layouts/OneNote.aspx?id=%2Fsites%2FNSARGC%2FSiteAssets%2FNSARGC%20Notebook&wd=target%28GeoConOps%20and%20Documentation.one%7C0BD07DD0-4852-4DC8-A21A-9718C682913E%2FQuickCapture%3A%20Team%20Name%20Project%20User%20Input%7CDFF7FEF4-B242-4FA2-8587-678735ECD148%2F%29
-onenote:https://napsg.sharepoint.com/sites/NSARGC/SiteAssets/NSARGC%20Notebook/GeoConOps%20and%20Documentation.one#QuickCapture%20Team%20Name%20Project%20User%20Input&section-id={0BD07DD0-4852-4DC8-A21A-9718C682913E}&page-id={DFF7FEF4-B242-4FA2-8587-678735ECD148}&end
+Once the Team Name Project User Input is setup via Waypoints, the others will need to be hardcoded. Any new buttons added outside of waypoints will need this done. 
+1. Copy and paste the JSON into Notepad++ - SAVE A time stamped COPY before making changes. Then in a new file, make the changes below.
+2. Use the Find function
+3. Look for "fieldName": "team_name" and underneath replace "value": null with "value": "${userInput:001}"
+4. Copy and paste into jsonint and confirm it is valid
+![image](https://github.com/user-attachments/assets/6e44518c-2ae6-4f4a-a423-11827a909725)
+5. Copy and paste into QuickCapture JSON Editor, Close
+6. Save and Test
+
 
 ## Exclude locations when stationary 
 * this allows us to stop collecting vertices on tracklogs. Still in beta. 
