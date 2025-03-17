@@ -262,7 +262,7 @@ Once the Team Name Project User Input is setup via Waypoints, the others will ne
 ![image](https://github.com/user-attachments/assets/ab166508-78b7-4e73-acad-703ef789e58c)
 
 ## Exclude network locations
-* Use this to ignore cell tower / wi-fi based locations, uses GPS only on Android (does not apply to iOS)
+* Use this to ignore cell tower / wi-fi based locations, uses GPS only on Android (as of v1.21 this also works with iOS)
 * Set to true.
 * See https://github.com/pjdohertygis/SARCOP/issues/208 for more details.
 
