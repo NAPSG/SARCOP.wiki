@@ -123,7 +123,23 @@ if (!IsEmpty(branchname)) {
 ## Logistics
 
 ## Tracklog
+* Mission Type - this is what the button fills out
+* Team Name - Team Name Project User Input (via the JSON edit below)
+* Squad ID: Project User Input
+* Operator Name: Project User Input
+* Incident Name: Arcade, see above
+* Division: Arcade, see above
+* Branch: Arcade, see above
+* Data Source: QuickCapture
+* General Comments: Project User Input
+* Start Time: Device Variable (this is when the end user starts the track)
+* End Time: Device Variable (this is when the end user stops the track)
+* Install UUID through Device Model are all Device Variable
+* SHAPE__LENGTH - leave blank
+* Tracklog Miles: Arcade
 
+var distance = LengthGeodetic($feature, "miles");
+return Round(distance, 2);
 
 # Configure project map
 ![image](https://github.com/user-attachments/assets/e8336c25-d006-4146-a7c3-dc8095699709)
