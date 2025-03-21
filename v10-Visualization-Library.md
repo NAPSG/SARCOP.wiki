@@ -556,4 +556,27 @@ Estimated Population
 
 ![image](https://github.com/user-attachments/assets/085875e3-a83d-4ded-8857-8b70aac29e07)
 
+# Layer Refresh Settings
+A refresh interval keeps your maps in sync with the latest data while the map is open. It is important to note that a map zoom or pan, usually sends a request to the feature layer and may update the map. But if refresh is turned off - the only way to see new data is to refresh the browser. So even a low frequency refresh (10 minutes) is better than no refresh. See this documentation for more details https://doc.arcgis.com/en/arcgis-online/create-maps/set-refresh-interval-mv.htm
+![image](https://github.com/user-attachments/assets/33ef52f6-bbb9-4b56-9257-a052776e8595)
+
+## Dashboard Web Maps and Layers
+Since the purpose of the Dashboards is to have "real-time" information, we should set layers to the most frequent setting we can, without sacrificing data store performance. 
+
+For now, let's default to the following. 
+* Waypoints = 1 minute
+* Tracklogs = 1 minute
+* All others = 5 minutes 
+
+## Field Maps Web Maps and Layers
+Since the purpose of the Field Maps is to have "real-time" information, we should set layers to the most frequent setting we can, without sacrificing data store performance. 
+
+For now, let's default to the following. 
+* Waypoints = 1 minute
+* Tracklogs = 1 minute
+* All others = 5 minutes
+
+## Intel Manager and All Other Web Maps and Layers 
+For most other web maps, there will be plenty of panning and zooming so we can default to 5 minute refresh for all layers.
+
 
