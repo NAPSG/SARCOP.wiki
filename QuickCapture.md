@@ -144,7 +144,7 @@ return Round(distance, 2);
 # Configure project map
 ![image](https://github.com/user-attachments/assets/e8336c25-d006-4146-a7c3-dc8095699709)
 * Map should be the same as the one used in Field Maps (except when using a mobile map package for offline)
-* Symbology for unsent data: Layer symbology
+* Symbology for unsent data: 'Map pin (default)' (Ideally use 'Layer symbology' but it wasn't functioning for all layers during testing)
 * Display on tablet: Show buttons and map side by side
 
 # Project details
