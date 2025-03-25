@@ -252,6 +252,7 @@ See the DEPLOYMENT e85059 v9 NSARGC for more details. We will need to update wit
 # Location sharing
 * Options - Required: Disabled (this way if there are users without location sharing licenses, they can still access the project. Check to make sure this is still the case. 
 * Update interval: 1 minute (however, this can be changed to 0.5 minutes / 30s in the JSON)
+* Category: Your Name
 * Tracks: Off (we are still relying on Tracklog polylines for this function, but we may look into this in 2026 to replace Tracklogs once we have Velocity squared away). 
 * Category: Your Name
 
