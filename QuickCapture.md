@@ -193,13 +193,13 @@ you have questions or concerns.</span></p>
 
 # Button Configuration
 ## Read Me Group
-## Tracklog Group
+## Start/Stop Tracklog Group
 ## Damage Observations Group
 ## Search Completed Group
 ## Search Needs Follow-up Group
 ## Hazards Group
 ## Support/Logistics Group
-## Worksites
+## Worksite Status
 ## Additional Apps & Forms
 
 # Button user inputs
