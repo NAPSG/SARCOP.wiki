@@ -246,7 +246,7 @@ Select the second line style option:
 
 ### Labels
 
-![image](https://github.com/user-attachments/assets/c2f8615c-e8c8-44ee-bdf1-0568c2436a1f)
+![image](https://github.com/user-attachments/assets/de1ab8d1-d163-4980-bc58-5c308c7439ac)
 
 ![image](https://github.com/user-attachments/assets/a7ba0c47-f0c0-40b9-878e-83e2c79354c6)
 
