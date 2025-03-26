@@ -88,7 +88,7 @@ The Waypoints layer pop-up contains 4 different Fields lists and are categorized
 
 ![image](https://github.com/user-attachments/assets/981c11c1-cf62-4c32-b760-43d6f41d7bdf)
 
-![image](https://github.com/user-attachments/assets/4d9423ff-b586-4428-a97c-a7a70e405834)
+![WaypointInfoFieldList](https://github.com/user-attachments/assets/27df7ae4-88af-4982-a4b3-05971a827ef1)
 
 ![image](https://github.com/user-attachments/assets/be677541-294f-4362-97c2-1019c5b71467)
 
