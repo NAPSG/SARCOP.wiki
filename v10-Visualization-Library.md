@@ -220,6 +220,8 @@ Select the second line style option:
 
 ## Pop-Ups
 
+(!) Pop-Ups are disabled in the Internal Map to avoid UX confusion in the Tactical and Strategic Dashboards.
+
 ![image](https://github.com/user-attachments/assets/b2b3df4e-a849-49cd-9eb9-c4d82d5cf5b6)
 
 ### Title
@@ -265,6 +267,8 @@ Select the second line style option:
 ![image](https://github.com/user-attachments/assets/9fd75bea-4bab-449f-b43a-cf1b16f06f72)
 
 ## Pop-Ups
+
+(!) Pop-Ups are disabled in the Internal Map to avoid UX confusion in the Tactical and Strategic Dashboards.
 
 ![image](https://github.com/user-attachments/assets/885e8471-bcd2-4625-8e75-e1f7c824ae8c)
 
@@ -353,6 +357,8 @@ It is critical to adjust the sliders to the following values:
 The transparency-by-attribute script and sliders are subject to change after v10 launch.
 
 ## Pop-Ups
+
+(!) Pop-Ups are disabled in the Internal Map to avoid UX confusion in the Tactical and Strategic Dashboards.
 
 ![image](https://github.com/user-attachments/assets/4f7872e8-ee03-4d73-bc45-27cc645d2080)
 
