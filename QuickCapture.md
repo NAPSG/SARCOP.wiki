@@ -285,5 +285,18 @@ Once the Team Name Project User Input is setup via Waypoints, the others will ne
 
 ![image](https://github.com/user-attachments/assets/3b25478b-d30f-44c3-a64f-f4c9f2e11df7)
 
+## QuickCapture Troubleshooting
+Resolve common issues for QuickCapture by following these steps 
+https://doc.arcgis.com/en/quickcapture/help/troubleshoot-capture.htm
+
+## How to get QuickCapture Data off of a device
+Option 1: Connect to Device - Follow steps here https://community.esri.com/t5/arcgis-quickcapture-blog/export-orphaned-records-from-an-ios-device/bc-p/1613784#M234
+Option 2: Share - It appears you can also share QuickCapture local data from the folder using this workflow BEFORE reinstalling the app using an iPhone (not sure how to do this on Android)
+
+https://support.apple.com/guide/iphone/find-files-and-folders-iphe4bff8827/ios - navigating to the Files app on iPhone > "On My iPhone" > QuickCapture > ArcGIS > ArcGIS QuickCapture > click on the unique item id folder for your project/user - then "long tap" on that folder > Share - then just email it to yourself or whoever can unpack the data.
+
+## How to turn on Error logs for QuickCapture 
+Follow https://support.esri.com/en-us/knowledge-base/how-to-export-logs-from-the-arcgis-quickcapture-mobile--000032322#:~:text=Tap%20Settings.,written%20to%20a%20log%20file.
+
 
 
