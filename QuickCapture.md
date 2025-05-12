@@ -285,7 +285,7 @@ Once the Team Name Project User Input is setup via Waypoints, the others will ne
 
 ![image](https://github.com/user-attachments/assets/3b25478b-d30f-44c3-a64f-f4c9f2e11df7)
 
-## QuickCapture Troubleshooting
+# QuickCapture Troubleshooting
 Resolve common issues for QuickCapture by following these steps 
 https://doc.arcgis.com/en/quickcapture/help/troubleshoot-capture.htm
 
