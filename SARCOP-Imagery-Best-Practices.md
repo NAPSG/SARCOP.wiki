@@ -31,7 +31,6 @@ Coming soon
 ## WorldView
 Coming soon
 
-
 # Preparing drone imagery
 * Receive geoTIFF from sUAS team 
 * Or make it ourselves with Pix4D React 
@@ -48,7 +47,7 @@ Coming soon
 * Save a copy of the Group Layer Item for Archive purposes
 * Clear out the Master Group Layer Item for the next incident
 
-# Further Testing: 
+# Further testing
 * Esri enabling refreshing on Group Layer Items 
 * Create and share the Tile Layer directly from ArcGIS Pro 
 * I was getting an error indicating tile layers created like this had to be a basemap and not part of the Group Layer Item 
