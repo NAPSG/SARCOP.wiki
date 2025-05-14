@@ -61,8 +61,6 @@ In many cases your aerial or satellite imagery may already be hosted in ArcGIS O
 * Save a copy of the Group Layer Item for Archive purposes
 * Clear out the Master Group Layer Item for the next incident
 
-# Further testing
-* Esri enabling refreshing on Group Layer Items 
-* Create and share the Tile Layer directly from ArcGIS Pro 
-* I was getting an error indicating tile layers created like this had to be a basemap and not part of the Group Layer Item 
-* Notebook to Remove/Re-Add Group Layer Item based of AGOL ID to desired Web Maps 
+# Future Considerations
+* ArcGIS Notebook to update web maps when Group Layer Item is updated?
+* Esri to make Group Layers dynamic?
