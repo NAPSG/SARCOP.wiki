@@ -1,6 +1,7 @@
 This initial entry is from Tim Mahon and NY-TF1 on 05/14. Please add updates as you see fit.
 
 # Overall Imagery Workflow 
+We will be utilizing a master group layer for post-event imagery. It will be in all SARCOP web maps in advance, allowing us to update the group layer in one location and update all web maps. More info on Group Layers https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/group-layer-items-a-new-way-to-bring-your-layers-together
 ![image](https://github.com/user-attachments/assets/ba028b49-ce7d-4123-b809-712b00059a9f)
 
 ## 1 Acquire Imagery
@@ -27,7 +28,8 @@ Coming soon
 ### WorldView
 Coming soon
 
-## 2 Publish Layer
+## 2 Publish Layer 
+In many cases your aerial or satellite imagery may already be hosted in ArcGIS Online or other web services, you can skip this step if so. 
 ### Preparing drone imagery
 * Receive geoTIFF from sUAS team OR make it ourselves with Pix4D React 
 * Load geotiff to blank map in ArcGIS Pro 
@@ -40,6 +42,8 @@ Coming soon
 
 ## 3 Add to Group Layer
 * Add to Master Group Layer
+* SARCOP Deployment Imagery Group Layer Item: Coming soon 
+* SARCOP Sandbox Imagery Group Layer Item: Coming soon
 * Save the Group Layer Item
 * Update the appropriate web maps by taking the Group Layer out and adding back in, make sure it is at the bottom of the layer list
 * Ensure the layer is shared with the appropriate SARCOP Groups (or with Everyone if needed for Sandbox)
