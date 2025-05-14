@@ -1,4 +1,4 @@
-_This initial entry is from Tim Mahon and NY-TF1 on 05/14. Please add updates as you see fit. _
+This initial entry is from Tim Mahon and NY-TF1 on 05/14. Please add updates as you see fit. 
 One suggestion is we may want to just make one "Master" SARCOP Imagery Group Layer that we keep in all web maps at all times, save a copy when an incident wraps up and then wipe it clean for the next incident.
 
 # Create Initial Imagery Group Layer Item: 
