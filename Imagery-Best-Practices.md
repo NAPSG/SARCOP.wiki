@@ -1,4 +1,4 @@
-_This initial entry is from Tim Mahon and NY-TF1 on 05/14. Please add updates as you see fit. _
+This initial entry is from Tim Mahon and NY-TF1 on 05/14. Please add updates as you see fit.
 
 **Overall Workflow **
 ![image](https://github.com/user-attachments/assets/ba028b49-ce7d-4123-b809-712b00059a9f)
