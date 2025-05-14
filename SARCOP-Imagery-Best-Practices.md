@@ -13,7 +13,7 @@ One suggestion is we may want to just make one "Master" SARCOP Imagery Group Lay
 * Add Tile Layer to Imagery Staging Map (Web Map) 
 * Add to Group Layer within Imagery Staging Map 
 * Save Group Layer as an independent AGOL item 
-![image](https://github.com/user-attachments/assets/61a15d73-39b8-467a-a35e-10f12098a7e4)
+[image](https://github.com/user-attachments/assets/61a15d73-39b8-467a-a35e-10f12098a7e4)
 * Save Imagery Staging Map 
 * Share Group Layer Item to SARCOP group, it will ask to update sharing for appropriate Tile Layers 
 * Add Group Layer Item to appropriate SARCOP maps 
