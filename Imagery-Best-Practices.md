@@ -3,9 +3,6 @@ This initial entry is from Tim Mahon and NY-TF1 on 05/14. Please add updates as 
 # Overall Imagery Workflow 
 ![image](https://github.com/user-attachments/assets/ba028b49-ce7d-4123-b809-712b00059a9f)
 
-
-# When new imagery becomes available 
-NOTE: Be aware of where imagery is hosted. If it is on an ArcGIS Server, test performance and scalability, whereas tile layers hosted in ArcGIS Online are less prone to issues. WMTS from NWS are usually performant, but always test before adding to Group Layer. 
 * Ensure the layer is shared with the appropriate SARCOP Groups (or with Everyone if needed for Sandbox)
 ![image](https://github.com/user-attachments/assets/c37a2c84-5ad1-4a31-9e6e-94b29e0225e8)
 * Open Imagery Group Layer, add the new tile layer
@@ -16,6 +13,7 @@ NOTE: Be aware of where imagery is hosted. If it is on an ArcGIS Server, test pe
 * Add the updated Group Layer Item (should be the same item), drag to bottom of the table of contents
 
 # Common post-event imagery sources
+NOTE: Be aware of where imagery is hosted. If it is on an ArcGIS Server, test performance and scalability, whereas tile layers hosted in ArcGIS Online are less prone to issues. WMTS from NWS are usually performant but always test before adding to Group Layer. 
 ## NOAA Post-Hurricane Imagery
 * Find the "incident" application, for example https://storms.ngs.noaa.gov/storms/milton/index.html#9/27.788/-82.526
 * Copy the WMTS URL from the About button, then se the "Web Service" tab 
