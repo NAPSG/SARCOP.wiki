@@ -11,25 +11,27 @@ One suggestion is we may want to just make one "Master" SARCOP Imagery Group Lay
 * Upload Map Tile Package to AGOL as Tile Layer  
 * We used this naming scheme: yyyymmdd_type_location_unitid 
 * Add Tile Layer to Imagery Staging Map (Web Map) 
-* Add to Group Layer within Imagery Staging Map 
-* Save Group Layer as an independent AGOL item 
-[image](https://github.com/user-attachments/assets/61a15d73-39b8-467a-a35e-10f12098a7e4)
-* Save Imagery Staging Map 
-* Share Group Layer Item to SARCOP group, it will ask to update sharing for appropriate Tile Layers 
-* Add Group Layer Item to appropriate SARCOP maps 
+* Add to Sandbox or Deployment Group Layer and click "Save to Layer"
+* Update the appropriate web maps by taking the Group Layer out and adding back in, make sure it is at the bottom of the layer list. G
 
 # When new imagery becomes available: 
 * Create new AGOL Tile Layers 
-* Open Imagery Staging Map and add Tile Layers to Group Layer 
+* Ensure it is shared with the appropriate SARCOP Groups (or with Everyone if needed for Sandbox)
+![image](https://github.com/user-attachments/assets/c37a2c84-5ad1-4a31-9e6e-94b29e0225e8)
+* Open Imagery Group Layer, add the new tile layer
 * Save the Group Layer Item 
 * Save the Imagery Staging Map 
 * The Group Layer Items don't refresh automatically across web maps 
 * Remove the Group Layer Item from existing maps 
-* Add the updated Group Layer Item (should be the same item) 
+* Add the updated Group Layer Item (should be the same item), drag to bottom of the table of contents
+
+# When Incident is complete
+* Save a copy of the Group Layer Item for Archive purposes
+* Clear out the Master Group Layer Item for the next incident
 
 # Further Testing: 
 * Esri enabling refreshing on Group Layer Items 
-* Create and share the Tile Layer directly from ArcPro 
+* Create and share the Tile Layer directly from ArcGIS Pro 
 * I was getting an error indicating tile layers created like this had to be a basemap and not part of the Group Layer Item 
 * Notebook to Remove/Re-Add Group Layer Item based of AGOL ID to desired Web Maps 
 
