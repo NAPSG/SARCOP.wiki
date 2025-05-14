@@ -1,5 +1,8 @@
-This initial entry is from Tim Mahon and NY-TF1 on 05/14. Please add updates as you see fit. 
-One suggestion is we may want to just make one "Master" SARCOP Imagery Group Layer that we keep in all web maps at all times, save a copy when an incident wraps up and then wipe it clean for the next incident.
+_This initial entry is from Tim Mahon and NY-TF1 on 05/14. Please add updates as you see fit. _
+
+**Overall Workflow **
+![image](https://github.com/user-attachments/assets/ba028b49-ce7d-4123-b809-712b00059a9f)
+
 
 # When new imagery becomes available 
 NOTE: Be aware of where imagery is hosted. If it is on an ArcGIS Server, test performance and scalability, whereas tile layers hosted in ArcGIS Online are less prone to issues. WMTS from NWS are usually performant, but always test before adding to Group Layer. 
