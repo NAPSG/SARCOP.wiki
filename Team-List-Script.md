@@ -39,3 +39,6 @@ Go to QuickCapture > Open QC project > Click 'Save'
 
 This will push an update to the project.  This must be done for both projects!
 
+## Notebooks
+
+TeamNameDomainNotebookDEPLOYMENT.ipynb
