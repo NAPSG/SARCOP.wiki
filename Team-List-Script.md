@@ -24,3 +24,17 @@ In both instances, the notebook:
 If successful, you should see 'The layer's definition was updated successfully!" for each layer
 
 ![image](https://github.com/user-attachments/assets/addd0dc9-0d5a-4f42-adb3-886f715aceb9)
+
+# How to Run
+## Run Notebook x2
+Select Run > Run All Cells
+
+<img width="945" alt="image" src="https://github.com/user-attachments/assets/7be89070-5ae5-4c81-ac28-29e5f75eeac0" />
+
+You must run both the Sandbox Notebook (NAPSG) and the Deployment Notebook (SARGeo)
+
+## 'Save' Each QC Project
+
+Go to QuickCapture > Open QC project > Click 'Save'
+
+This will push an update to the project.  This must be done for both projects!
