@@ -1,9 +1,26 @@
 This script allows us to update the Team List on all SARCOP layers using the US&R Catalog.
 # Where to Access Script?
 
-SARGeo Org
+## SARGeo Org (Deployment)
 Go to Notebooks > Shared Notebooks (if logged in as other than admin_sargeo) > Open
 
 ![image](https://github.com/user-attachments/assets/1fdcd027-1eb2-4c01-9f96-826a979a2c17)
 
+## NAPSG Org (Sandbox)
+Go to Notebooks > Shared Notebooks (if logged in as other than nsargc_napsg) > Open
+
+![image](https://github.com/user-attachments/assets/441f9f69-bf06-435a-8b82-cba6380da8bd)
+
 # How does the script work?
+In both instances, the notebook:
+1. Connects to the US&R Catalog External View
+2. Connects to the Deployment or Sandbox Master
+3. Connects to Waypoints, Worksites, Logistics Points, and Tracklogs
+4. Connects to Structural Hazards Evaluation Form
+5. Queries, sorts, de-duplicates, and makes a list of de-duplicated Team Names
+6. Cleans the data: reformats names, updates the LastEditDate, sets the coded value, sorts them alphabetically, updates the JSON
+7. Prints either a successful result or an error
+
+If successful, you should see 'The layer's definition was updated successfully!" for each layer
+
+![image](https://github.com/user-attachments/assets/addd0dc9-0d5a-4f42-adb3-886f715aceb9)
