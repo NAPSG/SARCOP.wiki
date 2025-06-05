@@ -41,4 +41,6 @@ This will push an update to the project.  This must be done for both projects!
 
 ## Notebooks
 
-TeamNameDomainNotebookDEPLOYMENT.ipynb
+[TeamNameDomainNotebookDEPLOYMENT.ipynb](https://github.com/pjdohertygis/SARCOP/blob/c7cf23e8b24cef47dd6a21d5bf4ed97e9a35cc66/TeamNameDomainNotebookDEPLOYMENT.ipynb)
+
+(https://github.com/pjdohertygis/SARCOP/blob/c7cf23e8b24cef47dd6a21d5bf4ed97e9a35cc66/TeamNameDomainNotebookSANDBOX.ipynb)
