@@ -12,6 +12,111 @@ https://github.com/NAPSG/USR-Symbology/tree/main/Resource
 
 ![image](https://github.com/user-attachments/assets/ed87715f-1646-43cd-b757-ac686ca3acd9)
 
+# Data Model
+The data model for Team Fact Sheet is maintained in ArcGIS Online as a feature layer (06f0e9 SARCOP v9 Team Fact Sheet Feature Layer). The below is a snapshot of the fields. 
+
+1 - 96 of 96
+Schema updated: Jun 7, 2025, 8:51 AM
+
+
+Display Name	Field Name	Type
+	ObjectID	objectid	ObjectID
+	GlobalID	globalid	GlobalID
+	CreationDate	CreationDate	Date
+	Creator	Creator	String
+	EditDate	EditDate	Date
+	Editor	Editor	String
+	Incident Name	incident_name	String
+	Team Status Report Time	team_status_report_time	Date
+	Team Status	team_status	String
+	Location Description	location_description	String
+	Team Status Comments	team_status_comments	String
+	Resource Type - OLD	resource_type	String
+	Other - Resource Type	resource_other	String
+	Type Level	tf_type	String
+	Other - Type Level	tf_type_other	String
+	Number of People Deployed	approximate_number_of_people_de	Double
+	Primary Planning Point of Contact Name	point_of_contact_for_incident_m	String
+	Primary Planning Role	primary_role	String
+	Other - Primary Planning Role	primary_role_other	String
+	Primary Planning E-mail	primary_e_mail	String
+	Primary Planning Phone Number	primary_phone_number	String
+	Secondary Planning Point of Contact Name	secondary_point_of_contact_name	String
+	Secondary Planning Contact Role	secondary_contact_role	String
+	Other - Secondary Planning Contact Role	secondary_contact_role_other	String
+	Secondary Planning E-mail	secondary_e_mail	String
+	Secondary Planning Phone Number	secondary_phone_number	String
+	Access to SARCOP	access_to_sarcop	String
+	Access to ArcGIS Online	access_to_arcgis_online	String
+	Your ArcGIS Online Username	your_arcgis_online_username	String
+	Additional Comments/Needs (Admin or GIS)	commentsneeds_admin_or_gis	String
+	Agency Type	agency_type	String
+	Latitude DD	latitude_dd	String
+	Longitude DD	longitude_dd	String
+	Notable Activites	notable_activites	String
+	Do you have a Secondary Plans Point of Contact?	do_you_have_a_secondary_plans_p	String
+	Do you have a Task Force Leader Point of Contact?	do_you_have_a_task_force_leader	String
+	Task Force Leader 1 Name	task_force_leader_1_name	String
+	Task Force Leader 1 E-mail	task_force_leader_1_e_mail	String
+	Task Force Leader 1 Phone	task_force_leader_1_phone	String
+	Do you have a SECOND Task Force Leader Point of Contact?	do_you_have_a_second_task_force	String
+	Task Force Leader 2 Name	task_force_leader_2_name	String
+	Task Force Leader 2 E-mail	task_force_leader_2_e_mail	String
+	Task Force Leader 2 Phone	task_force_leader_2_phone	String
+	Team Name	team_name	String
+	Other - Team Name	team_nh_other	String
+	Do you have a Logistics Team Leader Point of Contact?	do_you_have_a_logistics_team_le	String
+	Logistics Team Leader Name	logistics_team_leader_name	String
+	Logistics Team Leader E-mail	logistics_team_leader_e_mail	String
+	Logistics Team Leader Phone	logistics_team_leader_phone	String
+	Delete This?	delete_this	String
+	Deployment or Training?	deployment_or_training	String
+	City	city	String
+	Zip	zip	String
+	Resource Type	resource_type_names	String
+	Team Alias	team_alias	String
+	Do you have a Safety Officer Point of Contact?	do_you_have_a_safety_officer_po	String
+	Safety Officer Name	safety_officer_name	String
+	Safety Officer E-Mail	safety_officer_e_mail	String
+	Safety Phone Number	safety_phone_number	String
+	Transit Status	transit_status	String
+	Current Destination	current_destination	String
+	Estimated Time of Arrival	estimated_time_of_arrival	Date
+	ETA Delay	eta_delay	String
+	Other - Agency Type	_agency_type_other	String
+	Peer Support	peer_support	String
+	Peer Support Deployed	peer_support_deployed	Double
+	Canine Deployment	canine_deployment	String
+	Number of LF Canine Deployed	number_of_lf_canine_deployed	Double
+	Number of HRD Canine Deployed	number_of_hrd_canine_deployed	Double
+	FEMA Region	fema_region	String
+	Activation Date and Time	activation_date_and_time	Date
+	Departure Date and Time	departure_date_and_time	Date
+	Time To Assemble (Days)	time_to_assemble_days	Double
+	Time To Assemble (Hours)	time_to_assemble_hours	Double
+	Number of Sponsoring Agency Personnel	number_of_sponsoring_agency_per	Double
+	Number of Participating Agency Personnel	number_of_participating_agency	Double
+	Number of Civilians	field_125	Double
+	Number of Swiftwater Personnel	number_of_swiftwater_personnel	Double
+	Number of Rigid Inflatable Boats	number_of_rigid_inflatable_boat	Double
+	Number of Jon Boats	number_of_jon_boats	Double
+	Number of Prime Mover Vehicles	number_of_prime_mover_vehicles	Double
+	Number of Light Vehicles	number_of_light_vehicles	Double
+	Point of Arrival Date and Time	point_of_arrival_date_and_time	Date
+	Time to Arrival (Days)	time_to_arrival_days	Date
+	Notable Activities (for Incident)	notable_activities_for_incident	String
+	Assignments	assignments	String
+	Challenges	challenges	String
+	Key Training Activities	key_training_activities	String
+	Positions Trained	positions_trained	String
+	Training Hours Accrued	training_hours_accrued	Double
+	AAR Collection meeting prior to DEMOB	aar_collection_meeting_prior_to	String
+	Departure to Home Date and Time	departure_to_home_date_and_time	Date
+	Arrival to Home Date and Time	arrival_to_home_date_and_time	Date
+	Total Days Deployed	total_days_deployed	Double
+	Task Force AAR	task_force_aar	String
+	Photos And Files	Photos And Files	Attachment
+
 
 # Team Fact Sheet Survey123
 The Team Fact Sheet Survey was created in the Survey123 Web Designer - item: f0c2ab27da8f49e6bf98d28926b416a0
