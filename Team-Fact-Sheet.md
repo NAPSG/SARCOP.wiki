@@ -10,6 +10,9 @@ WATCH these videos to get oriented with the workflows. https://go.screenpal.com/
 The default symbology for Team Fact Sheet should be based on the resource definitions found in the Resource Typing Library (https://rtlt.preptoolkit.fema.gov/Public) and utilizing these symbols from the SARGeo Community
 https://github.com/NAPSG/USR-Symbology/tree/main/Resource
 
+![image](https://github.com/user-attachments/assets/ed87715f-1646-43cd-b757-ac686ca3acd9)
+
+
 # Team Fact Sheet Survey123
 The Team Fact Sheet Survey was created in the Survey123 Web Designer - item: f0c2ab27da8f49e6bf98d28926b416a0
 https://survey123.arcgis.com/surveys/f0c2ab27da8f49e6bf98d28926b416a0/design
