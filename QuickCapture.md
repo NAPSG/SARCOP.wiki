@@ -127,9 +127,9 @@ Documentation for SARCOP QuickCapture v10
 * Team Name - Team Name Project User Input (via the JSON edit below)
 * Squad ID: Project User Input
 * Operator Name: Project User Input
-* Incident Name: Arcade, see above
-* Division: Arcade, see above
-* Branch: Arcade, see above
+* ~Incident Name: Arcade, see above~
+* ~Division: Arcade, see above~
+* ~Branch: Arcade, see above~
 * Data Source: QuickCapture
 * General Comments: Project User Input
 * Start Time: Device Variable (this is when the end user starts the track)
