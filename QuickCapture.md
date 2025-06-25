@@ -38,13 +38,13 @@ Documentation for SARCOP QuickCapture v10
 ### Capture fields
 * Incident Name: Arcade expression (double-check it works)
 
-var incidentarea = FeatureSetByName($map, "SARCOP Incident Area", ["event_name"]);
-var incidentname = First(Intersects($feature, incidentarea));
-if (!IsEmpty(incidentname)) {
-  return incidentname["event_name"];
-} else {
-  return null;
-}
+> var incidentarea = FeatureSetByName($map, "SARCOP Incident Area", ["event_name"]);
+> var incidentname = First(Intersects($feature, incidentarea));
+> if (!IsEmpty(incidentname)) {
+>   return incidentname["event_name"];
+> } else {
+>   return null;
+> }
  
 * Team Name: Project User Input
 * Squad ID: Project User Input
@@ -69,25 +69,25 @@ if (!IsEmpty(incidentname)) {
 * Email: Device variable - User information
 * Fix Type: Device variable - External GNSS
 * Skip Wildcard 1 through 5
-* Division: Arcade expression (test this!)
+* Division: Arcade expression
 
-var division = FeatureSetByName($map, "SARCOP Divisions", ["division"]);
-var divisionname = First(Intersects($feature, division));
-if (!IsEmpty(divisionname)) {
-  return divisionname["division"];
-} else {
-  return null;
-}
+> var division = FeatureSetByName($map, "SARCOP Divisions", ["division"]);
+> var divisionname = First(Intersects($feature, division));
+> if (!IsEmpty(divisionname)) {
+>   return divisionname["division"];
+> } else {
+>   return null;
+> }
 
-* Branch: Arcade expression (test this!)
+* Branch: Arcade expression
 
-var branch = FeatureSetByName($map, "SARCOP Branches", ["branch"]);
-var branchname = First(Intersects($feature, branch));
-if (!IsEmpty(branchname)) {
-  return branchname["branch"];
-} else {
-  return null;
-}
+> var branch = FeatureSetByName($map, "SARCOP Branches", ["branch"]);
+> var branchname = First(Intersects($feature, branch));
+> if (!IsEmpty(branchname)) {
+>   return branchname["branch"];
+> } else {
+>   return null;
+> }
 
 * Skip Task Type to Notes
 * Device Model: Device variable - Device information
@@ -138,8 +138,8 @@ if (!IsEmpty(branchname)) {
 * SHAPE__LENGTH - leave blank
 * Tracklog Miles: Arcade
 
-var distance = LengthGeodetic($feature, "miles");
-return Round(distance, 2);
+> var distance = LengthGeodetic($feature, "miles");
+> return Round(distance, 2);
 
 # Configure project map
 ![image](https://github.com/user-attachments/assets/e8336c25-d006-4146-a7c3-dc8095699709)
