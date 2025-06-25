@@ -38,13 +38,13 @@ Documentation for SARCOP QuickCapture v10
 ### Capture fields
 * Incident Name: Arcade expression (double-check it works)
 
-> > var incidentarea = FeatureSetByName($map, "SARCOP Incident Area", ["event_name"]);
-> > var incidentname = First(Intersects($feature, incidentarea));
-> > if (!IsEmpty(incidentname)) {
-> >   return incidentname["event_name"];
-> > } else {
-> >   return null;
-> > }
+> var incidentarea = FeatureSetByName($map, "SARCOP Incident Area", ["event_name"]);
+> var incidentname = First(Intersects($feature, incidentarea));
+> if (!IsEmpty(incidentname)) {
+>   return incidentname["event_name"];
+> } else {
+>   return null;
+> }
  
 * Team Name: Project User Input
 * Squad ID: Project User Input
