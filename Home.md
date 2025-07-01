@@ -1,108 +1,81 @@
 Welcome to the SARCOP wiki! 
 
-We are using this to document and share key configurations used in SARCOP. For more information see [https://github.com/pjdohertygis/SARCOP](https://github.com/pjdohertygis/SARCOP).
+We are using this to document and share key configurations used in SARCOP. For more information see [https://github.com/pjdohertygis/SARCOP](https://github.com/NAPSG/SARCOP).
 
-<html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
 <head>
 
-<meta name=ProgId content=PowerPoint.Slide>
-<meta name=Generator content="Microsoft PowerPoint 15">
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/pdohert2/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/pdohert2/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
-<!--tr
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
 	{mso-height-source:auto;}
 col
 	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
 td
-	{padding-top:1.0px;
-	padding-right:1.0px;
-	padding-left:1.0px;
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
 	mso-ignore:padding;
-	color:windowtext;
-	font-size:18.0pt;
+	color:black;
+	font-size:11.0pt;
 	font-weight:400;
 	font-style:normal;
 	text-decoration:none;
-	font-family:Arial;
-	mso-generic-font-family:auto;
+	font-family:"Aptos Narrow", sans-serif;
 	mso-font-charset:0;
+	mso-number-format:General;
 	text-align:general;
 	vertical-align:bottom;
 	border:none;
 	mso-background-source:auto;
-	mso-pattern:auto;}
-.oa1
-	{border-top:1.0pt solid white;
-	border-right:1.0pt solid white;
-	border-bottom:3.0pt solid white;
-	border-left:1.0pt solid white;
-	background:#0078AE;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa2
-	{border-top:3.0pt solid white;
-	border-right:1.0pt solid white;
-	border-bottom:1.0pt solid white;
-	border-left:1.0pt solid white;
-	background:#CBD6E3;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa3
-	{border:1.0pt solid white;
-	background:#E7ECF2;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa4
-	{border:1.0pt solid white;
-	background:#CBD6E3;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
 -->
 </style>
 </head>
 
-<body>
-<!--StartFragment-->
+<body link="#467886" vlink="#96607D">
 
 
-Product | Owner |   | Comments
+Product | Owner | Environments | Links
 -- | -- | -- | --
-SARCOP   Portal | Chris   P | Deployment   \| Sandbox | Experience   Builder
-Intel   Manager | Chris   P | Deployment   \| Sandbox | Experience   Builder
-Advanced   Editor | Adam   F | Deployment   \| Sandbox | WebApp   Builder
-Tactical   Dashboard | Victoria | Deployment   \| Sandbox | Operations   Dashboard
-Strategic   Dashboard | Victoria | Deployment   \| Sandbox | Operations   Dashboard
-Cooperator   Dashboard | Victoria | Deployment   \| Sandbox | Operations   Dashboard
-Team   Fact Sheet   Survey | Paul | NAPSG | Survey   and Dashboards,   hosted on napsg.maps.arcgis.com
-Team   Fact Sheet Dashboard | Paul | Deployment   \| Sandbox |  
-QuickCapture | Chris   P | Deployment   \| Sandbox | Sandbox   + Deployment + Sandbox Live Tracking
-Field   Maps | Adam   F | Deployment   \| Sandbox | Tech   Transfer with Victoria on Smart Forms
-Power   Automate | Orlando | Deployment   \| Sandbox |  
-SurveySaurus | Orlando | Deployment   \| Sandbox |  
-SARCOP   Notebooks | Adam   F | Deployment   \| Sandbox |  
-SAR   Catalog | Jared | NAPSG | Tech   Transfer with Orlando on imports, Chris P / ExB, Victoria can help with S123   Connect – hosted on napsg.maps.arcgis.com
-Velocity | Orlando | Deployment   \| Sandbox |  
+Advanced Editor | Adam F | SARGEO \| NAPSG | WebApp   Builder
+SARCOP   Notebooks | Adam F | SARGEO \| NAPSG |  
+Field Maps | Adam F | SARGEO \| NAPSG | Tech   Transfer with Victoria on Smart Forms
+SARCOP   Portal | Chris P | SARGEO \| NAPSG | Experience Builder
+Intel Manager | Chris P | SARGEO \| NAPSG | Experience   Builder
+QuickCapture | Chris P | SARGEO \| NAPSG | Sandbox + Deployment + Sandbox Live   Tracking
+SAR Catalog | Jared D | NAPSG | Tech   Transfer with Orlando on imports, Chris P / ExB, Victoria can help with S123   Connect – hosted on napsg.maps.arcgis.com
+SurveySaurus | Orlando V | SARGEO \| NAPSG |  
+Velocity | Orlando V | SARGEO \| NAPSG |  
+Power   Automate | Orlando V | SARGEO \| NAPSG |  
+Team Fact Sheet Survey | Paul D | NAPSG | Survey   and Dashboards, hosted on napsg.maps.arcgis.com
+Team   Fact Sheet Dashboard | Paul D | SARGEO \| NAPSG |  
+Tactical Dashboard | Victoria | SARGEO \| NAPSG | Operations   Dashboard
+Strategic   Dashboard | Victoria | SARGEO \| NAPSG | Operations Dashboard
+Cooperator Dashboard | Victoria | SARGEO \| NAPSG | Operations   Dashboard
 
 
 
-<!--EndFragment-->
 </body>
 
 </html>
