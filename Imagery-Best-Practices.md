@@ -43,7 +43,7 @@ In many cases your aerial or satellite imagery may already be hosted in ArcGIS O
 ## 3 Add to Group Layer
 * Add to Master Group Layer 
 * SARCOP Deployment Imagery Group Layer Item: (https://sargeo.maps.arcgis.com/home/item.html?id=185f657c6b024ed291a70f2f41fffb5d) 
-* SARCOP Sandbox Imagery Group Layer Item: Coming soon
+* SARCOP Sandbox Imagery Group Layer Item: (https://napsg.maps.arcgis.com/home/item.html?id=0ac26a4fe1ca4d8099ae7c602b6c1970)
 * Save the Group Layer Item
 * Update the appropriate web maps by taking the Group Layer out and adding back in, make sure it is at the bottom of the layer list
 * Ensure the layer is shared with the appropriate SARCOP Groups (or with Everyone if needed for Sandbox)
