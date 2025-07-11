@@ -589,16 +589,18 @@ For most other web maps, there will be plenty of panning and zooming so we can d
 ## Search Coverage Symbology
 ![image](https://github.com/user-attachments/assets/46e33ae0-c7dd-439a-82dd-ce77d8fc9f60)
 
-Searched #00BC82
-Not Searched #FFA000
+* Searched #00BC82
+* Not Searched #FFA000
 
 
 ## Preliminary Damage Assessment / Geospatial Damage Assessment Colors
-No Visible Damage: [267300]
-Affected: [FFFF00]
-Minor: [E69800]
-Major: [FF0000]
-Destroyed: [8400A8]
-Unknown: [n/a], outline: [00FFC5]
+<img width="183" height="144" alt="image" src="https://github.com/user-attachments/assets/eaf201b4-2f94-4c84-b91d-43b0c8af6551" />
+
+* No Visible Damage: [267300]
+* Affected: [FFFF00]
+* Minor: [E69800]
+* Major: [FF0000]
+* Destroyed: [8400A8]
+* Unknown: [n/a], outline: [00FFC5]
 
 
