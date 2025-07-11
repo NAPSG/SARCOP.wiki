@@ -7,6 +7,10 @@ We will be utilizing a master group layer for post-event imagery. It will be in 
 ## 1 Acquire Imagery
 NOTE: Be aware of where imagery is hosted. If it is on an ArcGIS Server, test performance and scalability, whereas tile layers hosted in ArcGIS Online are less prone to issues. WMTS from NWS are usually performant but always test before adding to Group Layer. 
 
+We are always trying to get the best available imagery for search and rescue purposes and ignore what is not useful! 
+![Justin Adams - Sensor Data](https://github.com/user-attachments/assets/94a1f251-88f5-4a73-8ded-4bcd9d365349)
+Courtesy of Justin Adams - CRASAR
+
 ### sUAS Imagery
 Details coming soon!
 
