@@ -585,7 +585,8 @@ For now, let's default to the following.
 ## Intel Manager and All Other Web Maps and Layers 
 For most other web maps, there will be plenty of panning and zooming so we can default to 5 minute refresh for all layers.
 
-# Search Coverage Symbology
+# Other Layer Symbology
+## # Search Coverage Symbology
 ![image](https://github.com/user-attachments/assets/46e33ae0-c7dd-439a-82dd-ce77d8fc9f60)
 
 Searched #00BC82
