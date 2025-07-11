@@ -592,6 +592,12 @@ Searched #00BC82
 Not Searched #FFA000
 
 
-
+## Preliminary Damage Assessment / Geospatial Damage Assessment Colors
+No Visible Damage: [267300]
+Affected: [FFFF00]
+Minor: [E69800]
+Major: [FF0000]
+Destroyed: [8400A8]
+Unknown: [n/a], outline: [00FFC5]
 
 
