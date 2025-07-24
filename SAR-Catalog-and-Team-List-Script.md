@@ -1,26 +1,26 @@
 Updating Team Name domains in the Sandbox and Deployment requires the Team to be listed in the [SAR Catalog External View](https://napsg.maps.arcgis.com/home/item.html?id=30958e0139874f87ad26a9ab645216c3) (NAPSG Org).  There are three common conditions under which the SAR Catalog entry is approached:
 
-* The Team themselves can complete a S123 form themselves:
+### The Team themselves can complete a S123 form themselves:
 1. Verify entry
 2. Run Notebooks
 3. Save QC Projects
 4. Verify domain update in QC
 
-* You complete entry for them but have limited information:
+### You complete entry for them but have limited information:
 1. Enter the Team manually in the [SAR Catalog Master Feature Layer](https://napsg.maps.arcgis.com/home/item.html?id=184846818628476aa14d90eae7a36095) using Pro or the [USAR Catalog Add Team Template](https://napsg.sharepoint.com/:x:/s/NSARGC/EYEYgmzoBFtPt8CIphizgNoBng2cu92EbqR3pWoxqp_zlw?e=JVCHQo)
 2. Verify entry in the SAR Catalog External View
 3. Run Notebooks
 4. Save QC Projects
 5. Verify domain update in QC
 
-* Bulk add Teams using the [USAR Catalog Add Team Template](https://napsg.sharepoint.com/:x:/s/NSARGC/EYEYgmzoBFtPt8CIphizgNoBng2cu92EbqR3pWoxqp_zlw?e=JVCHQo)
+### Bulk add Teams using the [USAR Catalog Add Team Template](https://napsg.sharepoint.com/:x:/s/NSARGC/EYEYgmzoBFtPt8CIphizgNoBng2cu92EbqR3pWoxqp_zlw?e=JVCHQo)
 1. Update Data in the SAR Catalog Master Feature Layer
 2. Verify entries in the SAR Catalog External View
 3. Run Notebooks
 4. Save QC Projects
 5. Verify domain update in QC
 
-If using Pro or the USAR Catalog Add Team Template, you must complete the following:
+### If using Pro or the USAR Catalog Add Team Template, you must complete the following:
 1. Hide This Entry = No
 2. Task Force Designation (display value)
 3. Sponsoring Agency (display value)
