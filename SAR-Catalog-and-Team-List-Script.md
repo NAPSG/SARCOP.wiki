@@ -20,8 +20,15 @@ Updating Team Name domains in the Sandbox and Deployment requires the Team to be
 4. Save QC Projects
 5. Verify domain update in QC
 
-This script allows us to update the Team List on all SARCOP layers using the US&R Catalog.
-# Where to Access Script?
+If using Pro or the USAR Catalog Add Team Template, you must complete the following:
+1. Hide This Entry = No
+2. Task Force Designation (display value)
+3. Sponsoring Agency (display value)
+4. State or Territory
+5. Agency Type
+6. Y/X location
+
+# Where to Access Team Name Domain Update Script?
 
 ## SARGeo Org (Deployment)
 Go to Notebooks > Shared Notebooks (if logged in as other than admin_sargeo) > Open
