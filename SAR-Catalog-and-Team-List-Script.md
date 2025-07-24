@@ -1,4 +1,5 @@
-Updating Team Name domains in the Sandbox and Deployment requires the Team to be listed in the [SAR Catalog External View](https://napsg.maps.arcgis.com/home/item.html?id=30958e0139874f87ad26a9ab645216c3) (NAPSG Org).  Three common scenarios when approaching the SAR Catalog and their approaches:
+Updating Team Name domains in the Sandbox and Deployment requires the Team to be listed in the [SAR Catalog External View](https://napsg.maps.arcgis.com/home/item.html?id=30958e0139874f87ad26a9ab645216c3) (NAPSG Org).  There are three common conditions under which the SAR Catalog entry is approached:
+
 * The Team themselves can complete a S123 form themselves:
 1. Verify entry
 2. Run Notebooks
