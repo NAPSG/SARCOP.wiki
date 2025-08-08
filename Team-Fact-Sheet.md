@@ -63,7 +63,6 @@ This .txt file is saved in the Projects / Team Fact Sheet folder
 # Flow: Team Fact Sheet (Add/Edit) to Teams / E-Mail
 This flow will send a Teams notification and email every time a new entry is added or when an entry is edited. 
 
-
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/a53cd2c0-234d-4ff6-99f6-2f2b5ed752c8)
 
 Survey123 Configuration 
@@ -81,15 +80,11 @@ Utilizes a Recurrence action and Power Automate ArcGIS Premium Connector to quer
 
 Doc: https://www.esri.com/arcgis-blog/products/power-bi/announcements/arcgis-connectors-in-power-automate/
 
-![image](https://github.com/user-attachments/assets/7fcba79d-63b4-4ce5-88ac-3418769ca598)
-https://make.powerautomate.com/environments/Default-704f5648-5ff3-466f-8561-36dbea0440e6/flows/f2c3be91-4e2d-424b-aa06-ab3bfe158afe?backUrl=null
-
-# Team Fact Sheet Dashboard
-For awareness - I have created a Team Fact Sheet Dashboard - owned by nsargc_napsg
-App https://www.arcgis.com/apps/dashboards/f1bdf94be2c94c8c96e0b8654c7fcd9a
-Web Map [Team Fact Sheet Overview Web Map - Overview (arcgis.com)](https://napsg.maps.arcgis.com/home/item.html?id=489f5e3ab9044b24bc4325e4ad27257c)
+# Team Fact Sheet Dashboards
+The Sandbox and Deployment TFS Dashboards are identical and filtered for Training and Deployment TFS, respectively.  They require log-ins.  They now also contain an activity log from the new PowerAutomate flow that creates a feature for every edit of an existing TFS.
+[Sandbox TFS Dashboard](https://www.arcgis.com/apps/dashboards/8ab8a8a454434eada43e40a2a6d67801)
+[Deployment TFS Dashboard](https://www.arcgis.com/apps/dashboards/f1bdf94be2c94c8c96e0b8654c7fcd9a)
+[TFS Dashboard Web Map](https://napsg.maps.arcgis.com/home/item.html?id=489f5e3ab9044b24bc4325e4ad27257c)
  
-This is an ArcGIS Dashboard for quickly filtering and accessing Team Fact Sheet information and downloading attachments. The primary audience is the US&R IST Resource Unit Leader but may be used by NRCC SAR Unit Leader and similar roles.
+Users can quickly filter for information and receive at glance metrics as well as download source data.  The primary audience is the US&R IST Resource Unit Leader but may be used by NRCC SAR Unit Leader and similar state and local roles.
  
-It defaults to only showing Deployed Teams and Delete This = No. 
-You can turn those off from the sidebar.
