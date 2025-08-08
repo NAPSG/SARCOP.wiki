@@ -41,6 +41,7 @@ Be sure to check the settings for the Webhooks to make sure that they are set to
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/51bef02b-8c2e-439b-a0a0-fbf35f28fb20)
 
 # Flow: Team Fact Sheet (Add/Edit) to Excel
+### (!) Note: this workflow is still live, but will be deprecated in favor of the new PowerAutomate flows that create features into an Activity Log feature layer and is available in the TFS Dashboards.  Feedback from future incidents this season and from the ISTs will determine when to kill the Excel workflow.
 Team Fact Sheet adds row to Excel when added or edited. We use this spreadsheet as a back-up and "log" of adds and edits since we only keep the last record in Survey123 for each form entered. 
 Doc: https://www.esri.com/arcgis-blog/products/survey123/constituent-engagement/instantly-load-survey123-data-in-excel-with-microsoft-power-automate
 
