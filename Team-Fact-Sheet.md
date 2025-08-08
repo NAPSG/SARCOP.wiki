@@ -37,8 +37,8 @@ Whenever you make a change in Survey123 Web Designer - you *must* go to these fe
 Microsoft Power Automate is a webhook service provided in the Microsoft Office 365 platform.
 Doc: https://doc.arcgis.com/en/survey123/browser/create-surveys/webhooks.htm#ESRI_SECTION1_C52B77E37FAD462AB58F09982E381240
 
-Be sure to check the settings for the Webhooks to make sure that they are set to both add and edit. 
-![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/51bef02b-8c2e-439b-a0a0-fbf35f28fb20)
+Be sure to check the settings for the Webhooks to make sure that they are set to both add and edit. The webhooks highlighted below are the most recent, and capture the 3 new PowerAutomate flows: Recurring Email Reminder + TFS Emails and Create Features (NAPSG), and Bulk Export (Response System).  Because the Bulk Export flow connects to various Response System M365 apps, it must remain in that M365 org and cannot be recreated in the NAPSG M365 org at this time.
+<img width="799" height="562" alt="image" src="https://github.com/user-attachments/assets/91667457-d849-4eae-9fec-d6759e93812a" />
 
 # Flow: Team Fact Sheet (Add/Edit) to Excel
 ### (!) Note: this workflow is still live, but will be deprecated in favor of the new PowerAutomate flows that create features into an Activity Log feature layer and is available in the TFS Dashboards.  Feedback from future incidents this season and from the ISTs will determine when to kill the Excel workflow.
