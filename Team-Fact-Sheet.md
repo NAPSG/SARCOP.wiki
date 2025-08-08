@@ -83,7 +83,7 @@ The Sandbox and Deployment TFS Dashboards are identical and filtered for Trainin
 [Deployment TFS Dashboard](https://www.arcgis.com/apps/dashboards/f1bdf94be2c94c8c96e0b8654c7fcd9a)
 [TFS Dashboard Web Map](https://napsg.maps.arcgis.com/home/item.html?id=489f5e3ab9044b24bc4325e4ad27257c)
 
-<img width="3829" height="1930" alt="image" src="https://github.com/user-attachments/assets/9c62b84e-1279-46da-9626-1ae28ec9e9c6" />
+<img width="2538" height="1355" alt="image" src="https://github.com/user-attachments/assets/9fc4cdb3-dd7e-4511-b229-81f6d86af9b6" />
  
 Users can quickly filter for information and receive at glance metrics as well as download source data.  The primary audience is the US&R IST Resource Unit Leader but may be used by NRCC SAR Unit Leader and similar state and local roles.
  
