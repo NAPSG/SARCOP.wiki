@@ -74,8 +74,10 @@ Send an E-mail Configuration
 
 HTML Format for e-mail can be copied and pasted from here https://github.com/pjdohertygis/SARCOP/blob/62be7e7eb1ef5020d08b6a237a2e91932f318ef0/Team%20Fact%20Sheet%20to%20Email%20HTML.html
 
-# Flow: Team Fact Sheet Reminder E-mail
-We are using Power Automate ArcGIS Premium Connector to create an Email List variable as json, grab the primary plans contact email where "Delete This = No", and send an email at set time each day.
+# Flow: Team Fact Sheet Recurring E-mail Reminder (NAPSG M365)
+Utilizes a Recurrence action and Power Automate ArcGIS Premium Connector to query for TFS' marked Delete This = No, then for each event/TFS record, it further queries by Deployment or Training and sends the appropriate email at 1900 EST daily.  Once a Team marks their TFS as Delete This = Yes they fall out of this recurring email loop.
+<img width="1473" height="1039" alt="image" src="https://github.com/user-attachments/assets/f16642bd-7dff-49f1-838d-f89a1513a105" />
+
 
 Doc: https://www.esri.com/arcgis-blog/products/power-bi/announcements/arcgis-connectors-in-power-automate/
 
