@@ -60,23 +60,20 @@ Be sure to format this as shown to convert to Eastern Time (Zulu -4, and don't f
 This .txt file is saved in the Projects / Team Fact Sheet folder
 ![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/2a7bffec-7c51-4d19-893d-3f049fa77e7a)
 
-# Flow: Team Fact Sheet (Add/Edit) to Teams / E-Mail
-This flow will send a Teams notification and email every time a new entry is added or when an entry is edited. 
+# Flow: TFS Sends Emails and Creates Changelog
+This flow sends the Team an initial email with a summary of their TFS and a unique link to update, as well as a close-out email when their TFS is marked Delete This = Yes.  Every new or edited TFS creates an individual feature in an Activity Log layer that's added as a table to the TFS Dashboards.
 
-![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/a53cd2c0-234d-4ff6-99f6-2f2b5ed752c8)
+## Flow
+<img width="2199" height="796" alt="image" src="https://github.com/user-attachments/assets/d0ffcd00-54d7-48cb-8aa7-2abf8f1e481b" />
 
-Survey123 Configuration 
-![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/3e4635c2-bd84-4eee-ac09-053ee6afcc2e)
+## Activity Log Feature Layer
+[TFS Activity Log Feature Layer (NAPSG)](https://services.arcgis.com/0ZRg6WRC7mxSLyKX/arcgis/rest/services/Team_Fact_Sheet_Changelog_History/FeatureServer)
 
-Send an E-mail Configuration
-![image](https://github.com/pjdohertygis/SARCOP/assets/4256979/b8e05e04-b315-42a6-b104-44da1461f780)
-
-HTML Format for e-mail can be copied and pasted from here https://github.com/pjdohertygis/SARCOP/blob/62be7e7eb1ef5020d08b6a237a2e91932f318ef0/Team%20Fact%20Sheet%20to%20Email%20HTML.html
+<img width="2931" height="1822" alt="image" src="https://github.com/user-attachments/assets/97878124-c693-402a-a889-f5eac217c713" />
 
 # Flow: Team Fact Sheet Recurring E-mail Reminder (NAPSG M365)
 Utilizes a Recurrence action and Power Automate ArcGIS Premium Connector to query for TFS' marked Delete This = No, then for each event/TFS record, it further queries by Deployment or Training and sends the appropriate email at 1900 EST daily.  Once a Team marks their TFS as Delete This = Yes they fall out of this recurring email loop.
 <img width="1473" height="1039" alt="image" src="https://github.com/user-attachments/assets/f16642bd-7dff-49f1-838d-f89a1513a105" />
-
 
 Doc: https://www.esri.com/arcgis-blog/products/power-bi/announcements/arcgis-connectors-in-power-automate/
 
@@ -85,6 +82,8 @@ The Sandbox and Deployment TFS Dashboards are identical and filtered for Trainin
 [Sandbox TFS Dashboard](https://www.arcgis.com/apps/dashboards/8ab8a8a454434eada43e40a2a6d67801)
 [Deployment TFS Dashboard](https://www.arcgis.com/apps/dashboards/f1bdf94be2c94c8c96e0b8654c7fcd9a)
 [TFS Dashboard Web Map](https://napsg.maps.arcgis.com/home/item.html?id=489f5e3ab9044b24bc4325e4ad27257c)
+
+<img width="3829" height="1930" alt="image" src="https://github.com/user-attachments/assets/9c62b84e-1279-46da-9626-1ae28ec9e9c6" />
  
 Users can quickly filter for information and receive at glance metrics as well as download source data.  The primary audience is the US&R IST Resource Unit Leader but may be used by NRCC SAR Unit Leader and similar state and local roles.
  
