@@ -301,9 +301,9 @@ Follow https://support.esri.com/en-us/knowledge-base/how-to-export-logs-from-the
 ## Tracklog Spiking 
 While the Esri Team has enabled a few features to reduce tracklog spiking (turned off network locations, stop collecting vertices when stationary) - we still expect to see some issues with tracklog collection. Read the documentation below to troubleshoot. 
 
-* Clear View - It is important to always treat your device like a GPS with a clear view of the sky (do not put inside a backpack, trunk or floor of a vehicle, stowage on helicopter, etc). 
-* Location Settings - Allow your device to always access your location when in use. Also, turn off Google Location Accuracy on Android if it is enabled. 
-* Turn Off Low Battery Mode - For some devices, this setting will disable the GPS. Typically, it is screen use that uses the most battery so turn it down / off when not in use. 
+* Clear View - It is important to always treat your device like a GPS with a clear view of the sky (do not put mobile device inside a backpack, trunk or floor of a vehicle, stowage on helicopter, etc.). 
+* Location Settings - Allow your device to always access your location when in use, check settings to ensure proper permissions. Also, turn off Google Location Accuracy on Android if it is enabled. 
+* Turn Off Low Battery Mode - For some devices, this setting will disable the GPS. Typically, the device screen itself utilizes the most battery, so turn it down / off when not in use. 
 * Turn Off Apps - Turn off any apps you do not need to use in the field, in particular those that utilize your GPS and potentially a lot of memory. 
 * Restart - When in doubt, close the project, close the app, power down. Then restart to see if it fixes the issue. 
 
@@ -312,28 +312,27 @@ Remember, your cell phone utilizes the Global Positioning System (GPS) just like
 <img width="650" height="464" alt="image" src="https://github.com/user-attachments/assets/740dc44c-388a-4cbe-a820-91f0093fdb99" />
 <img width="610" height="573" alt="image" src="https://github.com/user-attachments/assets/eedca2ae-3802-4ba9-8e30-3e2c1fe9e151" />
 
-See Issue https://github.com/NAPSG/SARCOP/issues/208 for a full breakdown of issues. Below are a few tracklog error terminology and examples. I will try to keep this up to date as we see other examples.
+Below are a few tracklog error terminology and examples. Please try to identify the type of spike you are seeing and possible causes before reporting these issue https://survey123.arcgis.com/share/62415cd5c8604ec5bd275a3220d0deaa
 
-
-**Mid Track Spike**
+### Mid Track Spike
 These are spikes of any length that occur in the middle of a tracklog. Generally, the track is going as expected, suddenly spikes, then returns to the track, continuing like normal. **Likely cause:** Loss of GPS signal in the middle of tracklog collection, to fix ensure mobile device always has a clear view of the sky.
 
 <img width="944" height="1049" alt="image" src="https://github.com/user-attachments/assets/34c45721-dd47-452c-967a-087be55e4786" />
 
-**Start/Stop Spike**
+### Start/Stop Spike
 These spikes occur specifically at the start or end of a track line. **Likely cause:** Loss of GPS signal at the end of tracklog collection, to fix ensure mobile device always has a clear view of the sky, otherwise QuickCapture will override and use a "network" or other location to finish the line.
 
 <img width="891" height="1065" alt="image" src="https://github.com/user-attachments/assets/39596833-c974-4e5a-8976-54fd8545762a" />
 
-**A to B Line**
+### A to B Line
 These lines are when the GPS is either turned off or loses accuracy in the middle of data collection, but regains connection/accuracy later on down the track, resulting in a line being drawn between the two segments with no vertices in between. **Likely cause:** We are unsure of all the factors that can cause this issue, however, we do believe that turning off any unnecessary apps that utilize location, ensuring the device is not on low power mode, and doing an occasional restart can help. 
 
 <img width="1007" height="955" alt="image" src="https://github.com/user-attachments/assets/31187df8-6c2f-4d3e-b0bc-ac2e064c7a56" />
 
-**Standstill Spiking**
+### Standstill Spiking
 This occurs when the user remains in the same general location of an extended period and the location moves around enough to draw track lines. QuickCapture generally will stop collecting new vertices when it knows you are stationary. So this behavior is not abnormal and isn't unexpected in low bandwidth areas or while standing still somewhere with low GPS reception, such as under heavy tree cover or inside a building.  **Likely cause:** Loss of GPS signal while stationary. If you are not actively searching, it is a good idea to stop tracking and start again when you resume your search. 
 
 <img width="1062" height="859" alt="image" src="https://github.com/user-attachments/assets/32a41bdf-015b-48dd-97c2-000e41b8380f" />
 
-
+See Issue https://github.com/NAPSG/SARCOP/issues/208 for a full breakdown of issues.
 
