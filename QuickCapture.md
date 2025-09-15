@@ -307,10 +307,13 @@ While the Esri Team has enabled a few features to reduce tracklog spiking (turne
 * Turn Off Apps - Turn off any apps you do not need to use in the field, in particular those that utilize your GPS and potentially a lot of memory. 
 * Restart - When in doubt, close the project, close the app, power down. Then restart to see if it fixes the issue. 
 
-See Issue https://github.com/NAPSG/SARCOP/issues/208 for a full breakdown of issues. Below are a few tracklog error terminology and examples. I will try to keep this up to date as we see other examples
+Remember, your cell phone utilizes the Global Positioning System (GPS) just like a Garmin! GPS is a system of 30+ navigation satellites circling Earth. We know where they are because they constantly send out signals. A GPS receiver in your phone listens for these signals. Once the receiver calculates its distance from four or more GPS satellites, it can figure out where you are.
 
-<img width="297" height="324" alt="image" src="https://github.com/user-attachments/assets/c07f5424-4ce1-4e1d-a01c-a11874ea4505" />
-Remember, your cell phone utilizes GPS just like a Garmin!
+<img width="650" height="464" alt="image" src="https://github.com/user-attachments/assets/740dc44c-388a-4cbe-a820-91f0093fdb99" />
+<img width="610" height="573" alt="image" src="https://github.com/user-attachments/assets/eedca2ae-3802-4ba9-8e30-3e2c1fe9e151" />
+
+See Issue https://github.com/NAPSG/SARCOP/issues/208 for a full breakdown of issues. Below are a few tracklog error terminology and examples. I will try to keep this up to date as we see other examples.
+
 
 **Mid Track Spike**
 These are spikes of any length that occur in the middle of a tracklog. Generally, the track is going as expected, suddenly spikes, then returns to the track, continuing like normal. **Likely cause:** Loss of GPS signal in the middle of tracklog collection, to fix ensure mobile device always has a clear view of the sky.
