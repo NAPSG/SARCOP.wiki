@@ -299,7 +299,7 @@ https://support.apple.com/guide/iphone/find-files-and-folders-iphe4bff8827/ios -
 Follow https://support.esri.com/en-us/knowledge-base/how-to-export-logs-from-the-arcgis-quickcapture-mobile--000032322#:~:text=Tap%20Settings.,written%20to%20a%20log%20file.
 
 ## Tracklog Spiking 
-While the Esri Team has enabled a few features to reduce tracklog spiking (turned off network locations, stop collecting vertices when stationary) - we still expect to see some issues with tracklog collection. 
+While the Esri Team has enabled a few features to reduce tracklog spiking (turned off network locations, stop collecting vertices when stationary) - we still expect to see some issues with tracklog collection. Read the documentation below to troubleshoot. 
 * Clear View - It is important to always treat your device like a GPS with a clear view of the sky.
 * Location Settings - Allow your device to always access your location when in use.
 * Turn Off Low Battery Mode - For some devices, this setting will disable the GPS. Typically, it is screen use that uses the most battery so turn it down / off when not in use. 
