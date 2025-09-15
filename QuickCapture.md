@@ -300,13 +300,17 @@ Follow https://support.esri.com/en-us/knowledge-base/how-to-export-logs-from-the
 
 ## Tracklog Spiking 
 While the Esri Team has enabled a few features to reduce tracklog spiking (turned off network locations, stop collecting vertices when stationary) - we still expect to see some issues with tracklog collection. Read the documentation below to troubleshoot. 
-* Clear View - It is important to always treat your device like a GPS with a clear view of the sky.
+
+* Clear View - It is important to always treat your device like a GPS with a clear view of the sky (do not put inside a backpack, trunk or floor of a vehicle, stowage on helicopter, etc). 
 * Location Settings - Allow your device to always access your location when in use. Also, turn off Google Location Accuracy on Android if it is enabled. 
 * Turn Off Low Battery Mode - For some devices, this setting will disable the GPS. Typically, it is screen use that uses the most battery so turn it down / off when not in use. 
 * Turn Off Apps - Turn off any apps you do not need to use in the field, in particular those that utilize your GPS and potentially a lot of memory. 
 * Restart - When in doubt, close the project, close the app, power down. Then restart to see if it fixes the issue. 
 
 See Issue https://github.com/NAPSG/SARCOP/issues/208 for a full breakdown of issues. Below are a few tracklog error terminology and examples. I will try to keep this up to date as we see other examples
+
+<img width="297" height="324" alt="image" src="https://github.com/user-attachments/assets/c07f5424-4ce1-4e1d-a01c-a11874ea4505" />
+Remember, your cell phone utilizes GPS just like a Garmin!
 
 **Mid Track Spike**
 These are spikes of any length that occur in the middle of a tracklog. Generally, the track is going as expected, suddenly spikes, then returns to the track, continuing like normal. **Likely cause:** Loss of GPS signal in the middle of tracklog collection, to fix ensure mobile device always has a clear view of the sky.
