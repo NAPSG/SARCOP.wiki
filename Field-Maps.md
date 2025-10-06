@@ -14,43 +14,45 @@ Documentation for Field Maps Configuration
 [SARCOP Incident Feature Service v10 Master - a7625a_w_FORM.txt](https://github.com/user-attachments/files/19166720/SARCOP.Incident.Feature.Service.v10.Master.-.a7625a_w_FORM.txt)
 
 Search Segment Arcade Calculations
+
 **Number of Structures** - This includes PR structures
-`var itemIDStates = 'f2892077900c41e9982432898585933b'
-var prtlStates = Portal("https://www.arcgis.com")
-var StatesLayer = FeatureSetByPortalItem(prtlStates,itemIDStates, 0, ["GEOID"])
-//Use this if current states outline is swapped with above ID to include territory boundaries
-//var statesLayer = FeatureSetByName($map, "U.S. States & Equivalents", ["GEOID"])
-var InPR = First(Filter(statesLayer, 'GEOID = 72'))
+> var itemIDStates = 'f2892077900c41e9982432898585933b'
+> var prtlStates = Portal("https://www.arcgis.com")
+> var StatesLayer = FeatureSetByPortalItem(prtlStates,itemIDStates, 0, ["GEOID"])
+> //Use this if current states outline is swapped with above ID to include territory boundaries
+> //var statesLayer = FeatureSetByName($map, "U.S. States & Equivalents", ["GEOID"])
+> var InPR = First(Filter(statesLayer, 'GEOID = 72'))
 
-var SearchSegIntersect = Intersects($feature, InPR)
+> var SearchSegIntersect = Intersects($feature, InPR)
 
- 
-//CONUS building counts
-function CONUS () {
-var itemID = 'bb69f10baf334d4c935a0fb23d758f38'
-var prtl = Portal("https://www.arcgis.com")
-var buildings = FeatureSetByPortalItem(prtl,itemID, 0)
-var countBuildings_CONUS = Count(Intersects(buildings,$feature))
-return countBuildings_CONUS;  
-}
+>  
+> //CONUS building counts
+> function CONUS () {
+> var itemID = 'bb69f10baf334d4c935a0fb23d758f38'
+> var prtl = Portal("https://www.arcgis.com")
+> var buildings = FeatureSetByPortalItem(prtl,itemID, 0)
+> var countBuildings_CONUS = Count(Intersects(buildings,$feature))
+> return countBuildings_CONUS;  
+> }
 
-//OCONUS building counts
-function OCONUS () {
-  var itemID_OCONUS = '6b4bd2c5734e471fbc51deb9c5f24298'
-  var prtl_OCONUS = Portal("https://www.arcgis.com")
-  var buildings_OCONUS = FeatureSetByPortalItem(prtl_OCONUS,itemID_OCONUS, 0)
-  var countBuildings_OCONUS = Count(Intersects(buildings_OCONUS,$feature))
-  return countBuildings_OCONUS;
-}
+> //OCONUS building counts
+> function OCONUS () {
+>   var itemID_OCONUS = '6b4bd2c5734e471fbc51deb9c5f24298'
+>   var prtl_OCONUS = Portal("https://www.arcgis.com")
+>   var buildings_OCONUS = FeatureSetByPortalItem(prtl_OCONUS,itemID_OCONUS, 0)
+>   var countBuildings_OCONUS = Count(Intersects(buildings_OCONUS,$feature))
+>   return countBuildings_OCONUS;
+> }
 
 
-if (SearchSegIntersect == true) {
-  return OCONUS()
-}
-else {
-  return CONUS()
-}
-`
+> if (SearchSegIntersect == true) {
+>   return OCONUS()
+> }
+> else {
+>   return CONUS()
+> }
+> 
+
 **Acres**
 `var SegArea = AreaGeodetic($feature, 'acres')
 var roundedSegArea = Round(SegArea,1)
@@ -61,51 +63,51 @@ return roundedSegArea`
 return Round(density,2)`
 
 **Length of Road Miles**
-`var itemID = 'f42ecc08a3634182b8678514af35fac3'
-var prtl = Portal("https://www.arcgis.com")
-//Local Roads sublayer = 8//
-var lines = FeatureSetByPortalItem(prtl,itemID, 8)
+> var itemID = 'f42ecc08a3634182b8678514af35fac3'
+> var prtl = Portal("https://www.arcgis.com")
+> //Local Roads sublayer = 8//
+> var lines = FeatureSetByPortalItem(prtl,itemID, 8)
 
-var relevantlines = Intersects($feature, lines);
+> var relevantlines = Intersects($feature, lines);
 
-// count the overlapping lines
-var cnt = Count(relevantlines);
+> // count the overlapping lines
+> var cnt = Count(relevantlines);
 
-// set the initial total length to 0
-var totlength = 0;
+> // set the initial total length to 0
+> var totlength = 0;
 
 
-if (cnt > 0) {
-    //  there are overlapping lines, loop through each line
-    for (var line in relevantlines) {
-        // intersect the line with the polygon
-        var lineint = Intersection(line, $feature);
-        // add the length to the total
-        totlength += LengthGeodetic(lineint, 'miles');
-    }    
-}
+> if (cnt > 0) {
+>     //  there are overlapping lines, loop through each line
+>     for (var line in relevantlines) {
+>         // intersect the line with the polygon
+>         var lineint = Intersection(line, $feature);
+>         // add the length to the total
+>         totlength += LengthGeodetic(lineint, 'miles');
+>     }    
+> }
 
-return Round(totlength,1);`
+> return Round(totlength,1);
 
 **Estimated Search Hours**
-`//If Primary or Secondary Search//
-var searchtime = $feature.Number_of_Structures / ($feature.Number_of_Squads*$feature.Structures_Per_Squad_Hour)
+> //If Primary or Secondary Search//
+> var searchtime = $feature.Number_of_Structures / ($feature.Number_of_Squads*$feature.Structures_Per_Squad_Hour)
 
-//IF Hasty Search//
-var hastytime = $feature.Length_Roads_Miles / ($feature.Number_of_Squads*$feature.Road_Miles_Squad_Hour)
+> //IF Hasty Search//
+> var hastytime = $feature.Length_Roads_Miles / ($feature.Number_of_Squads*$feature.Road_Miles_Squad_Hour)
 
 
-   if ($feature.mission_type == "hasty") {
-       return Round(hastytime,2);
-   } else if ($feature.mission_type == "primary") {
-       return Round(searchtime,2);
-   } else if ($feature.mission_type == "secondary_low") {
-       return Round(searchtime,2);
-   } else if ($feature.mission_type ==  "secondary_high") {
-       return Round(searchtime,2);
-   } else {
-       return null;
-   }`
+>    if ($feature.mission_type == "hasty") {
+>        return Round(hastytime,2);
+>    } else if ($feature.mission_type == "primary") {
+>        return Round(searchtime,2);
+>    } else if ($feature.mission_type == "secondary_low") {
+>        return Round(searchtime,2);
+>    } else if ($feature.mission_type ==  "secondary_high") {
+>        return Round(searchtime,2);
+>    } else {
+>        return null;
+>    }
 
 
 ## Geofences
