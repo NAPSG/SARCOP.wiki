@@ -311,6 +311,7 @@ Remember, your cell phone utilizes the Global Positioning System (GPS) just like
 
 <img width="650" height="464" alt="image" src="https://github.com/user-attachments/assets/740dc44c-388a-4cbe-a820-91f0093fdb99" />
 <img width="610" height="573" alt="image" src="https://github.com/user-attachments/assets/eedca2ae-3802-4ba9-8e30-3e2c1fe9e151" />
+Image credits and more info from: https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/gps/howitworks
 
 Below are a few tracklog error terminology and examples. Please try to identify the type of spike you are seeing and possible causes before reporting these issue https://survey123.arcgis.com/share/62415cd5c8604ec5bd275a3220d0deaa
 
