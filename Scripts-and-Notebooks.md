@@ -21,6 +21,7 @@ When we run team name script, follow these steps:
 * Go into the Master feature layer and turn OFF optimize layers for Tracklogs and any other relevant layers. Document the state of the optimization before flipping any switches.
 * Test collection. If you are still unable to, turn optimize back on, then off again and test collection. In theory this will do a few changes to the JSON and hopefully jiggle the handle enough to fix the issue.
 * If you still cannot submit tracklogs, contact Esri Premium Support to contact DevOps.
+Issue can be found here https://github.com/NAPSG/SARCOP/issues/789
 
 ### Cannot create editable views
 * This is likely from the JSON edit messing with the "Enable Layer Overrides". To fix this, follow the steps in the Resolution section of the last comment in this issue https://github.com/NAPSG/SARCOP/issues/655. This will not impact the service overall and is safe to do at any time.
