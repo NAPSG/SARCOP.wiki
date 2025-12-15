@@ -1,28 +1,28 @@
 # Team Name Script
-#### Steps to run
+**Steps to run**
 When we run team name script, follow these steps:
 * Make sure no notebooks are running at the same time
 * Make sure optimize layers is **OFF** for tracks and no other optimization is running (Check on Master feature service)
 * Make sure no spatial indices are running on master service
 * Return to the script and run it completely by clicking Run and Run All Cells
 
-#### After Run Checks
+**After Run Checks**
 * Save Quickcapture project (to load in new team names)
 * Make sure optimize is **off** for tracklogs
 * Test data collection in Field Maps and Quickcapture. Ensure you can collect and submit tracklogs, and ensure they appear as expected in SARCOP
 
 ### Troubleshooting
-##### Team name script fails on tracklogs
+**Team name script fails on tracklogs**
 * I have noticed sometimes the tracklogs will time out. I don't have a specific fix for this, other than run the team name script again
-* **If this happens, document error code with screenshots, and make sure to test track collection afterwards**
+* If this happens, document error code with screenshots, and make sure to test track collection afterwards
 
-#### Unable to submit tracklogs: Error will likely say "Unable to submit features" in Field Maps and Quickcapture.
+**Unable to submit tracklogs**: Error will likely say "Unable to submit features" in Field Maps and Quickcapture.
 * Document every single step we did with running the script and troubleshooting as thoroughly as possible
 * Go into the Master feature layer and turn OFF optimize layers for Tracklogs and any other relevant layers. Document the state of the optimization before flipping any switches.
 * Test collection. If you are still unable to, turn optimize back on, then off again and test collection. In theory this will do a few changes to the JSON and hopefully jiggle the handle enough to fix the issue.
 * If you still cannot submit tracklogs, contact Esri Premium Support to contact DevOps.
 Issue can be found here https://github.com/NAPSG/SARCOP/issues/789
 
-#### Cannot create editable views
+**Cannot create editable views**
 * This is likely from the JSON edit messing with the "Enable Layer Overrides". To fix this, follow the steps in the Resolution section of the last comment in this issue https://github.com/NAPSG/SARCOP/issues/655. This will not impact the service overall and is safe to do at any time.
 * Once this fix is done, test by creating a new editable view and try editing by sharing it to the SARGeo group, then editing the data with an outside account, such as an Ops account from any task force.
