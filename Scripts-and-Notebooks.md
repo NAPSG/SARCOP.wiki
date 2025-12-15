@@ -1,4 +1,6 @@
-# Team Name Script
+# Team Fact Sheet Script - 26d85f
+https://sargeo.maps.arcgis.com/home/item.html?id=30fe39ea7e1f4a3d833bdd74e926d85f
+
 **Steps to run**
 When we run team name script, follow these steps:
 * Make sure no notebooks are running at the same time
@@ -26,3 +28,15 @@ Issue can be found here https://github.com/NAPSG/SARCOP/issues/789
 **Cannot create editable views**
 * This is likely from the JSON edit messing with the "Enable Layer Overrides". To fix this, follow the steps in the Resolution section of the last comment in this issue https://github.com/NAPSG/SARCOP/issues/655. This will not impact the service overall and is safe to do at any time.
 * Once this fix is done, test by creating a new editable view and try editing by sharing it to the SARGeo group, then editing the data with an outside account, such as an Ops account from any task force.
+
+# Attribute Stamping Script - ecc1dc
+https://sargeo.maps.arcgis.com/home/item.html?id=6de58f618e3449a484c543c63aecc1dc
+
+# Daily Incident Backup Notebook - e8c49f
+https://sargeo.maps.arcgis.com/home/item.html?id=a2e5fa3e86ff4984825ead04ebe8c49f
+
+# SARGeo Username Creation Notebook - f9777c
+https://sargeo.maps.arcgis.com/home/item.html?id=53fec9b9c4984c01826e63b393f9777c
+
+# Daily Backup Full SARCOP Script V3 - 9a4809
+https://sargeo.maps.arcgis.com/home/item.html?id=a4403e20272e4c218b145c41319a4809
