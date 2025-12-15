@@ -31,6 +31,7 @@ Issue can be found here https://github.com/NAPSG/SARCOP/issues/789
 
 # Attribute Stamping Script - ecc1dc
 https://sargeo.maps.arcgis.com/home/item.html?id=6de58f618e3449a484c543c63aecc1dc
+This script looks for features with a NULL incident name and fills it in with the intersecting incident area name if it intersects with one. This is meant to catch data that was submitted without an incident area. This script does not look at all features and determine if there has been a change in incident name, only looking for features without that field filled in. It is on a scheduled task that runs once every hour.
 
 # Daily Incident Backup Notebook - e8c49f
 https://sargeo.maps.arcgis.com/home/item.html?id=a2e5fa3e86ff4984825ead04ebe8c49f
