@@ -1,4 +1,4 @@
-# Team Fact Sheet Script - 26d85f
+# Team Name Script - 26d85f
 https://sargeo.maps.arcgis.com/home/item.html?id=30fe39ea7e1f4a3d833bdd74e926d85f
 
 **Steps to run**
