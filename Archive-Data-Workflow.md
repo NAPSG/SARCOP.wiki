@@ -20,7 +20,7 @@ This does not create a geodatabase, does not archive the structure hazard layers
 
 ## Archive Data Workflow
 General workflow for archiving data
-1. Use the Pre-Archive dashboard to ensure all data has the correct and the same incident name across all features within the incident. The easiest way to do this is to make sure that numbers of features match across the Attribute and Spatial integers in the Pre-Archive dasboard.
+1. Use the Pre-Archive dashboard https://sargeo.maps.arcgis.com/home/item.html?id=80818c03a22146ebbfab47df9bc8a2d2 to ensure all data has the correct and the same incident name across all features within the incident. The easiest way to do this is to make sure that numbers of features match across the Attribute and Spatial integers in the Pre-Archive dashboard.
 2. Complete an end date for the incident you are looking to archive. Then double check the incident name has not changed then you completed this. If it did, take steps to either change it back, or pull the data into Pro and run a few field calculations to make sure all data has the standard incident name.
 3. Open the Archive script. Go into Files\Home\Incident_Archive and delete the folder entirely. It may or may not be there and if it is not, skip this step.
 4. Click Run and Run All. Allow script to run until the form appears (it may take a minute)
