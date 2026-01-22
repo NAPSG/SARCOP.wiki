@@ -65,3 +65,25 @@ If you have problems, try these troubleshooting steps
 - If numbers mismatch, check start on missing features and incident name on missing features
 
 ## Related issues
+
+## BLUF Steps
+These are the same steps as above but are quicker to read and don't provide as much detail. For doing multiple incidents, the first incident start at #1, for any subsequent start at #6.
+1. Sign into the **admin_sargeo** account
+2. Use the **Intel Manager** to add an **End Date** for the incident.
+3. **Make sure this didn't change the incident name**
+4. Use Pre-Incident Archive to check numbers between attribute and Spatial queries across all layers
+	- If all looks good, continue
+	- If numbers are off, pull data into Pro and modify data as needed
+5. Open **Archive script**
+6. **Delete** Files\Home\Incident_Archive folder if it exists
+7. Click **Run** and **Run All**
+8. **Check/ uncheck** the GDB and FEMA deployment checkboxes as needed
+9. **Add the incident** you want to archive into the dropdown and **click the Archive Button**. Let it run
+10. When done, **go into the Archive Dashboard** in SARCOP and **filter** by the incident you just archived. 
+11. **Check** the numbers between the **pre-archive dashboard** and the **archive dashboard** to ensure they match.
+12. **Download** the geodatabase that was created and make sure **feature counts match** to the pre-archive dashboard. 
+13. Check that **all expected layers are present** and check for attachments.
+14. If all numbers match and all looks good, **return to the Archive script** and **follow similar steps in the form to delete the data**.
+15. Go to **ArcGIS Online Content and search** for the incident you just archived. **Delete all old backups** of incident and **ensure delete protection is turned on** for the incident gdb. It should be on already.
+16. **Move** the final GDB to the Incident Archive folder in AGOL
+17. **Check the Mater layer** in Pro and make sure **no data lingers from the incident**. The main place would be data marked as "Send to Recycle Bin = Yes Delete Forever".
