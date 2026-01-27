@@ -21,11 +21,19 @@ In the widget's Indicator tab, you can arrange the position of the main value (c
 ### Workaround for Bug with Large Datasets
 If the Indicator widget is drawing from a particularly large dataset, like the Waypoints feature layer, the reference value may not display accurately. A workaround can be achieved by splitting the Indicator with Reference Value into two separate widgets. 
 
-In the Strategic Dashboard, each of the three Indicators at the bottom are actually two widgets that appear as one. 
+In the Strategic Dashboard, each of the Indicators at the bottom are two separate widgets that appear to function as one.
+<img width="975" height="444" alt="image" src="https://github.com/user-attachments/assets/0cbfb1fe-914c-48a0-9e79-f47eb5582360" />
 
-1. Create the primary indicator showing the main calculated value and give it a label. This label will serve for both top and bottom widget.
+For example, the top widget contains the label "Confirmed Interactions" and the total number of interactions. The bottom widget contains the reference value: the count of confirmed interactions that took place today. 
+<img width="609" height="316" alt="image" src="https://github.com/user-attachments/assets/e3e97c85-c410-4396-aed4-8924a59faf0f" />
+
+Workflow: 
+1. Create the primary indicator showing the main calculated value and give it a label. This label will serve for both top and bottom widget, as in the image above.
 2. Create the secondary indicator, which will hold the reference value, and drag it below the first. 
-3. In the Indicator tab, add any additional symbols, text, or color to give context to what the reference value is showing. 
+<img width="348" height="508" alt="image" src="https://github.com/user-attachments/assets/8a5c58f2-58d5-4993-bdaa-8fa6bf4fcce6" />
+3. In the second widget's Indicator tab, add any additional symbols, text, or color to give context to what the reference value is showing. 
+<img width="610" height="388" alt="image" src="https://github.com/user-attachments/assets/f8e54ca1-7268-4336-9cfd-c99b972d4d68" />
+
 
 
 
