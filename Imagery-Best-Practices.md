@@ -29,7 +29,7 @@ Details coming soon!
 Coming soon
 
 ### NearMap
-Coming soon
+We are able to access NearMap both pre-event and post-event imagery through a partnership with the RGO. NearMap has a "map browser" that can be used to explore imagery (https://apps.nearmap.com/maps) and NAPSG Team members have access to this. They also have an API (WMS) that can be used to make a feature layer.
 
 ### WorldView
 Coming soon
