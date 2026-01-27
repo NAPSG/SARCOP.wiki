@@ -1,6 +1,6 @@
 Documentation for Strategic Dashboard.
 
-## Reference Values
+# Reference Values
 
 Indicator widgets can show more than one value. For example, Indicator this widget displays both the total number of submissions to a survey, along with a count of how many new submissions were added today. The regular computed value is on top, and the reference value is at the bottom in orange text. 
 
@@ -14,10 +14,16 @@ In the widget's Indicator tab, you can arrange the position of the main value (c
 <img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/536da243-a607-41d2-9db4-6ee0a5a8b017" />
 
 ### Workaround for Bug with Large Datasets
-If the Indicator widget is drawing from a particularly large dataset, like the Waypoints feature layer, the reference value may not be calculated correctly. A workaround can be achieved by splitting the Indicator with Reference Value into two separate widgets. 
+If the Indicator widget is drawing from a particularly large dataset, like the Waypoints feature layer, the reference value may not display accurately. A workaround can be achieved by splitting the Indicator with Reference Value into two separate widgets. 
 
-In the Strategic Dashboard, each of the three Indicators at the bottom are actually two widgets that appear to work as one. The top contains the main, calculated value, and the bottom is the reference value. 
+In the Strategic Dashboard, each of the three Indicators at the bottom are actually two widgets that appear as one. 
 <img width="1777" height="197" alt="image" src="https://github.com/user-attachments/assets/6f46effe-2e5a-4627-a2fd-3c919b3b6eb1" />
+
+1. Create the primary indicator showing the main calculated value and give it a label. This label will serve for both top and bottom widget.
+2. Create the secondary indicator, which will hold the reference value, and drag it below the first. 
+<img width="609" height="316" alt="image" src="https://github.com/user-attachments/assets/f891717b-083f-4b75-84a3-5097fc5b6346" />
+3. In the Indicator tab, add any additional symbols, text, or color to give context to what the reference value is showing. 
+
 
 
 
