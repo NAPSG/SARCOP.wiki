@@ -25,13 +25,18 @@ Details coming soon!
 * Save to Group Layer
 * Remove from all web maps and add back in
 
+### NearMap
+We are able to access NearMap both pre-event and post-event imagery through a partnership with the Response Geospatial Office. NearMap has a "map browser" that can be used to explore imagery (https://apps.nearmap.com/maps) and NAPSG Team members have access to this. They also have an API (WMS) that can be used to make a feature layer - the FEMA RGO usually does this so check with Devon M first.
+
+### Civil Air Patrol (CAP)
+CAP is capable of both geotagged photos and Ortho imagery. They will typically be requested by a State and mission assigned by a FEMA Region. 
+- Geotagged Images are uploaded to a feature layer and consumed in SARCOP (add link here)
+- Ortho Imagery feature layers are published on a per-incident basis and shared via the FEMA RGO.
+
 ### GIC/Vexcel
 Coming soon
 
-### NearMap
-We are able to access NearMap both pre-event and post-event imagery through a partnership with the Response Geospatial Office. NearMap has a "map browser" that can be used to explore imagery (https://apps.nearmap.com/maps) and NAPSG Team members have access to this. They also have an API (WMS) that can be used to make a feature layer - the RGO usually does this so check with Devon M first.
-
-### WorldView
+### WorldView Satellite
 Coming soon
 
 ## 2 Publish Layer 
