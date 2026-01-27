@@ -1,17 +1,17 @@
 Documentation for Strategic Dashboard.
 
-# Reference Values
+## Reference Values
 
 Indicator widgets can show more than one value. For example, Indicator this widget displays both the total number of submissions to a survey, along with a count of how many new submissions were added today. The regular computed value is on top, and the reference value is at the bottom in orange text. 
 
-### Configuring a Reference Value in an Indicator Widget
+#### Configuring a Reference Value in an Indicator Widget
 Choose an indicator widget to add a reference value to. In the Data tab, expand the Reference section and select a source layer. It can be the same one that the main indicator is pulling from, or a different layer.
  
 The options for configuring the reference value look exactly the same as in the regular settings: Filters, Statistic, and Field. 
 
 In the widget's Indicator tab, you can arrange the position of the main value (calculated/value) and the reference value (calculated/reference). In the example image, the reference value is showing new survey submissions for today, so a + symbol and "Today" has been added along with orange text. 
 
-### Workaround for Bug with Large Datasets
+#### Workaround for Bug with Large Datasets
 If the Indicator widget is drawing from a particularly large dataset, like the Waypoints feature layer, the reference value may not display accurately. A workaround can be achieved by splitting the Indicator with Reference Value into two separate widgets. 
 
 In the Strategic Dashboard, each of the three Indicators at the bottom are actually two widgets that appear as one. 
