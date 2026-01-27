@@ -8,7 +8,7 @@ Indicator widgets can show more than one value. For example, Indicator this widg
 Choose an indicator widget to add a reference value to. In the Data tab, expand the Reference section and select a source layer. It can be the same one that the main indicator is pulling from, or a different layer.
  
 The options for configuring the reference value look exactly the same as in the regular settings: Filters, Statistic, and Field. 
-<img width="1842" height="820" alt="image" src="https://github.com/user-attachments/assets/e1c1c2c4-5e56-472d-b0e0-5212ca905512" />
+<img width="1850" height="817" alt="image" src="https://github.com/user-attachments/assets/e1c1c2c4-5e56-472d-b0e0-5212ca905512" />
 
 In the widget's Indicator tab, you can arrange the position of the main value (calculated/value) and the reference value (calculated/reference). In the example image, the reference value is showing new survey submissions for today, so a + symbol and "Today" has been added along with orange text. 
 <img width="1850" height="817" alt="image" src="https://github.com/user-attachments/assets/536da243-a607-41d2-9db4-6ee0a5a8b017" />
