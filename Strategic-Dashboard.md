@@ -11,7 +11,7 @@ The options for configuring the reference value look exactly the same as in the 
 <img width="1850" height="817" alt="image" src="https://github.com/user-attachments/assets/e1c1c2c4-5e56-472d-b0e0-5212ca905512" />
 
 In the widget's Indicator tab, you can arrange the position of the main value (calculated/value) and the reference value (calculated/reference). In the example image, the reference value is showing new survey submissions for today, so a + symbol and "Today" has been added along with orange text. 
-<img width="1850" height="817" alt="image" src="https://github.com/user-attachments/assets/536da243-a607-41d2-9db4-6ee0a5a8b017" />
+<img width="800" height="353" alt="image" src="https://github.com/user-attachments/assets/536da243-a607-41d2-9db4-6ee0a5a8b017" />
 
 ### Workaround for Bug with Large Datasets
 If the Indicator widget is drawing from a particularly large dataset, like the Waypoints feature layer, the reference value may not be calculated correctly. A workaround can be achieved by splitting the Indicator with Reference Value into two separate widgets. 
