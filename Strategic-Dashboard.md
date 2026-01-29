@@ -8,6 +8,7 @@ In the widget's General tab, enable one or both options. Some widgets, like Indi
 
 * Summarized data download - exports whatever subset of data appears in the widget
 * Source data download - exports all data from the source layer or geodatabase
+
 Once enabled, the menu to export data (three dots) appears in the widget's header. Data is then exported as a CSV.
 <img width="956" height="435" alt="image" src="https://github.com/user-attachments/assets/9c6ebbc5-7756-4130-a6eb-381b754c2ed5" />
 
@@ -33,6 +34,17 @@ Workflow:
 <img width="348" height="508" alt="image" src="https://github.com/user-attachments/assets/8a5c58f2-58d5-4993-bdaa-8fa6bf4fcce6" />
 3. In the second widget's Indicator tab, add any additional symbols, text, or color to give context to what the reference value is showing. 
 <img width="610" height="388" alt="image" src="https://github.com/user-attachments/assets/f8e54ca1-7268-4336-9cfd-c99b972d4d68" />
+
+## Filters and Filter Actions
+The collapsible side panel labeled "Dashboard Controls" is a collection of Category Selectors, which act as filters for the widgets in the rest of the dashboard, and for one another. 
+
+<img width="1830" height="817" alt="image" src="https://github.com/user-attachments/assets/9566158b-c13e-4610-a21f-688e19f6550b" />
+
+Hover over any of the filters and go into Configure to set up interactions between filters and other widgets. The Actions tab shows the various ways that the Incident selector interacts with the other filter widgets. For example, when an Incident is selected, the Approval Status Selector is filtered down as well, showing only the statuses that pertain to the selected incident. Both the source and target fields are Incident Name; that is the field that is telling the Approval Status feature layer what to use as a filter. 
+
+<img width="444" height="509" alt="image" src="https://github.com/user-attachments/assets/43c43642-d25a-498d-a307-28ff5aebdaad" />
+
+
 
 
 
