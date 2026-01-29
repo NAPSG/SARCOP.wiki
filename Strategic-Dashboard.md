@@ -3,6 +3,7 @@ Documentation for Strategic Dashboard.
 ## Downloading Data 
 Widgets with three dots in the upper right corner have been configured to export data. 
 In the widget's General tab, enable one or both options. Some widgets, like Indicators, only have source data as a download option, while other, like Charts, have both options available. 
+
 <img width="227" height="68" alt="image" src="https://github.com/user-attachments/assets/5f2383c3-38bf-4a42-9c32-2bb592889df3" />
 * Summarized data download - exports whatever subset of data appears in the widget
 * Source data download - exports all data from the source layer or geodatabase
