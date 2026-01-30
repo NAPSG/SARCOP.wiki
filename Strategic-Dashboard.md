@@ -34,9 +34,11 @@ For example, the top widget contains the label "Confirmed Interactions" and the 
 Workflow: 
 1. Create the primary indicator showing the main calculated value and give it a label. This label will serve for both top and bottom widget, as in the image above.
 2. Create the secondary indicator, which will hold the reference value, and drag it below the first. 
-<img width="348" height="508" alt="image" src="https://github.com/user-attachments/assets/8a5c58f2-58d5-4993-bdaa-8fa6bf4fcce6" />
+
+<img width="174" height="254" alt="image" src="https://github.com/user-attachments/assets/8a5c58f2-58d5-4993-bdaa-8fa6bf4fcce6" />
 3. In the second widget's Indicator tab, add any additional symbols, text, or color to give context to what the reference value is showing. 
-<img width="610" height="388" alt="image" src="https://github.com/user-attachments/assets/f8e54ca1-7268-4336-9cfd-c99b972d4d68" />
+
+<img width="305" height="194" alt="image" src="https://github.com/user-attachments/assets/f8e54ca1-7268-4336-9cfd-c99b972d4d68" />
 
 ## Filters and Filter Actions
 The collapsible side panel labeled "Dashboard Controls" is a collection of Category Selectors, which act as filters for the widgets in the rest of the dashboard, and for one another. 
