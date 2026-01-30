@@ -10,7 +10,8 @@ In the widget's General tab, enable one or both options. Some widgets, like Indi
 * Source data download - exports all data from the source layer or geodatabase
 
 Once enabled, the menu to export data (three dots) appears in the widget's header. Data is then exported as a CSV.
-<img width="956" height="435" alt="image" src="https://github.com/user-attachments/assets/9c6ebbc5-7756-4130-a6eb-381b754c2ed5" />
+
+<img width="478" height="218" alt="downloading source data" src="https://github.com/user-attachments/assets/a34692de-2244-47bd-98d6-0681821f78b4" />
 
 ## Reference Values
 Indicator widgets can show more than one value. For example, Indicator this widget displays both the total number of submissions to a survey, along with a count of how many new submissions were added today. The regular computed value is on top, and the reference value is at the bottom in orange text. 
@@ -23,7 +24,7 @@ In the widget's Indicator tab, you can arrange the position of the main value (c
 
 ### Workaround for Bug with Large Datasets
 If the Indicator widget is drawing from a particularly large dataset, like the Waypoints feature layer, the reference value may not display accurately. A workaround can be achieved by splitting the Indicator with Reference Value into two separate widgets. In the Strategic Dashboard, each of the Indicators at the bottom are two separate widgets that appear to function as one.
-<img width="975" height="444" alt="image" src="https://github.com/user-attachments/assets/0cbfb1fe-914c-48a0-9e79-f47eb5582360" />
+<img width="975" height="400" alt="image" src="https://github.com/user-attachments/assets/0cbfb1fe-914c-48a0-9e79-f47eb5582360" />
 
 For example, the top widget contains the label "Confirmed Interactions" and the total number of interactions. The bottom widget contains the reference value: the count of confirmed interactions that took place today. 
 <img width="609" height="316" alt="image" src="https://github.com/user-attachments/assets/e3e97c85-c410-4396-aed4-8924a59faf0f" />
