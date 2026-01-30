@@ -24,10 +24,12 @@ In the widget's Indicator tab, you can arrange the position of the main value (c
 
 ### Workaround for Bug with Large Datasets
 If the Indicator widget is drawing from a particularly large dataset, like the Waypoints feature layer, the reference value may not display accurately. A workaround can be achieved by splitting the Indicator with Reference Value into two separate widgets. In the Strategic Dashboard, each of the Indicators at the bottom are two separate widgets that appear to function as one.
-<img width="975" height="400" alt="image" src="https://github.com/user-attachments/assets/0cbfb1fe-914c-48a0-9e79-f47eb5582360" />
+
+<img width="488" height="222" alt="indicators" src="https://github.com/user-attachments/assets/4ce26855-765a-4f07-9578-197b55d2cff0" />
 
 For example, the top widget contains the label "Confirmed Interactions" and the total number of interactions. The bottom widget contains the reference value: the count of confirmed interactions that took place today. 
-<img width="609" height="316" alt="image" src="https://github.com/user-attachments/assets/e3e97c85-c410-4396-aed4-8924a59faf0f" />
+
+<img width="305" height="158" alt="image" src="https://github.com/user-attachments/assets/e3e97c85-c410-4396-aed4-8924a59faf0f" />
 
 Workflow: 
 1. Create the primary indicator showing the main calculated value and give it a label. This label will serve for both top and bottom widget, as in the image above.
@@ -39,11 +41,11 @@ Workflow:
 ## Filters and Filter Actions
 The collapsible side panel labeled "Dashboard Controls" is a collection of Category Selectors, which act as filters for the widgets in the rest of the dashboard, and for one another. 
 
-<img width="1830" height="817" alt="image" src="https://github.com/user-attachments/assets/9566158b-c13e-4610-a21f-688e19f6550b" />
+<img width="915" height="409" alt="dashboard controls" src="https://github.com/user-attachments/assets/1ef87807-9b6a-4ddc-a727-deec15baf137" />
 
 Hover over any of the filters and go into Configure to set up interactions between filters and other widgets. The Actions tab shows the various ways that the Incident selector interacts with the other filter widgets. For example, when an Incident is selected, the Approval Status Selector is filtered down as well, showing only the statuses that pertain to the selected incident. Both the source and target fields are Incident Name; that is the field that is telling the Approval Status feature layer what to use as a filter. 
 
-<img width="444" height="509" alt="image" src="https://github.com/user-attachments/assets/43c43642-d25a-498d-a307-28ff5aebdaad" />
+<img width="222" height="254" alt="image" src="https://github.com/user-attachments/assets/43c43642-d25a-498d-a307-28ff5aebdaad" />
 
 
 
