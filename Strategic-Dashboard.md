@@ -18,7 +18,7 @@ Indicator widgets can show more than one value. For example, Indicator this widg
 
 ### Configuring a Reference Value in an Indicator Widget
 Choose an indicator widget to add a reference value to. In the Data tab, expand the Reference section and select a source layer. It can be the same one that the main indicator is pulling from, or a different layer.
- The options for configuring the reference value look exactly the same as in the regular settings: Filters, Statistic, and Field. 
+The options for configuring the reference value look exactly the same as in the regular settings: Filters, Statistic, and Field. 
 
 In the widget's Indicator tab, you can arrange the position of the main value (calculated/value) and the reference value (calculated/reference). In the example image, the reference value is showing new survey submissions for today, so a + symbol and "Today" has been added along with orange text. 
 
@@ -36,6 +36,7 @@ Workflow:
 2. Create the secondary indicator, which will hold the reference value, and drag it below the first. 
 
 <img width="174" height="254" alt="image" src="https://github.com/user-attachments/assets/8a5c58f2-58d5-4993-bdaa-8fa6bf4fcce6" />
+
 3. In the second widget's Indicator tab, add any additional symbols, text, or color to give context to what the reference value is showing. 
 
 <img width="305" height="194" alt="image" src="https://github.com/user-attachments/assets/f8e54ca1-7268-4336-9cfd-c99b972d4d68" />
@@ -45,7 +46,7 @@ The collapsible side panel labeled "Dashboard Controls" is a collection of Categ
 
 <img width="915" height="409" alt="dashboard controls" src="https://github.com/user-attachments/assets/1ef87807-9b6a-4ddc-a727-deec15baf137" />
 
-Hover over any of the filters and go into Configure to set up interactions between filters and other widgets. The Actions tab shows the various ways that the Incident selector interacts with the other filter widgets. For example, when an Incident is selected, the Approval Status Selector is filtered down as well, showing only the statuses that pertain to the selected incident. Both the source and target fields are Incident Name; that is the field that is telling the Approval Status feature layer what to use as a filter. 
+Hover over any of the filters and go into Configure to set up interactions between filters and other widgets. The Actions tab shows the various ways that the Incident selector interacts with the other filter widgets. For example, when an Incident is selected, the Approval Status Selector is filtered down as well, showing only the statuses that pertain to the selected incident. Both the source and target fields are Incident Name, which means the field name is the same in both the source (Waypoints layer) and the target which is being filtered (Approval Status). 
 
 <img width="222" height="254" alt="image" src="https://github.com/user-attachments/assets/43c43642-d25a-498d-a307-28ff5aebdaad" />
 
