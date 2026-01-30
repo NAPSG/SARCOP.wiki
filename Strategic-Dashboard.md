@@ -33,9 +33,10 @@ Workflow:
 
 <img width="305" height="194" alt="image" src="https://github.com/user-attachments/assets/f8e54ca1-7268-4336-9cfd-c99b972d4d68" />
 
-## Filters and Filter Actions
+## Filters
 The Dashboard Controls panel contains Category Selectors, a type of widget that acts as a filter. These filters can be configuring to interact with one another; for example, selecting an Incident can automatically filter available values in other selectors like Branch, Division, and Approval Status. Filter actions are set up via the widget's Actions tab. Configuring actions for each filter creates a cascade effect, narrowing down choices and improving relevance as users interact with the dashboard.  
 
+### Configuring Filter Actions
 In the images below, the Incident Selector (the first filter within the Dashboard Controls panel) is configured to interact with the Approval Status Selector. The source field and target field are both "Incident Name", meaning that this field exists and is named identically in both datasets. 
 
 <img width="915" height="409" alt="dashboard controls" src="https://github.com/user-attachments/assets/1ef87807-9b6a-4ddc-a727-deec15baf137" />
