@@ -50,6 +50,8 @@ Hover over any of the filters and go into Configure to set up interactions betwe
 
 <img width="222" height="254" alt="image" src="https://github.com/user-attachments/assets/43c43642-d25a-498d-a307-28ff5aebdaad" />
 
+Setting up many Actions for one widget creates a cascade effect, where the options for the other selectors become more and more limited, showing only relevant options and reducing the need to scroll through many items. 
+
 
 
 
