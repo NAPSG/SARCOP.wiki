@@ -19,3 +19,15 @@ Enable “Allow attribute updating”.
 <img width="975" height="430" alt="image" src="https://github.com/user-attachments/assets/43c2bda5-ab99-4e27-8c58-3df957056708" />
 
 The result is a feature-based table with the edit option appearing within the list of waypoints.
+
+## Filters
+The Dashboard Controls panel contains Category Selectors, a type of widget that acts as a filter. These filters can be configuring to interact with one another; for example, selecting an Incident can automatically filter available values in other selectors like Branch, Division, and Approval Status. Filter actions are set up via the widget's Actions tab. Configuring actions for each filter creates a cascade effect, narrowing down choices and improving relevance as users interact with the dashboard.
+
+### Filter Actions
+In the images below, the Incident Selector (the first filter within the Dashboard Controls panel) is configured to interact with the Approval Status Selector. The source field and target field are both "Incident Name", meaning that this field exists and is named identically in both datasets.
+
+<img width="1905" height="862" alt="image" src="https://github.com/user-attachments/assets/9ea67f23-6662-4b23-9028-2c61658c739a" />
+
+<img width="444" height="509" alt="image" src="https://github.com/user-attachments/assets/7ae5328f-aa2c-4c98-811f-14535c6db21f" />
+
+
