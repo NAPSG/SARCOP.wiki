@@ -38,6 +38,14 @@ https://sargeo.maps.arcgis.com/home/item.html?id=a2e5fa3e86ff4984825ead04ebe8c49
 
 # SARGeo Username Creation Notebook - f9777c
 https://sargeo.maps.arcgis.com/home/item.html?id=53fec9b9c4984c01826e63b393f9777c
+This script utilizes an input CSV, the same one typically used to create new usernames in the SARGeo hub, to create new usernames, reset passwords, assign users to the correct group based on their role, assign tracker licenses, and add users to the Tracker view. Below are steps on how to use the script.
+1. Sign in with the admin_sargeo account
+2. Find the second cell that say "Select This Cell" and click on it so it is selected. This is important to do for step 4.
+3. Click on Files. In the dialog box on the left that opens, click 'home', then Choose file to upload at the bottom.
+4. Upload the CSV with the new usernames. Once uploaded, click on the '+' icon to the right of the file to add it to the script. Because you had the specified cell in step 2 selected, it will be placed into the script at the correct place.
+5. Click the Cell tab in the second row at the top of the page and click Run All. From there the script will run everything and create the usernames, reset passwords, assign credits (0 by default), assign user type, and add them to the tracker view.
+6. Once complete, double check the usernames have been added to the right group, have the correct user type, and have been added to the Tracker view. Also spot check passwords by logging into a few of the new logins.
+7. When done do NOT save the script. Close out of it without saving.
 
 # Daily Backup Full SARCOP Script V3 - 9a4809
 https://sargeo.maps.arcgis.com/home/item.html?id=a4403e20272e4c218b145c41319a4809
