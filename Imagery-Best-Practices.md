@@ -53,16 +53,17 @@ In many cases your aerial or satellite imagery may already be hosted in ArcGIS O
 * Add to Sandbox or Deployment Group Layer
 
 ## 3 Add to Group Layer
-* Add to Master Group Layer 
+* Open a web map with the appropriate Group Layer Item
 * SARCOP Deployment Imagery Group Layer Item: (https://sargeo.maps.arcgis.com/home/item.html?id=185f657c6b024ed291a70f2f41fffb5d) 
 * SARCOP Sandbox Imagery Group Layer Item: (https://napsg.maps.arcgis.com/home/item.html?id=0ac26a4fe1ca4d8099ae7c602b6c1970)
+* Use the "Add" button in the web map to find your post-event imagery item in ArcGIS Online via search or the item id (preferred). If there is no group item and you've been sent an ArcGIS REST URL or WMTS, use the "Add Layer from URL" option.
 * Save the Group Layer Item (see screenshot)
 * Update the appropriate web maps by taking the Group Layer out and adding back in, make sure it is at the bottom of the layer list
 * Ensure the layer is shared with the appropriate SARCOP Groups (or with Everyone if needed for Sandbox)
 * Naming convention - what is it? (Aerial, Satellite, sUAS) + when is it (yyyymmdd) + who is it (NearMap, NOAA, Boone County, etc). If you end up with many layers, consider subgroups for Satellite, Aeria, sUAS, etc). Example - Aerial 20260307 NearMap
 * Always put highest resolution in the highest order of TOC so the user sees the best available data on top. 
+<img width="545" height="329" alt="image" src="https://github.com/user-attachments/assets/3de2c88a-f564-4be9-bf81-6737e9d45134" />
 <img width="976" height="560" alt="image" src="https://github.com/user-attachments/assets/0a3374bc-5f79-4060-addd-142d8be7e7a6" />
-
 
 ## 4 Remove/Add Group Layer
 * The Group Layer Items don't refresh automatically across web maps 
