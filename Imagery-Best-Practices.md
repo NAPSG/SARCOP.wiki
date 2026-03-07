@@ -60,7 +60,7 @@ In many cases your aerial or satellite imagery may already be hosted in ArcGIS O
 * Save the Group Layer Item (see screenshot)
 * Update the appropriate web maps by taking the Group Layer out and adding back in, make sure it is at the bottom of the layer list
 * Ensure the layer is shared with the appropriate SARCOP Groups (or with Everyone if needed for Sandbox)
-* Naming convention - what is it? (Aerial, Satellite, sUAS) + when is it (yyyymmdd) + who is it (NearMap, NOAA, Boone County, etc) + resolution in cm (if known). If you end up with many layers, consider subgroups for Satellite, Aeria, sUAS, etc). Example - Aerial 20260307 NearMap
+* Naming convention - what is it? (Aerial, Satellite, sUAS) + where is it? (Three Rivers MI) + when is it (yyyymmdd) + who is it (NearMap, NOAA, Boone County, etc) + resolution in cm (if known). If you end up with many layers, consider subgroups for Satellite, Aeria, sUAS, etc). Example - Aerial Three Rivers MI 20260307 NearMap
 * Always put highest resolution in the highest order of TOC so the user sees the best available data on top. 
 <img width="545" height="329" alt="image" src="https://github.com/user-attachments/assets/3de2c88a-f564-4be9-bf81-6737e9d45134" />
 <img width="976" height="560" alt="image" src="https://github.com/user-attachments/assets/0a3374bc-5f79-4060-addd-142d8be7e7a6" />
