@@ -603,4 +603,12 @@ For most other web maps, there will be plenty of panning and zooming so we can d
 * Destroyed: [8400A8]
 * Unknown: [n/a], outline: [00FFC5]
 
+## USA Structures Colors
+<img width="300" height="280" alt="image" src="https://github.com/user-attachments/assets/9b15c783-efba-4c3d-ac37-04757f86c649" />
 
+* Residential #FFE66E
+* Commercial #FF9F9F
+* Government #4FB6DA
+* Education #FDAD57
+* Industrial #BDBDBD
+* Other #C9A177
