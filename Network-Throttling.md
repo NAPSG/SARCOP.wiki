@@ -61,4 +61,4 @@
 
 <br>
 
-10. ***NOTE: Once enabled, Network throttling will be applied across all Microsoft Edge tabs and windows even when you close the DevTools panel. This includes private browsing windows and tabs/windows opened after throttling is enabled. Make sure to revert to ‘No throttling’ once you are done testing!***
+### ***NOTE: Once enabled, Network throttling will be applied across all Microsoft Edge tabs and windows even when you close the DevTools panel. This includes private browsing windows and tabs/windows opened after throttling is enabled. Make sure to revert to ‘No throttling’ once you are done testing!***
