@@ -8,4 +8,4 @@ On occasion, views need to be updated and changed, or an update from Esri can tr
 
 You can check, uncheck, and see what fields exist in the master layer. Checked fields will be included and accessible to the web map and any other elements (like dashboard widgets), while unchecked fields will not exist. 
 
-<img width="1905" height="875" alt="image" src="https://github.com/user-attachments/assets/64325190-8b27-4f2e-acd6-4bb23a6239af" />
+<img width="635" height="292" alt="image" src="https://github.com/user-attachments/assets/64325190-8b27-4f2e-acd6-4bb23a6239af" />
