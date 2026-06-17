@@ -4,7 +4,7 @@ Common sources for elements within the dashboard can include Views, which are a 
 
 On occasion, views need to be updated and changed, or an update from Esri can trigger certain default fields like Edit Date to disappear from the view, leading to widgets breaking or not configuring as expected. In these cases, check the configuration of the view under the view layer's "Settings" tab. 
 
-<img width="990" height="242" alt="image" src="https://github.com/user-attachments/assets/48a873bd-78ae-4cc0-844d-257696eb9329" />
+<img width="330" height="81" alt="image" src="https://github.com/user-attachments/assets/48a873bd-78ae-4cc0-844d-257696eb9329" />
 
 You can check, uncheck, and see what fields exist in the master layer. Checked fields will be included and accessible to the web map and any other elements (like dashboard widgets), while unchecked fields will not exist. 
 
