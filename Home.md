@@ -1,4 +1,3 @@
-Welcome to the SARCOP wiki! 
-
-We are using this to document and share key configurations used in SARCOP. For more information see [https://github.com/pjdohertygis/SARCOP](https://github.com/NAPSG/SARGeo).
+# We have moved, so has the Wiki!!! 
+Wiki pages moved to https://github.com/NAPSG/SARGeo/wiki
 
